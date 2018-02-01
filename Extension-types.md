@@ -1,11 +1,11 @@
 There are several extension types:
 
-Type      | Description
+Type      | Required | Description
 ----------|---------------------------------------------------------------
-buildtool | The buildtool with which to build the project
-common    | The basic extension used to create a README.md and such things. This is run first.
-extra     | Any other extension, of which multiple can be had.
-runtime   | The combination of language and expected libraries
+buildtool | YES      | The buildtool with which to build the project
+common    | YES      | The basic extension used to create a README.md and such things. This is run first.
+extra     | NO       | Any other extension, of which multiple can be specified.
+runtime   | YES      | The combination of language and expected libraries
 
 
 #### buildtool
@@ -14,7 +14,7 @@ A buildtool extension interfaces mulle-sde with a tool such as `cmake`, `meson` 
 
 #### common
 
-A common extension places things like README.md and LICENSE files and stuff that is generally not dependent on the language or buildtool into the project folder. It is sort of like an "extra", but it is run first.
+A common extension places things like README.md and LICENSE files and stuff that is generally not dependent on the language or buildtool into the project folder. It is sort of like an "extra", but it is run before any `extra`.
 
 #### extra
 

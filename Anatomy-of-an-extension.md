@@ -1,3 +1,5 @@
+## Files
+
 There are a few top level files, `mulle-sde` takes into account during `mulle-sde init`:
 
 File            | Required | Description
@@ -7,6 +9,8 @@ File            | Required | Description
 `./usage`       | NO       | Adds some text to the help text of `mulle-sde init`.
 
 `mulle-sde` knows about a few folders. The folder `project` has special meaning. All other folders are ignored.
+
+## Folders
 
 Folder                 | Required | Description
 -----------------------|----------|--------------

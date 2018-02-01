@@ -8,9 +8,10 @@ File            | Required | Description
 `./dependency`  | NO       | Specify an extension of the same typpe to inherit from. Specify as `<vendor>:<extensionname>`. E.g. `builtin:c`.
 `./usage`       | NO       | Adds some text to the help text of `mulle-sde init`.
 
-`mulle-sde` knows about a few folders. The folder `project` has special meaning. All other folders are ignored.
-
 ## Folders
+
+`mulle-sde` knows about a few folders, and these are used only.  All other folders are ignored.
+The folder `project` has special meaning.
 
 Folder                 | Required | Description
 -----------------------|----------|--------------
@@ -23,6 +24,8 @@ Folder                 | Required | Description
 `./share`              | NO       | s.a.
 
 ## Template Expansion
+
+Files in `project` are subject to template treatment. Folders are unaffected.
 
 ### Filename expansion
 

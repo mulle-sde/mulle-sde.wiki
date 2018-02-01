@@ -4,3 +4,5 @@
 * [Distributing an extension](https://github.com/mulle-sde/mulle-sde/wiki/Distributing-an-extension)
 * [Extension types](https://github.com/mulle-sde/mulle-sde/wiki/Extension-types)
 * [Location of extensions](https://github.com/mulle-sde/mulle-sde/wiki/Location-of-extensions)
+
+## Tips And Tricks

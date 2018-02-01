@@ -1,7 +1,7 @@
 There are several extension types:
 
 Type      | Required | Description
-----------|---------------------------------------------------------------
+----------|----------|----------------------------------------------------
 buildtool | YES      | The buildtool with which to build the project
 common    | YES      | The basic extension used to create a README.md and such things. This is run first.
 extra     | NO       | Any other extension, of which multiple can be specified.

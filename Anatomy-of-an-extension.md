@@ -24,9 +24,9 @@ Folder                 | Required | Description
 
 ## Template Expansion
 
-#### Filename expansion
+### Filename expansion
 
-File**name**s in the `project` folder are simply string-replace with the following simple scheme:
+Filenames in the `project` folder are simply string-replace with the following simple scheme:
 
 String                      | Description
 ----------------------------|--------------
@@ -34,12 +34,12 @@ String                      | Description
 `PROJECT_IDENTIFIER`        | The name of the project, with '-' replaced with '_' (underscore)
 `PROJECT_UPCASE_IDENTIFIER` | An all uppercase version of `PROJECT_IDENTIFIER`   
 
-If your project is called "V-f-L"
+#### Example
 
-e.g. `Foo-PROJECT_UPCASE_IDENTIFIER.h` becomes `Foo-V_F_L.h`.
+Your project is called "V-f-L". Then `Foo-PROJECT_UPCASE_IDENTIFIER.h` becomes `Foo-V_F_L.h`.
 
 
-#### Contents expansion
+### Contents expansion
 
 Expansion of the file's contents are slightly more sophisticated. Keywords to subtitute must be enclosed with '<|' and '|>'-
 
@@ -57,7 +57,21 @@ Keyword                     | Description
 `USER`                      | Contents of the environment variable USER
 `YEAR`                      | The current year
 
-e.g. `(c) <|YEAR|>` becomes `(c) 2018`.
+#### Example
+
+The contents of a file `COPYRIGHT.md` 
+
+```
+(c) <|YEAR|>
+```
+
+would be expanded (at the time of writing) to 
+
+```
+(c) 2018
+```
+
+
   
 
 

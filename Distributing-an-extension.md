@@ -1,0 +1,2 @@
+Use a package manager, such as `brew` or `apt` to install the extension. The package should ensure, that all prerequisites are installed. If you provide an extension for Fortran, make sure a Fortran compiler is installed. 
+If you depend on another mulle-sde extension (like f.e. mulle:mulle-objc depends on mulle:mulle-c), make sure that this dependency is resolved by the package manager as well.

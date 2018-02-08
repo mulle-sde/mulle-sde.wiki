@@ -1,3 +1,8 @@
+## Patterns
+
+* [Patternfiles](https://github.com/mulle-sde/mulle-monitor/wiki/Patternfiles)
+* [Patterns](https://github.com/mulle-sde/mulle-monitor/wiki/Patterns)
+
 ## Extensions
 
 * [Anatomy of an extension](https://github.com/mulle-sde/mulle-sde/wiki/Anatomy-of-an-extension)

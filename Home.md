@@ -1,7 +1,7 @@
 ## Patterns
 
 * [Patternfile naming scheme](https://github.com/mulle-sde/mulle-monitor/wiki/Patternfile---naming-scheme)
-* [Patterns](https://github.com/mulle-sde/mulle-monitor/wiki/Patterns)
+* [Pattern](https://github.com/mulle-sde/mulle-monitor/wiki/Pattern)
 
 ## Extensions
 

@@ -1,4 +1,6 @@
-[mulle-sde](//github.com/mulle-sde)
+| Homepage |
+|----------|
+|[mulle-sde](//github.com/mulle-sde)|
 
 ### Advantages of the mulle-sde
 
@@ -20,4 +22,3 @@
 
 * use the plug-and-play architecture of **mulle-sde-cmake** and **mulle-c-developer**, to add and remove dependencies transparently. No need to add `#include` statements or linker configurations manually. 
 
-[mulle-sde](//github.com/mulle-sde)

@@ -9,8 +9,7 @@
 * [Patternfile naming scheme](https://github.com/mulle-sde/mulle-monitor/wiki/Patternfile---naming-scheme)
 
 ## Dependency
-
-* [Headerless](Headerless)
+* [Header-less C library](Header--less-C-library)
 * [Dependency with mulle-sourcetree](xxx)
 * [mulle-cmake style]()
 * [mulle-c style]()

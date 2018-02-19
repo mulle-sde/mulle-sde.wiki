@@ -1,6 +1,7 @@
 ## About
 
 * [Advantages of using mulle-sde](https://github.com/mulle-sde/mulle-sde/wiki/Advantages-of-using-mulle-sde)
+
 ## Pattern
 
 * [Folder search order of ignore.d and match.d](https://github.com/mulle-sde/mulle-monitor/wiki/Folder-search-order-of-ignore.d-and-match.d)
@@ -33,5 +34,11 @@
 ## Callback
 
 * [Callback](Callback)
+
+
+## Internals
+
+*  [Understanding the .mulle-sde-directory](.mulle-sde-directory)
+
 
 

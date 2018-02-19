@@ -5,7 +5,7 @@ There are a few top level files, `mulle-sde` takes into account during `mulle-sd
 File            | Required | Description
 ----------------|----------|--------------
 `./type`        | YES      | Every extension must have a `type` file in it's folder root. It will specify one of `buildtool`, `common`, `extra`, `meta`, `runtime`
-`./inherit`     | NO       | Specify an extension of the same type to inherit from. Specify as `<vendor>:<extensionname>`. E.g. `builtin:c`. In a *meta* extension, you can specify multiple extensions to inherit. You must add the *extension* type, separated by a semicolon to the line. e.g. `mulle-sde:c;runtime`
+`./inherit`     | NO       | Specify an extension of the same type to inherit from. Specify as `<vendor>:<extensionname>`. E.g. `mulle-sde:c`. In a *meta* extension, you can specify multiple extensions to inherit. You must add the *extension* type, separated by a semicolon to the line. e.g. `mulle-sde:c;runtime`
 `./usage`       | NO       | Adds some text to the help text of `mulle-sde init`.
 
 ## Folders

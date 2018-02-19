@@ -9,3 +9,4 @@ The dependency therefore needs the special *mark* `no-link` to suppress this.
 mulle-sde dependency mark <url> no-link
 ```
 
+> This is valid for all languages and extensions, that support the `no-link` mark.

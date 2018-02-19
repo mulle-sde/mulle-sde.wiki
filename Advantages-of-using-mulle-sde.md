@@ -4,7 +4,7 @@
 
 ### Advantages of the mulle-sde
 
-* You are not tied to a vendor IDE.
+* You are not tied to a closed source vendor IDE.
 * A signed vendor IDE executable won't run in a couple of years. mulle-sde will run as long as the bash lives, which is foreseeable forever.
 * You are not tied to your vendor platform. mulle-sde runs everywhere the bash runs.
 * Your projects will build without mulle-sde installed (as long as the buildsystem still exists).

@@ -18,7 +18,7 @@
 ## Dependency and Library Special Cases
 
 * [Header-less C library or dependency](Header-less-C-library-or-dependency)
-* [Header-only library or dependency](Header-only-library)
+* [Header-only library or dependency](Header-only-library-or--dependency)
 
 ## Extension
 

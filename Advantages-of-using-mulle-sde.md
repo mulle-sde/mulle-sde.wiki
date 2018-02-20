@@ -20,5 +20,5 @@
 
 ### Advantages of mulle-sde with cmake and C languages
 
-* use the plug-and-play architecture of **mulle-sde-cmake-c** and **mulle-c-developer**, to add and remove dependencies transparently. No need to add `#include` statements or linker configurations manually. 
+* use the plug-and-play architecture of **mulle-sde-cmake-c**, to add and remove dependencies transparently. No need to add `#include` statements or linker configurations manually. 
 

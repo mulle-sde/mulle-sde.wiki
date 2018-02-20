@@ -15,10 +15,10 @@
 
 ### Advantages of mulle-sde with cmake
 
-* Automatic generation of cmake files by mulle-sde. You don't have to touch cmake files ever.
+* Automatic generation of cmake files by mulle-sde. You don't have to touch cmake files.
 * cmake can generate project files for your vendor IDE. You can keep on using Xcode or Visual Studio.
 
 ### Advantages of mulle-sde with cmake and C languages
 
-* use the plug-and-play architecture of **mulle-sde-cmake** and **mulle-c-developer**, to add and remove dependencies transparently. No need to add `#include` statements or linker configurations manually. 
+* use the plug-and-play architecture of **mulle-sde-cmake-c** and **mulle-c-developer**, to add and remove dependencies transparently. No need to add `#include` statements or linker configurations manually. 
 

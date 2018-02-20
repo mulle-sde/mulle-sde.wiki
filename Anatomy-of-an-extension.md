@@ -8,6 +8,14 @@ File            | Required | Description
 `./inherit`     | NO       | Specify an extension of the same type to inherit from. Specify as `<vendor>:<extensionname>`. E.g. `mulle-sde:c`. In a *meta* extension, you can specify multiple extensions to inherit. You must add the *extension* type, separated by a semicolon to the line. e.g. `mulle-sde:c;runtime`
 `./usage`       | NO       | Adds some text to the help text of `mulle-sde init`.
 
+## Versioning
+
+Your extension **must** install a file with a version info of the form `etc/version/<vendor>/<extension>`. Example: your vendor is called "vfl" and the extension is called "bochum" and the version is "18.4.8".
+
+```
+echo "18.4.8" > .mulle-sde/etc/version/vfl/bochum
+```
+
 ## Folders
 
 `mulle-sde` knows about a few folders, and these are used only.  All other folders are ignored.

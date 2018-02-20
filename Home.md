@@ -36,9 +36,9 @@
 * [Callback](Callback)
 
 
-## Internals
+## Hacking
 
-*  [Understanding the .mulle-sde-directory](.mulle-sde-directory)
-
+* [Understanding the .mulle-sde-directory](.mulle-sde-directory)
+* [Development setup](Development-setup)
 
 

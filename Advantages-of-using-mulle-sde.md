@@ -8,7 +8,7 @@
 * A signed vendor IDE executable won't run in a couple of years. mulle-sde will run as long as the bash lives, which is foreseeable forever.
 * You are not tied to your vendor platform. mulle-sde runs everywhere the bash runs.
 * Your projects will build without mulle-sde installed (as long as the buildsystem still exists).
-* Switching buildsystems *can* be as easy as installing a new extension and recompiling.
+* Switching buildsystems *can* be as easy as installing a new extension and reconfiguring.
 * Third party dependencies are automatically downloaded and built for you.
 * Isolation from other projects by a custom environment. 
 * Automatic recompilation and testing of your project, whenever a file changed is observed.

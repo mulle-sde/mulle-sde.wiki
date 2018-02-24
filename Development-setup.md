@@ -13,19 +13,16 @@ PATH="/home/nat/srcS/mulle-sourcetree:$PATH"
 PATH="/home/nat/srcS/mulle-sde:$PATH"
 PATH="/home/nat/srcS/mulle-sde-c:$PATH"
 PATH="/home/nat/srcS/mulle-sde-cmake:$PATH"
-PATH="/home/nat/srcS/mulle-sde-cmake-c:$PATH"
-PATH="/home/nat/srcS/mulle-c-developer:$PATH"
+PATH="/home/nat/srcS/mulle-sde-c-cmake:$PATH"
 export PATH
 ```
 
-It's quite the same for developing the mulle-sde extensions. Here I set the `MULLE_SDE_EXTENSION_PATH` to give precedence to the development versions:
+It's quite the same for developing the mulle-sde extensions. Here I set the `MULLE_SDE_EXTENSION_PATH` to give precedence to the development versions of some extensions:
 
 ```
 export MULLE_SDE_EXTENSION_PATH="\
-/home/nat/srcS/mulle-sde/src/extensions:\
-/home/nat/srcS/mulle-sde-c/src/extensions:\
-/home/nat/srcS/mulle-sde-cmake/src/extensions:\
-/home/nat/srcS/mulle-sde-cmake-c/src/extensions:\
-/home/nat/srcS/mulle-c-developer/src/extensions:\
+/home/nat/srcS/mulle-sde-c/src:\
+/home/nat/srcS/mulle-sde-cmake/src:\
+/home/nat/srcS/mulle-sde-c-cmake/src:\
 "
 ```

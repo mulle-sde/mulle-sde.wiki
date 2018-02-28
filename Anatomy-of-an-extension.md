@@ -6,45 +6,51 @@ File            | Required | Description
 ----------------|----------|--------------
 `./type`        | YES      | Every extension must have a `type` file in it's folder root. It will specify one of `buildtool`, `common`, `extra`, `meta`, `runtime`
 `./inherit`     | NO       | Specify an extension of the same type to inherit from. Specify as `<vendor>:<extensionname>`. E.g. `mulle-sde:c`. In a *meta* extension, you can specify multiple extensions to inherit. You must add the *extension* type, separated by a semicolon to the line. e.g. `mulle-sde:c;runtime`
-`./usage`       | NO       | Adds some text to the help text of `mulle-sde init`.
+`./usage`       | NO       | Information for your extension, shown by `mulle-sde extension usage`.
+`./dependency`  | NO       | Add dependencies to a project, see `mulle-sde dependency help`
+`./library`     | NO       | Add libraries to a project, see `mulle-sde library help`
+`./tool`        | NO       | Add tools to a project, see `mulle-sde tool help`
+`./environment` | NO       | Add environment variables to a project, see `mulle-sde environment help`. These variables take part in template expansion.
+
 
 ## Versioning
 
-Your extension **must** install a file with a version info of the form `etc/version/<vendor>/<extension>`. Example: your vendor is called "vfl" and the extension is called "bochum" and the version is "18.4.8".
+Your extension **must** install a file with a version info of the form `share/version/<vendor>/<extension>`. Example: your vendor is called "vfl" and the extension is called "bochum" and the version is "18.4.8".
 
 ```
-echo "18.4.8" > .mulle-sde/etc/version/vfl/bochum
+echo "18.4.8" > .mulle-sde/share/version/vfl/bochum
 ```
 
 ## Folders
 
-`mulle-sde` knows about a few folders, and these are used only.  All other folders are ignored.
-The folder `project` has special meaning.
+`mulle-sde` knows only about a few folders, all other folders are ignored.
 
 Folder                 | Description
 -----------------------|-------------
-`./demo/empty`         | This folder should be empty. 
-`./demo/library`       | The contents of this folder are recursively copied to your library project. Filenames and contents are expanded according to the template scheme (see other wiki entry)
-`./demo/executable`    | The contents of this folder are recursively copied to your executable project. Filenames and contents are expanded according to the template scheme (see other wiki entry)
-`./project/empty`      | This folder should be empty. 
-`./project/library`    | The contents of this folder are recursively copied to your library project. Filenames and contents are expanded according to the template scheme (see other wiki entry)
-`./project/executable` | The contents of this folder are recursively copied to your executable project. Filenames and contents are expanded according to the template scheme (see other wiki entry)
-`./bin`                | This folder is recursively copied to .mulle-sde. No template expansion. No correction of executable flags.
-`./etc`                | This folder is recursively copied to .mulle-sde. No template expansion.
-`./libexec`            | s.a.
-`./share`              | s.a.. The contents of this folder and the folder itself will be write protected.
+`./demo/<type>`        | These folders contain "fluff" demo files for each project type, that a user can live without. During an upgrade demo files will not be re-installed.
+`./project/<type>`     | These folders are like the demo subfolders, but contain necessary files. During an upgrade, these files will not be re-installed, except if the user indicates to do so.
+`./share`              | The contents of this folder is installed into `.mulle-sde/share`.
 
-The difference between `demo` and `project` are simply the contents. `demo` contents are fluff files, like a hello world main.c to get things going. `project` files are necessary components. The user may chose to skip installation of demo files with `--no-demo`.
+Due to the way **mulle-sde** and **mulle-monitor** works, there are a few important subdirectories of **share**:
+
+Share subfolder        | Description
+-----------------------|-------------
+`./share/libexec`      | Put tasks here
+`./share/bin`          | Put callbacks and other scripts here
+`./share/ignore.d`     | Put negative patternfiles here
+`./share/match.d`      | Put positive patternfiles here
+
+The user may chose to skip installation of demo files with `--no-demo`.
 
 > He can also skip installation of project files with `--no-project`, but this is rarely useful.
 
 ## Template Expansion
 
-Files in `project` are subject to template treatment. Folders are unaffected.
+Files in `project` and `demo` are subject to template treatment. 
 
 ### Filename expansion
 
-Filenames in the `project` folder are simply string-replace with the following simple scheme:
+Filenames in the `project` and `demo` folder are string-replaced with the following simple scheme:
 
 String                        | Description
 ------------------------------|--------------
@@ -52,7 +58,7 @@ String                        | Description
 `PROJECT_IDENTIFIER`          | The name of the project, with '-' replaced with '_' (underscore)
 `PROJECT_UPCASE_IDENTIFIER`   | An all uppercase version of `PROJECT_IDENTIFIER`   
 `PROJECT_DOWNCASE_IDENTIFIER` | An all lowercase version of `PROJECT_IDENTIFIER`   
-
+`VENDOR_NAME`                 | The name of you as a software "vendor"
 
 #### Example
 
@@ -61,7 +67,8 @@ Your project is called "V-f-L". Then `Foo-PROJECT_UPCASE_IDENTIFIER.h` becomes `
 
 ### Contents expansion
 
-Expansion of the file's contents are slightly more sophisticated. Keywords to subtitute must be enclosed with '<|' and '|>'-
+Expansion of the file's contents are slightly more sophisticated. Keywords to subtitute must be enclosed with '<|' and '|>'-. You can substitute any environment variable, and these additional keywords provided by
+**mulle-sde**:
 
 Keyword                       | Description
 ------------------------------|--------------
@@ -92,8 +99,3 @@ would be expanded (at the time of writing) to
 ```
 (c) 2018
 ```
-
-
-  
-
-

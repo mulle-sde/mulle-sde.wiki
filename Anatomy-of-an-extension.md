@@ -15,7 +15,7 @@ File            | Required | Description
 
 ## Versioning
 
-Your extension **must** install a file with a version info of the form `share/version/<vendor>/<extension>`. Example: your vendor is called "vfl" and the extension is called "bochum" and the version is "18.4.8".
+Your extension **must** install a file of the form `share/version/<vendor>/<extension>`. Example: your vendor is called "vfl" and the extension is called "bochum" and the version is "18.4.8".
 
 ```
 echo "18.4.8" > .mulle-sde/share/version/vfl/bochum
@@ -27,11 +27,11 @@ echo "18.4.8" > .mulle-sde/share/version/vfl/bochum
 
 Folder                 | Description
 -----------------------|-------------
-`./demo/<type>`        | These folders contain "fluff" demo files for each project type, that a user can live without. During an upgrade demo files will not be re-installed.
-`./project/<type>`     | These folders are like the demo subfolders, but contain necessary files. During an upgrade, these files will not be re-installed, except if the user indicates to do so.
-`./share`              | The contents of this folder is installed into `.mulle-sde/share`.
+`./demo/<type>`        | These folders contain "fluff" demo files for each project type, that a user can live without. The contents are recursively copied to the project directory. During an upgrade demo files will not be re-installed. 
+`./project/<type>`     | These folders are like the demo subfolders. But they contain necessary files. During an upgrade, these files will not be re-installed, except if the user indicates to do so.
+`./share`              | The contents of this folder is installed into `.mulle-sde/share`. Share files are always upgradable.
 
-Due to the way **mulle-sde** and **mulle-monitor** works, there are a few important subdirectories of **share**:
+There are a few important subdirectories of **share**:
 
 Share subfolder        | Description
 -----------------------|-------------
@@ -67,8 +67,7 @@ Your project is called "V-f-L". Then `Foo-PROJECT_UPCASE_IDENTIFIER.h` becomes `
 
 ### Contents expansion
 
-Expansion of the file's contents are slightly more sophisticated. Keywords to subtitute must be enclosed with '<|' and '|>'-. You can substitute any environment variable, and these additional keywords provided by
-**mulle-sde**:
+Expansion of the file's contents are slightly more sophisticated. Keywords to subtitute must be enclosed with '<|' and '|>'-. You can substitute any *environment variable* defined via **mulle-env** or **mulle-**sde. Also these additional keywords are provided by **mulle-sde**:
 
 Keyword                       | Description
 ------------------------------|--------------

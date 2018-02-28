@@ -2,6 +2,7 @@
 you how to use it:
 
 ```
+mulle-sde extension usage mulle-sde:extension-cmake
 mulle-sde extension usage mulle-sde:extension
 ```
 

@@ -46,6 +46,13 @@ So now my project just needs to do `-I./dependencies/include` and `-L./dependenc
 So now I can just build by project. It's cmake based, so I can just go `mkdir build ; cd build ; cmake .. ; make ; cd ..`. Or... hmm I could just **mulle-make** it. And done!
 
 
+## This could be more convenient though
+
+So assuming I gave my project source with the mulle-sourcetree list and my tools to a friend, he would still have to be told how to invoke **mulle-make**, **mulle-dispense**, **mulle-sourcetree** in the right order. 
+
+The solution is another abstraction called **mulle-craft**, which does all the above steps automatically. It's starting to look quite convenient for the person just building the project. 
+
+Me though I have to know the mulle-sourcetree command set and the mulle-craft command set, so it'd be nicer for me to wrap this up into a single command set like `git`. That's where **mulle-sde** comes into play as it's the frontend for all the tools behind it. 
 
 
 

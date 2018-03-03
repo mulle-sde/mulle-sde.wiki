@@ -37,7 +37,7 @@ My executable needs to include the headers of `libcoolshit` and `libfrobnicate`.
 
 Generally I would prefer just one searchpath for both. Like a project local `/usr/local`, just in my project, where both libraries reside. I call that `dependencies`, it sounds a bit like a health risk, which is exactly what a third party library is to a project. :)
 
-I rerun **mulle-make** and tell it to install the product files into `dependencies`. With autoconf that would be `./configure --prefix "$PWD/dependencies" ; make install`.
+I re-run mulle-make and tell it to install the product files into `dependencies`. With autoconf that would be `./configure --prefix "$PWD/dependencies" ; make install`.
 
 So now my project just needs to do `-I./dependencies/include` and `-L./dependencies/lib`. What ? `libcoolshit` actually installed into `dependencies/usr/local/include` instead ? Let's write a script **mulle-dispense** to correct that.
 

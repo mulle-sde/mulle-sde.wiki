@@ -29,7 +29,7 @@ As to not overburden mulle-sourcetree with that aspect I write a tool **mulle-fe
 
 ## Compile the libraries
 
-At this point I have `libcoolshit` and `libfrobnicate` checked out. `libcoolshit` uses [autoconf](//www.gnu.org/software/autoconf/autoconf.html), which is an endless source of bewilderment to me, as you sometimes just run './configure ; make' and sometimes you have to run various autoconf tools beforehand. But it is detectable how to do this, so let write a script to make it easy: **mulle-make**. 
+At this point I have `libcoolshit` and `libfrobnicate` checked out. `libcoolshit` uses [autoconf](//www.gnu.org/software/autoconf/autoconf.html), which is an endless source of bewilderment to me, as you sometimes just run `./configure ; make` and sometimes you have to run various autoconf tools beforehand. But it is detectable how to do this, so let write a script to make it easy: **mulle-make**. 
 
 I step into `libcoolshit` and run mulle-make and then into `libfrobnicate` and [cmake](//cmake.org) it. No, wait a second... let mulle-make do cmake too.
 

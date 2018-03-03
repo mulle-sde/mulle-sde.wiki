@@ -2,7 +2,7 @@
 > up to reader to imagine, that **mulle-sde** is more general in principle.
 
 Let's design a very bare-bones **mulle-sde** on paper.  
-The problem I have is this: I have a C executable that links against three C libraries. These libraries are a mix of third party stuff and my own. I want my project to be open-source so other people can build it.
+The problem I have is this: I have a C executable that links against three C libraries. These libraries are a mix of third party stuff and my own. I want my project to be easily buildable by other people.
 
 ## Make a list of libraries involved
 

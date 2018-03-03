@@ -20,7 +20,9 @@ and I store it somewhere. Hm, let's write a little tool for this called **mulle-
 
 ## Get the libraries
 
-So I need two `git clone` statements. I put them into a small shell script so I don't have to type them ever again. Or.. since **mulle-sourcetree** has the list already I could just let it do the fetching for me. As to not overburden **mulle-sourcetree** with that aspect I write a tool **mulle-fetch** that does the actual git call, when presented with an URL. As `libfrobnicate.git` doesn't exist yet, **mulle-fetch** will have to find the local repository instead somehow. 
+So I need two `git clone` statements. I put them into a small shell script so I don't have to type them ever again. Or.. since **mulle-sourcetree** has the list already I could just let it do the fetching for me. 
+
+As to not overburden **mulle-sourcetree** with that aspect I write a tool **mulle-fetch** that does the actual git call, when presented with an URL. As `libfrobnicate.git` doesn't exist yet on github, **mulle-fetch** will have to find the local repository instead somehow. 
 
 ## Compile the libraries
 

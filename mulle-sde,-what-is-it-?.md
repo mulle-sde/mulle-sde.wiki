@@ -41,8 +41,9 @@ I re-run mulle-make and tell it to install the product files into `dependencies`
 
 So now my project just needs to do `-I./dependencies/include` and `-L./dependencies/lib`. What ? `libcoolshit` actually installed into `dependencies/usr/local/include` instead ? Let's write a script **mulle-dispense** to correct that.
 
-## Everything is nicely in dependencies now
+## Build the project and done!
 
+So now I can just build by project. It's cmake based, so I can just go `mkdir build ; cd build ; cmake .. ; make ; cd ..`. Or... hmm I could just **mulle-make** it. And done!
 
 
 

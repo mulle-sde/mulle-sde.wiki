@@ -3,6 +3,8 @@
 
 Let's design a very bare-bones **mulle-sde** on paper.  
 
+# My problem, that mulle-sde should solve
+
 The problem I have is this: I have a C executable that links against three C libraries. These libraries are a mix of third party stuff and my own. I want my project to be easily buildable by other people.
 
 ## Make a list of libraries involved

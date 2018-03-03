@@ -1,8 +1,10 @@
 ## About
 
 * [mulle-sde what is it ?](mulle-sde,-what-is-it-%3F)
+* [What does the other stuff do ?](What-does-the-other-stuff-do-%3F)
 * [Advantages of using mulle-sde](Advantages-of-using-mulle-sde)
 * [Why not just use docker ?](Why-not-just-use-docker-%3F)
+
 
 ## Pattern
 

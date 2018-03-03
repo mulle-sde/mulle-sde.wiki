@@ -20,15 +20,15 @@ and I store it somewhere. Hm, let's write a little tool for this called **mulle-
 
 ## Get the libraries
 
-So I need two `git clone` statements. I put them into a small shell script so I don't have to type them ever again. Or.. since **mulle-sourcetree** has the list already I could just let it do the fetching for me. 
+So I need two `git clone` statements. I put them into a small shell script so I don't have to type them ever again. Or.. since mulle-sourcetree has the list already I could just let it do the fetching for me. 
 
-As to not overburden **mulle-sourcetree** with that aspect I write a tool **mulle-fetch** that does the actual git call, when presented with an URL. As `libfrobnicate.git` doesn't exist yet on github, **mulle-fetch** will have to find the local repository instead somehow. 
+As to not overburden mulle-sourcetree with that aspect I write a tool **mulle-fetch** that does the actual git call, when presented with an URL. As `libfrobnicate.git` doesn't exist yet on github, mulle-fetch will have to find the local repository instead somehow. 
 
 ## Compile the libraries
 
-At this point I have `libcoolshit` and `libfrobnicate` checked out. `libcoolshit` uses **autoconf**, which is an endless source of bewilderment to me, as you sometimes just run './configure ; make' and sometimes you have to run various `autoconf` tools beforehand. But it is detectable how to do this, so let write a script: **mulle-make**. 
+At this point I have `libcoolshit` and `libfrobnicate` checked out. `libcoolshit` uses [autoconf](//www.gnu.org/software/autoconf/autoconf.html), which is an endless source of bewilderment to me, as you sometimes just run './configure ; make' and sometimes you have to run various autoconf tools beforehand. But it is detectable how to do this, so let write a script to make it easy: **mulle-make**. 
 
-I step into `libcoolshit` and run mulle-make and then into `libfrobnicate` and cmake it. No, wait a second... let mulle-make do cmake too.
+I step into `libcoolshit` and run mulle-make and then into `libfrobnicate` and [cmake](//cmake.org) it. No, wait a second... let mulle-make do cmake too.
 
 ## Compiled the libraries, now what ?
 

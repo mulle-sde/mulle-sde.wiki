@@ -9,7 +9,7 @@ TI have a C executable that links against three C libraries. These libraries are
 
 ## Make a list of libraries involved
 
-Luckily there are only three, it's `libcoolshit`, `libfrobnicate` and `pthreads`. Pthreads is a system library, `libcoolshit` is some opensource stuff on Github, and `libfrobnicate` is my own. 
+Luckily there are only three, it's `libcoolshit`, `libfrobnicate` and `pthreads`. [Pthreads](https://en.wikipedia.org/wiki/POSIX_Threads) is a system library, `libcoolshit` is some opensource stuff on Github, and `libfrobnicate` is my own. 
 
 So I make a list:
 
@@ -25,7 +25,7 @@ and I store it somewhere. Hm, let's write a little tool for this called **mulle-
 
 So I need two `git clone` statements. I put them into a small shell script so I don't have to type them ever again. Or.. since mulle-sourcetree has the list already I could just let it do the fetching for me. 
 
-As to not overburden mulle-sourcetree with that aspect I write a tool **mulle-fetch** that does the actual git call, when presented with an URL. As `libfrobnicate.git` doesn't exist yet on github, mulle-fetch will have to find the local repository instead somehow. 
+As to not overburden mulle-sourcetree with that aspect I write a tool **mulle-fetch** that does the actual [git](https://git-scm.com/) call, when presented with an URL. As `libfrobnicate.git` doesn't exist yet on github, mulle-fetch will have to find the local repository instead somehow. 
 
 ## Compile the libraries
 

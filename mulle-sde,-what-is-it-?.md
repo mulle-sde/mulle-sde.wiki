@@ -1,0 +1,51 @@
+> In this text I will be very specific with regards to avaiable tools. It's 
+> up to reader to imagine, that **mulle-sde** is more general in principle.
+
+Let's design a very bare-bones **mulle-sde** on paper.  
+The problem I have is this: I have a C executable that links against C libraries. These libraries are a mix of third party stuff and my own. I want my project to be open-source so other people can build it.
+
+## Make a list of libraries involved
+
+Luckily there are only three, it's `libcoolshit`, `libfrobnicate` and `pthreads`. Pthreads is a system library, `libcoolshit` is some opensource stuff on Github, and `libfrobnicate` is my own. 
+
+So I make a list:
+
+```
+https://github.com/mulle-nat/libfrobnicate.git  # doesn't exist yet, I worry later
+https://github.com/cool-org/libcoolshit.git
+pthreads
+```
+
+and I store it somewhere. Hm, let's write a little tool for this called **mulle-sourcetree**. It manages my list of libraries.
+
+## Get the libraries
+
+So I need two `git clone` statements. I put them into a small shell script so I don't have to type them ever again. Or.. since **mulle-sourcetree** has the list already I could just let it do the fetching for me. As to not overburden **mulle-sourcetree** with that aspect I write a tool **mulle-fetch** that does the actual git call, when presented with an URL. As `libfrobnicate.git` doesn't exist yet, **mulle-fetch** will have to find the local repository instead somehow. 
+
+## Compile the libraries
+
+At this point I have `libcoolshit` and `libfrobnicate` checked out. `libcoolshit` uses **autoconf**, which is an endless source of bewilderment to me, as you sometimes just run './configure ; make' and sometimes you have to run various `autoconf` tools beforehand. But it is detectable how to do this, so let write a script: **mulle-make**. 
+
+I step into `libcoolshit` and run mulle-make and then into `libfrobnicate` and cmake it. No, wait a second... let mulle-make do cmake too.
+
+## Compiled the libraries, now what ?
+
+My executable needs to include the headers of `libcoolshit` and `libfrobnicate`. 
+
+Generally I would prefer just one searchpath for both. Like a project local `/usr/local`, just in my project, where both libraries reside. I call that `dependencies`, it sounds a bit like a health risk, which is exactly what a third party library is to a project. :)
+
+I rerun **mulle-make** and tell it to install the product files into `dependencies`. With autoconf that would be `./configure --prefix "$PWD/dependencies" ; make install`.
+
+So now my project just needs to do `-I./dependencies/include` and `-L./dependencies/lib`. What ? `libcoolshit` actually installed into `dependencies/usr/local/include` instead ? Let's write a script **mulle-dispense** to correct that.
+
+## Everything is nicely in dependencies now
+
+
+
+
+
+
+
+
+
+

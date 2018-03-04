@@ -2,6 +2,7 @@
 
 * [mulle-sde what is it ?](mulle-sde,-what-is-it-%3F)
 * [What does the other stuff do ?](What-does-the-other-stuff-do-%3F)
+* [Package management with cmake][https://github.com/mulle-sde/mulle-sde/wiki/Package-management-with-cmake]
 * [Why not just use docker ?](Why-not-just-use-docker-%3F)
 * [Advantages of using mulle-sde](Advantages-of-using-mulle-sde)
 

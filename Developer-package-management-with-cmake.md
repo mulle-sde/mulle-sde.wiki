@@ -18,12 +18,16 @@ mulle-sde update
 
 The way mulle-sde fetches and builds dependencies for steps 1-3 has already been [covered](mulle-sde,-what-is-it-%3F) and won't be explained. So let's see how Steps 4 and 5 are done.
 
+### Header
+
 Since mulle-sde has the information about the dependency, it is easy to generate the appropriate `#import <MulleObjC/MulleObjC.h>` line, if conventions are followed. This line is written into `_dependencies.h`, which in turn gets included by `dependencies.h`. This file `dependencies.h` is included by the source file. 
 
 Since changes to the sourcetree only affect `_dependencies.h`, the source doesn't change. 
 
 > Coincidentally the project skeletons installed by [mulle-sde-c](//github.com/mulle-sde/mulle-sde-c) 
 > already `#include "dependencies.h"`. So if you adhere to that scheme, it is for free. 
+
+### Library
 
 Linking is quite the same. Here the required cmake `find_library` is written to `_Dependencies.cmake`, when you use mulle-sde with the **mulle-sde-cmake** extension:
 

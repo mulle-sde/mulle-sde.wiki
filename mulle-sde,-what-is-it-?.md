@@ -45,7 +45,7 @@ So now my project just needs to do `-I./dependencies/include` and `-L./dependenc
 
 ## Build the project and done!
 
-So now I can just build by project. It's cmake based, so I can just go `mkdir build ; cd build ; cmake .. ; make ; cd ..`. Or... hmm I could just mulle-make it. And done!
+Everything is now in place so that I can build my project. It's cmake based, so I can just go `mkdir build ; cd build ; cmake .. ; make ; cd ..`. Or... hmm I could just use mulle-make. And done!
 
 
 ## This could be more convenient though

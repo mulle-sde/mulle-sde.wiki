@@ -53,19 +53,7 @@ There are two ways do this. The painstaking way is to either add the missing `fi
 
 MulleObjC depends on mulle-objc-runtime which in turn depends on pthreads.
 
-So you'd expect to see in `include/MulleObjC/MulleObjC.h`:
-
-```
-#include <mulle_objc_runtime/mulle_objc_runtime.h>
-```
-
-and in `include/mulle_objc_runtime/mulle_objc_runtime.h`:
-
-```
-#include <pthread.h>
-```
-
-What we need to link are the following three calls:
+What we need for linking are the following three calls:
 
 ```
 find_library( MULLE_OBJC_LIBRARY MulleObjC)
@@ -73,7 +61,7 @@ find_library( MULLE_OBJC_RUNTIME_LIBRARY mulle-objc-runtime)
 find_library( PTHREAD_LIBRARY pthread)
 ```
 
-MulleObjC publishes its direct descendant and includes the `DependenciesAndLibraries.cmake` of :
+MulleObjC publishes its direct descendant and includes the `DependenciesAndLibraries.cmake` of them:
 
 `include/MulleObjC/DependenciesAndLibraries.cmake`:
 

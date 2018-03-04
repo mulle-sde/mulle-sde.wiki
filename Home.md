@@ -15,12 +15,6 @@
 
 ## Dependency
 
-* [Dependency with mulle-sourcetree](xxx)
-* [mulle-cmake style]()
-* [mulle-c style]()
-
-## Dependency and Library Special Cases
-
 * [Header-less C library or dependency](Header-less-C-library-or-dependency)
 * [Header-only library or dependency](Header-only-library-or--dependency)
 

@@ -48,18 +48,15 @@ There are two ways do this. The painstaking way is to either add the missing `fi
 
 #### Example:
 
-MulleObjC/MulleObjC depends on mulle-objc-runtime/mulle-objc-runtime
-mulle-objc-runtime/mulle-objc-runtime depends on pthreads.
+MulleObjC depends on mulle-objc-runtime which in turn depends on pthreads.
 
-So
-
-`include/MulleObjC/MulleObjC.h`:
+So you'd expect to see in `include/MulleObjC/MulleObjC.h`:
 
 ```
 #include <mulle_objc_runtime/mulle_objc_runtime.h>
 ```
 
-`include/mulle_objc_runtime/mulle_objc_runtime.h`:
+and in `include/mulle_objc_runtime/mulle_objc_runtime.h`:
 
 ```
 #include <pthread.h>
@@ -73,7 +70,7 @@ find_library( MULLE_OBJC_RUNTIME_LIBRARY mulle-objc-runtime)
 find_library( PTHREAD_LIBRARY pthread)
 ```
 
-MulleObjC publishes it's direct descendant and includes the `DependenciesAndLibraries.cmake` of :
+MulleObjC publishes its direct descendant and includes the `DependenciesAndLibraries.cmake` of :
 
 `include/MulleObjC/DependenciesAndLibraries.cmake`:
 
@@ -89,11 +86,9 @@ And mulle-objc does the same
 find_library( PTHREADS_LIBRARY pthreads)
 ```
 
-
 Now everything is in place to build.
 
 ## Advantages
 
 * Your C code in terms of `#include` statements has been freed off it's dependencies and is more reusable.
 * You don't need to hunt down the dependencies of your dependencies. It's basically a developer package management
-* 

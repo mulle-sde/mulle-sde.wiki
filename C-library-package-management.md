@@ -1,0 +1,98 @@
+Assume that you are starting with a blank sheet and you are intending to use [MulleObjC](//github.com/mulle-objc/MulleObjC). This is what you would have to do:
+
+1. Download MulleObjC
+2. Download all missing dependencies of MulleObjC and the dependencies of the dependencies...
+3. Build dependencies from bottom to top.  
+4. Now you can `#import <MulleObjC/MulleObjC.h>` in your source
+5. Add -lMulleObjC statement for the linker
+6. Add -l statements for all the dependencies
+
+But this can be all done for you by **mulle-sde** and here is how:
+
+```
+mulle-sde dependency add 'https://github.com/mulle-objc/MulleObjC/archive/latest.tar.gz'
+mulle-sde update
+```
+
+## Getting the header inclusion and the library link for free
+
+The way mulle-sde fetches and builds dependencies for steps 1-3 has already been [covered](mulle-sde,-what-is-it-%3F) and won't be explained. So let's see how Steps 4 and 5 are done.
+
+Since mulle-sourcetree has the information about the dependency, it is easy to generate the appropriate `#import <MulleObjC/MulleObjC.h>` line. This line is written into `_dependencies.h`, which in turn gets included by `dependencies.h`. This file `dependencies.h` is included by the source file. 
+
+Since changes to the sourcetree only affect `_dependencies.h`, the source doesn't change. 
+
+> Coincidentally the project skeletons installed by [mulle-sde-c](//github.com/mulle-sde/mulle-sde-c) 
+> already `#include "dependencies.h"`.
+
+Linking is quite the same. Here the required cmake `find_library` is written to `_Dependencies.cmake`
+
+```
+if( NOT MULLE_OBJC_LIBRARY)
+   find_library( MULLE_OBJC_LIBRARY NAMES MulleObjC)
+   set( DEPENDENCY_LIBRARIES
+      ${MULLE_OBJC_LIBRARY}
+      ${DEPENDENCY_LIBRARIES}
+   )
+endif()
+```
+
+So the headers inclusion of `<MulleObjC/MulleObjC.h>` works and if the dependent headers are all in the include searchpath as well, we are done with this part. Linking with `-lMulleObjC` works, but we still need to link against the dependencies."
+
+There are two ways do this. The painstaking way is to either add the missing `find_library` calls by hand or add them into the sourcetree. But there is a more convenient way, since MulleObjC participates in the `DependenciesAndLibraries.cmake` inclusion scheme. 
+
+## Getting all the header inclusions and the library links for free
+
+`DependenciesAndLibraries.cmake` includes the aforementioned `_Dependencies.cmake` file. Now if a library publishes both files (they are stored along with the C headers in `include`). The including files can inherit the neccessary `find_library` calls for the dependents.
+
+#### Example:
+
+MulleObjC/MulleObjC depends on mulle-objc-runtime/mulle-objc-runtime
+mulle-objc-runtime/mulle-objc-runtime depends on pthreads.
+
+So
+
+`include/MulleObjC/MulleObjC.h`:
+
+```
+#include <mulle_objc_runtime/mulle_objc_runtime.h>
+```
+
+`include/mulle_objc_runtime/mulle_objc_runtime.h`:
+
+```
+#include <pthread.h>
+```
+
+What we need to link are the following three calls:
+
+```
+find_library( MULLE_OBJC_LIBRARY MulleObjC)
+find_library( MULLE_OBJC_RUNTIME_LIBRARY mulle-objc-runtime)
+find_library( PTHREAD_LIBRARY pthread)
+```
+
+MulleObjC publishes it's direct descendant and includes the `DependenciesAndLibraries.cmake` of :
+
+`include/MulleObjC/DependenciesAndLibraries.cmake`:
+
+```
+find_library( MULLE_OBJC_RUNTIME_LIBRARY mulle-objc-runtime)
+include( ${MULLE_OBJC_RUNTIME_LIBRARY}/../include/mulle-objc-runtime/DependenciesAndLibraries.cmake)
+```
+
+And mulle-objc does the same 
+`include/mulle-objc-runtime/DependenciesAndLibraries.cmake`:
+
+```
+find_library( PTHREADS_LIBRARY pthreads)
+```
+
+
+Now everything is in place to build.
+
+## Advantages
+
+* Your C code in terms of `#include` statements has been freed off it's dependencies and is more reusable.
+* You don't need to hunt down the dependencies of your dependencies. It's basically a developer package management
+* 

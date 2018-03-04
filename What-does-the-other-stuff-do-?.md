@@ -48,15 +48,18 @@ All the mulle-sde tools are fairly configurable by environment variables. If I h
 
 ### mulle-make info files
 
-Now these environment settings are nice to tweak my own project, but how do I tweak the dependencies ? That's where mulle-craft is helpful. It searches for so called "info" folders for each dependency and feeds that information to mulle-make, the info contains the necessary compile flags etc.
+Now these environment settings are nice to tweak my own project. But how do I tweak the dependencies ? That's where **mulle-craft** is helpful. It searches for so called "info" folders for each dependency and feeds that information to mulle-make, the info contains the necessary compile flags etc. Where do these "info" folders come from ? An interesting question...
 
 ### And finally extensions...
 
 So in a nutshell, mulle-sde uses mulle-env, mulle-monitor, mulle-craft, and mulle-sourcetree. mulle-fetch helps mulle-sourcetree and mulle-make supports mulle-craft. Where do the extensions come in ?
 
-mulle-sde is written to be language and tool agnostic. mulle-make can be extended with plugins to support alternative build systems, mulle-fetch can be extended with plugins to support more SCMs.  These are not the extensions though. The extensions are there to configure mulle-env and mulle-monitor.
+mulle-sde is written to be language- and tool-agnostic. mulle-make can be extended with plugins to support alternative build systems, mulle-fetch can be extended with plugins to support more SCMs.  
 
-Let's say I need to write something in [go](https://en.wikipedia.org/wiki/Go_(programming_language)). I need to configure mulle-monitor for the `.go` file extension. I would do that using a "runtime extension". I might not be able to use `cmake` but something else instead, lets say [meson](//mesonbuild.com/). I have to write a "buildtool extension" to create meson Makefiles.
+These are not the extensions though. The extensions are mostly there to configure mulle-env and mulle-monitor.
+
+Let's say I need to write something in [go](https://en.wikipedia.org/wiki/Go_(programming_language)). I need to configure mulle-monitor for the `.go` file extension. I would do that by writing a mulle-sde "runtime extension" for go. I might not be able to use `cmake` but might need something else instead, lets say [meson](//mesonbuild.com/). I have to write a mulle-sde "buildtool extension" to create meson Makefiles. 
+
 
  
  

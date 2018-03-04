@@ -23,7 +23,8 @@ Since mulle-sourcetree has the information about the dependency, it is easy to g
 Since changes to the sourcetree only affect `_dependencies.h`, the source doesn't change. 
 
 > Coincidentally the project skeletons installed by [mulle-sde-c](//github.com/mulle-sde/mulle-sde-c) 
-> already `#include "dependencies.h"`.
+> already `#include "dependencies.h"`. So if you adhered to that standard, it is for free. Otherwise your
+> one time cost is to add "dependencies.h" everywhere.
 
 Linking is quite the same. Here the required cmake `find_library` is written to `_Dependencies.cmake`
 

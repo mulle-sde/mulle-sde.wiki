@@ -26,7 +26,7 @@ Since changes to the sourcetree only affect `_dependencies.h`, the source doesn'
 > already `#include "dependencies.h"`. So if you adhered to that standard, it is for free. Otherwise your
 > one time cost is to add "dependencies.h" everywhere.
 
-Linking is quite the same. Here the required cmake `find_library` is written to `_Dependencies.cmake`
+Linking is quite the same. Here the required cmake `find_library` is written to `_Dependencies.cmake`, when you use mulle-sde with the **mulle-sde-cmake** extension:
 
 ```
 if( NOT MULLE_OBJC_LIBRARY)

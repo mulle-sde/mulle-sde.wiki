@@ -3,11 +3,11 @@
 
 Let's design a very bare-bones **mulle-sde** on paper.  
 
-# My problem, that mulle-sde should solve
+## My problem, that mulle-sde should solve
 
 I have a C executable that links against three C libraries. These libraries are a mix of third party stuff and my own. I want my project to be easily buildable by other people on as many platforms as possible. 
 
-## Make a list of libraries involved
+### Make a list of libraries involved
 
 Luckily there are only three, it's `libcoolshit`, `libfrobnicate` and `pthreads`. [Pthreads](https://en.wikipedia.org/wiki/POSIX_Threads) is a system library, `libcoolshit` is some opensource stuff on Github, and `libfrobnicate` is my own. 
 
@@ -21,19 +21,19 @@ pthreads
 
 and I store it somewhere. Hm, let's write a little tool for this called **mulle-sourcetree**. It manages my list of libraries.
 
-## Get the libraries
+### Get the libraries
 
 So I need two `git clone` statements. I put them into a small shell script so I don't have to type them ever again. Or.. since mulle-sourcetree has the list already I could just let it do the fetching for me. 
 
 As to not overburden mulle-sourcetree with that aspect I write a tool **mulle-fetch** that does the actual [git](https://git-scm.com/) call, when presented with an URL. As `libfrobnicate.git` doesn't exist yet on github, mulle-fetch will have to find the local repository instead somehow. 
 
-## Compile the libraries
+### Compile the libraries
 
 At this point I have `libcoolshit` and `libfrobnicate` checked out. `libcoolshit` uses [autoconf](//www.gnu.org/software/autoconf/autoconf.html), which is an endless source of bewilderment to me, as you sometimes just run `./configure ; make` and sometimes you have to run various autoconf tools beforehand. But it is detectable how to do this, so let write a script to make it easy: **mulle-make**. 
 
 I step into `libcoolshit` and run mulle-make and then into `libfrobnicate` and [cmake](//cmake.org) it. No, wait a second... let mulle-make do cmake too.
 
-## Compiled the libraries, now what ?
+### Compiled the libraries, now what ?
 
 My executable needs to include the headers of `libcoolshit` and `libfrobnicate`. 
 
@@ -43,7 +43,7 @@ I re-run mulle-make and tell it to install the product files into `dependencies`
 
 So now my project just needs to do `-I./dependencies/include` and `-L./dependencies/lib`. What ? `libcoolshit` actually installed into `dependencies/usr/local/include` instead ? Let's write a script **mulle-dispense** to correct that.
 
-## Build the project and done!
+### Build the project and done!
 
 Everything is now in place so that I can build my project. It's cmake based, so I can just go `mkdir build ; cd build ; cmake .. ; make ; cd ..`. Or... hmm I could just use mulle-make. And done!
 

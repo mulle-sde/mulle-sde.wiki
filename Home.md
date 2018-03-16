@@ -38,8 +38,7 @@
 ## Hacking
 
 * [Development setup](Development-setup)
-* [Contents of the .mulle-sde/etc folder](Contents-of-the-.mulle-sde-etc-folder)
-* [Understanding the .mulle-sde-directory](.mulle-sde-directory)
+* [Understanding the .mulle-sde directory](.mulle-sde-directory)
 
 
 

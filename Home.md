@@ -39,6 +39,7 @@
 
 * [Development setup](Development-setup)
 * [Understanding the .mulle-sde directory](.mulle-sde-directory)
+* [Understanding the .mulle-sde directory](The-.mulle-sde--folder-explained)
 
 
 

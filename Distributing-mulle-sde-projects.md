@@ -8,7 +8,13 @@ At the bare minimum .gitignore every .mulle-* folder. The user will have to fetc
 #### Spartanic
 
 If the user has **mulle-sde** installed he can user `mulle-sde reinit` to repopulate the .mulle-* folders.
-For that you need to add to git all .mulle-*/etc folders with contents and `.mulle-env/share/style` as well as `.mulle-sde/share/extension`.
+For that you need to add to git all 
+
+| Files                        |
+|------------------------------|
+| `.mulle-*/etc/`              |
+| `.mulle-env/share/style`     |
+| `.mulle-sde/share/extension` |
 
 ### Normal
 

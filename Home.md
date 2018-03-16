@@ -38,7 +38,7 @@
 ## Hacking
 
 * [Development setup](Development-setup)
-* [Understanding the .mulle-sde directory](.mulle-sde-directory)
+* [Distributing mulle-sde projects](Distributing-mulle-sde-projects)
 * [Understanding the .mulle-sde directory](The-.mulle-sde--folder-explained)
 
 

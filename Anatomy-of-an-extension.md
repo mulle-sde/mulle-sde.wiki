@@ -4,13 +4,14 @@ There are a few top level files, `mulle-sde` takes into account during `mulle-sd
 
 File            | Required | Description
 ----------------|----------|--------------
-`./type`        | YES      | Every extension must have a `type` file in it's folder root. It will specify one of `buildtool`, `common`, `extra`, `meta`, `runtime`
-`./inherit`     | NO       | Specify an extension of the same type to inherit from. Specify as `<vendor>:<extensionname>`. E.g. `mulle-sde:c`. In a *meta* extension, you can specify multiple extensions to inherit. You must add the *extension* type, separated by a semicolon to the line. e.g. `mulle-sde:c;runtime`
-`./usage`       | NO       | Information for your extension, shown by `mulle-sde extension usage`.
-`./dependency`  | NO       | Add dependencies to a project, see `mulle-sde dependency help`
-`./library`     | NO       | Add libraries to a project, see `mulle-sde library help`
-`./tool`        | NO       | Add tools to a project, see `mulle-sde tool help`
-`./environment` | NO       | Add environment variables to a project, see `mulle-sde environment help`. These variables take part in template expansion.
+`dependency`    | NO       | Add dependencies to a project, see `mulle-sde dependency help`
+`environment`   | NO       | Add environment variables to a project, see `mulle-sde environment help`. These variables take part in template expansion.
+`inherit`       | NO       | Specify an extension of the same type to inherit from. Specify as `<vendor>:<extensionname>`. E.g. `mulle-sde:c`. In a *meta* extension, you can specify multiple extensions to inherit. You must add the *extension* type, separated by a semicolon to the line. e.g. `mulle-sde:c;runtime`
+`library`       | NO       | Add libraries to a project, see `mulle-sde library help`
+`optionaltool`  | NO       | Add optional tools to a project, see `mulle-sde tool help`
+`tool`          | NO       | Add tools to a project, see `mulle-sde tool help`
+`type`          | YES      | Every extension must have a `type` file in it's folder root. It will specify one of `buildtool`, `common`, `extra`, `meta`, `runtime`
+`usage`         | NO       | Information for your extension, shown by `mulle-sde extension usage`.
 
 
 ## Versioning

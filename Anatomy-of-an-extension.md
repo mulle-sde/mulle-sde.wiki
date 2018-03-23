@@ -71,7 +71,7 @@ Your project is called "V-f-L". Then `Foo-PROJECT_UPCASE_IDENTIFIER.h` becomes `
 
 ### Contents expansion
 
-Expansion of the file's contents are slightly more sophisticated. Keywords to subtitute must be enclosed with '<|' and '|>'-. You can substitute any *environment variable* defined via **mulle-env** or **mulle-**sde. Also these additional keywords are provided by **mulle-sde**:
+Expansion of the file's contents are slightly more sophisticated. Keywords to subtitute must be enclosed with '<|' and '|>'-. You can substitute any *environment variable* defined via **mulle-sde**. Also these additional keywords are provided by **mulle-sde**:
 
 Keyword                       | Description
 ------------------------------|--------------

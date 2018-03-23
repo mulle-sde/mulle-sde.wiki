@@ -37,12 +37,12 @@ Folder               | Description
 
 There are a few important subdirectories of **share**:
 
-Share subfolder        | Description
------------------------|-------------
-`./share/libexec`      | Put tasks here
-`./share/bin`          | Put callbacks and other scripts here
-`./share/ignore.d`     | Put negative patternfiles here
-`./share/match.d`      | Put positive patternfiles here
+Share subfolder      | Description
+---------------------|-------------
+`share/libexec`      | Put tasks here
+`share/bin`          | Put callbacks and other scripts here
+`share/ignore.d`     | Put negative patternfiles here
+`share/match.d`      | Put positive patternfiles here
 
 The user may chose to skip installation of demo files with `--no-demo`.
 

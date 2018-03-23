@@ -6,7 +6,7 @@ File            | Required | Description
 ----------------|----------|--------------
 `dependency`    | NO       | Add dependencies to a project, see `mulle-sde dependency help`
 `environment`   | NO       | Add environment variables to a project, see `mulle-sde environment help`. These variables take part in template expansion.
-`inherit`       | NO       | Specify an extension of the same type to inherit from. Specify as `<vendor>:<extensionname>`. E.g. `mulle-sde:c`. In a *meta* extension, you can specify multiple extensions to inherit. You must add the *extension* type, separated by a semicolon to the line. e.g. `mulle-sde:c;runtime`
+`inherit`       | NO       | Specify an extension of the same type to inherit from. Specify as `<vendor>/<extensionname>`. E.g. `mulle-sde/c`. In a *meta* extension, you can specify multiple extensions to inherit. You must add the *extension* type, separated by a semicolon to the line. e.g. `mulle-sde/c;runtime`
 `library`       | NO       | Add libraries to a project, see `mulle-sde library help`
 `optionaltool`  | NO       | Add optional tools to a project, see `mulle-sde tool help`
 `tool`          | NO       | Add tools to a project, see `mulle-sde tool help`

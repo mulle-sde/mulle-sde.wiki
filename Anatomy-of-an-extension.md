@@ -25,13 +25,14 @@ echo "18.4.8" > .mulle-sde/share/version/vfl/bochum
 
 `mulle-sde` knows only about a few folders, all other folders are ignored.
 
-Folder                 | Description
------------------------|-------------
-`./demo/<type>`        | These folders contain "fluff" demo files for each project type, that a user can live without. The contents are recursively copied to the project directory. During an upgrade demo files will not be re-installed. 
-`./demo/all`           | This folder also contains "fluff" demo, that are always installed regardless of project type. 
-`./project/<type>`     | These folders are like the demo subfolders. But they contain necessary files. During an upgrade, these files will not be re-installed, except if the user indicates to do so. Files in this folder don't clobber existing files. There can also be a `all` folder  in project.
-`./clobber/<type>`     | These folders are like the demo subfolders. But they contain necessary files. During an upgrade, these files will be re-installed. Files in this folder clobber existing files. So be very careful with this. . There can also be a `all` folder  in project.
-`./share`              | The contents of this folder is installed into `.mulle-sde/share`. Share files are always upgradable.
+Folder               | Description
+---------------------|-------------
+`clobber/<type>`     | These folders are like the demo subfolders. But they contain necessary files. During an upgrade, these files will be re-installed. Files in this folder clobber existing files. So be very careful with this. . There can also be a `all` folder  in project.
+`demo/<type>`        | These folders contain "fluff" demo files for each project type, that a user can live without. The contents are recursively copied to the project directory. During an upgrade demo files will not be re-installed. 
+`demo/all`           | This folder also contains "fluff" demo, that are always installed regardless of project type. 
+`project/<type>`     | These folders are like the demo subfolders. But they contain necessary files. During an upgrade, these files will not be re-installed, except if the user indicates to do so. Files in this folder don't clobber existing files. There can also be a `all` folder  in project.
+`env`                | The contents of this folder are installed into `.mulle-env/share`. These files are always upgradable.
+`share`              | The contents of this folder are installed into `.mulle-sde/share`. These files are always upgradable.
 
 There are a few important subdirectories of **share**:
 

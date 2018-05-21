@@ -16,11 +16,11 @@ mulle-sde update
 
 ## Getting the header inclusion and the library link for free
 
-The way mulle-sde fetches and builds dependencies for steps 1-3 has already been [covered](mulle-sde,-what-is-it-%3F) and won't be explained. So let's see how Steps 4 and 5 are done.
+The way **mulle-sde** fetches and builds dependencies for steps 1-3 has already been [covered](mulle-sde,-what-is-it-%3F) and won't be explained. So let's see how Steps 4 and 5 are done.
 
 ### Header
 
-Since mulle-sde has the information about the dependency, it is easy to generate the appropriate `#import <MulleObjC/MulleObjC.h>` line, if conventions are followed. This line is written into `_dependencies.h` when you use mulle-sde with the **mulle-sde-c** extension. This header in turn gets included by `dependencies.h`. `dependencies.h` then is included by the source files. 
+Since **mulle-sde** has the information about the dependency, it is easy to generate the appropriate `#import <MulleObjC/MulleObjC.h>` line, if conventions are followed. This line is written into `_dependencies.h` when you use mulle-sde with the **mulle-sde-c** extension. This header in turn gets included by `dependencies.h`. `dependencies.h` then is included by the source files. 
 
 Since changes to the sourcetree only affect `_dependencies.h`, your sources dont change, when dependencies appear and disappear. 
 

@@ -26,6 +26,10 @@
 * [Extension types](Extension-types)
 * [Location of extensions](Location-of-extensions)
 
+## Subproject
+
+* [Thoughts on subproject](Subproject)
+
 ## Task
 
 * [Task](Task)

@@ -1,10 +1,10 @@
 
 
-### Distributing a .mulle-sde project with git
+### Distributing a .mulle-sde project
 
 #### Minimum
 
-For the bare minimum place every .mulle-* folder into .gitignore. The receiver will have to fetch the dependencies himself and will have to build himself using cmake or some other tool.
+For the bare minimum do not distribute any .mulle-* folder (put them into `.gitignore`). The receiver will have to fetch the dependencies himself and will have to build himself using cmake or some other tool.
 
 #### Spartanic
 

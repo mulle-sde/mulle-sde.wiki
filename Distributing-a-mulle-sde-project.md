@@ -1,6 +1,6 @@
 
 
-### Distributing a .mulle-sde project
+### Distributing a mulle-sde project
 
 #### Minimum
 

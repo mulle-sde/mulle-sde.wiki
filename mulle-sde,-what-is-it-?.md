@@ -37,11 +37,11 @@ I step into `libcoolshit` and run mulle-make and then into `libfrobnicate` and [
 
 My executable needs to include the headers of `libcoolshit` and `libfrobnicate`. 
 
-Generally I would prefer just one searchpath for both. Like a project local `/usr/local`, just in my project, where both libraries reside. I call that `dependencies`, it sounds a bit like a health risk, which is exactly what a third party library is to a project. :)
+Generally I would prefer just one searchpath for both. Like a project local `/usr/local`, just in my project, where both libraries reside. I call these libraries dependencies. It sounds a bit like a health risk, which is exactly what a third party library is to a project. :)
 
-I re-run mulle-make and tell it to install the product files into `dependencies`. With autoconf that would be `./configure --prefix "$PWD/dependencies" ; make install`.
+I re-run mulle-make and tell it to install the product files into `dependency`. With autoconf that would be `./configure --prefix "$PWD/dependency" ; make install`.
 
-So now my project just needs to do `-I./dependencies/include` and `-L./dependencies/lib`. What ? `libcoolshit` actually installed into `dependencies/usr/local/include` instead ? Let's write a script **mulle-dispense** to correct that.
+So now my project just needs to do `-I./dependency/include` and `-L./dependency/lib`. What ? `libcoolshit` actually installed into `dependency/usr/local/include` instead ? Let's write a script **mulle-dispense** to correct that.
 
 ### Build the project and done!
 
@@ -55,10 +55,3 @@ So assuming I gave my project source with the mulle-sourcetree list and my tools
 The solution is another abstraction called **mulle-craft**, which does all the above steps automatically. It's starting to look quite convenient for the person just building the project. 
 
 Me though. I have to know the mulle-sourcetree command set and the mulle-craft command set, so it'd be nicer for me to wrap this up into a single command set like `git`. That's where **mulle-sde** comes into play as it's the frontend for all the tools behind it. 
-
-
-
-
-
-
-

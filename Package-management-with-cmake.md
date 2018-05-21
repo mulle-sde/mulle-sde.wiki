@@ -88,4 +88,4 @@ Now everything is in place to build.
 
 I re-read the [steps 1-3](mulle-sde,-what-is-it-%3F) pamphlet, and I see how mulle-sde will download MulleObjC. But how dows it know to download the dependencies of MulleObjC ?
 
-The dependencies of MulleObjC are luckily also mulle-sde projects. They have their own sourcetree, which mulle-sde will use to download and build all necessary sub-projects. In the correct oder by the way.
+The dependencies of MulleObjC are luckily also **mulle-sde** projects. They have their own sourcetree, which mulle-sde will use to download and build all necessary sub-projects. In the correct oder by the way.

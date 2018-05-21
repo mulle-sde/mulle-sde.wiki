@@ -2,8 +2,7 @@
 you how to use it:
 
 ```
-mulle-sde extension usage mulle-sde/extension-cmake
-mulle-sde extension usage mulle-sde/extension
+mulle-sde extension usage mulle-sde/extension-developer
 ```
 
 If you create an extension project with *init*, you will get a lot of template files that contain more developer information.

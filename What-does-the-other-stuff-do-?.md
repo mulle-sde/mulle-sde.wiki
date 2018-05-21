@@ -54,7 +54,7 @@ Now these environment settings are nice to tweak my own project. But how do I tw
 
 ### And finally extensions...
 
-So in a nutshell, mulle-sde uses mulle-env, mulle-monitor, mulle-craft, and mulle-sourcetree. mulle-fetch helps mulle-sourcetree and mulle-make supports mulle-craft and mulle-match is called by mulle-monitor. Where do the extensions come in ?
+So in a nutshell, **mulle-sde** uses mulle-env, mulle-monitor, mulle-craft, and mulle-sourcetree. mulle-fetch helps mulle-sourcetree and mulle-make supports mulle-craft; **mulle-match** is called by mulle-monitor. Where do the extensions come in ?
 
 mulle-sde is written to be language- and tool-agnostic. mulle-make can be extended with plugins to support alternative build systems, mulle-fetch can be extended with plugins to support more SCMs.  
 

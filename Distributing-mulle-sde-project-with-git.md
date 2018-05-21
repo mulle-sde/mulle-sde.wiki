@@ -1,6 +1,6 @@
 
 
-### Distributing a .mulle-sde project
+### Distributing a .mulle-sde project with git
 
 #### Minimum
 
@@ -8,8 +8,8 @@ For the bare minimum place every .mulle-* folder into .gitignore. The receiver w
 
 #### Spartanic
 
-If the user has **mulle-sde** installed he can user `mulle-sde reinit` to repopulate the .mulle-* folders.
-For that you need to add distribute enough information to reconstitute your mulle-sde project: 
+If the user has **mulle-sde** installed he can use `mulle-sde reinit` to repopulate the .mulle-* folders.
+For that you need to distribute enough information to reconstitute your mulle-sde project: 
 
 | Files                        |
 |------------------------------|

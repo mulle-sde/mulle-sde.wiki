@@ -52,6 +52,6 @@ Everything is now in place so that I can build my project. It's cmake based, so 
 
 So assuming I gave my project source with the mulle-sourcetree list and my tools to a friend, he would still have to be told how to invoke **mulle-make**, **mulle-dispense**, **mulle-sourcetree** in the right order. 
 
-The solution is another abstraction called **mulle-craft**, which does all the above steps automatically. It's starting to look quite convenient for the person just building the project. 
+The solution is another abstraction called **mulle-craft**, which can peform all the above steps. It's starting to look quite convenient for the person just building the project. 
 
 Me though. I have to know the mulle-sourcetree command set and the mulle-craft command set, so it'd be nicer for me to wrap this up into a single command set like `git`. That's where **mulle-sde** comes into play as it's the frontend for all the tools behind it. 

@@ -1,6 +1,6 @@
 ## Files
 
-There are a few top level files, `mulle-sde` takes into account during `mulle-sde init`:
+These are the top level files, `mulle-sde` takes into account during `mulle-sde init`:
 
 File            | Required | Description
 ----------------|----------|--------------
@@ -12,19 +12,11 @@ File            | Required | Description
 `tool`          | NO       | Add tools to a project, see `mulle-sde tool help`
 `type`          | YES      | Every extension must have a `type` file in it's folder root. It will specify one of `buildtool`, `common`, `extra`, `meta`, `runtime`
 `usage`         | NO       | Information for your extension, shown by `mulle-sde extension usage`.
-
-
-## Versioning
-
-Your extension **must** install a file of the form `share/version/<vendor>/<extension>`. Example: your vendor is called "vfl" and the extension is called "bochum" and the version is "18.4.8".
-
-```
-echo "18.4.8" > .mulle-sde/share/version/vfl/bochum
-```
+`version`       | YES      | Version of your extension in major.minor.patch format
 
 ## Folders
 
-`mulle-sde` knows only about a few folders, all other folders are ignored.
+`mulle-sde` knows a few folder names, all other folders are ignored.
 
 Folder               | Description
 ---------------------|-------------

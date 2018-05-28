@@ -24,12 +24,12 @@ Since **mulle-sde** has the information about the dependency, it is easy to gene
 
 Since changes to the sourcetree only affect `_dependencies.h`, your sources dont change, when dependencies appear and disappear. 
 
-> Coincidentally the project skeletons installed by [mulle-sde-c](//github.com/mulle-sde/mulle-sde-c) 
+> Coincidentally the project skeletons installed by [mulle-sde-c](//github.com/mulle-sde/mulle-sde-developer) 
 > already `#include "dependencies.h"`. So if you adhere to that scheme, it is for free. 
 
 ### Library
 
-Linking is quite the same. Here the required cmake `find_library` is written to `_Dependencies.cmake`, when you use mulle-sde with the **mulle-sde-cmake** extension:
+Linking is quite the same. Here the required cmake `find_library` is written to `_Dependencies.cmake`, when you use mulle-sde with the **mulle-sde-developer** extension:
 
 ```
 if( NOT MULLE_OBJC_LIBRARY)
@@ -86,6 +86,6 @@ Now everything is in place to build.
 
 ## Now wait a second!
 
-I re-read the [steps 1-3](mulle-sde,-what-is-it-%3F) pamphlet, and I see how mulle-sde will download MulleObjC. But how dows it know to download the dependencies of MulleObjC ?
+I re-read the [steps 1-3](mulle-sde,-what-is-it-%3F) pamphlet, and I see how mulle-sde will download MulleObjC. But how does it know to download the dependencies of MulleObjC ?
 
 The dependencies of MulleObjC are luckily also **mulle-sde** projects. They have their own sourcetree, which mulle-sde will use to download and build all necessary sub-projects. In the correct oder by the way.

@@ -18,7 +18,7 @@ Run the build shell in the docker.
 * It's hard to integrate with an existing IDE. The IDE runs outside of the docker
 or maybe even in its own docker ?
 * It's hard to cross-develop for non-linux targets, say macos, as you'd need to `brew install` os x packages on linux (else where's the point of the docker ?)
-* I habe my own ample set of libraries, which are usually in-flux and not yet in apt packages. I need to manage them therefore outside of docker. But how ? Using **mulle-sde** maybe ?
+* I have my own ample set of libraries, which are usually in-flux and not yet in apt packages. I need to manage them therefore outside of docker. But how ? Using **mulle-sde** maybe ?
 * Must tweak containers to get good compile speed
 
 

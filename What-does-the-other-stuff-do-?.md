@@ -59,6 +59,8 @@ So in a nutshell, **mulle-sde** uses mulle-env, mulle-monitor, mulle-craft, and 
 
 mulle-sde is written to be language- and tool-agnostic. mulle-make can be extended with plugins to support alternative build systems, mulle-fetch can be extended with plugins to support more SCMs.  
 
-These are not the extensions though. The extensions are mostly there to configure mulle-env and mulle-monitor.
+These are not the extensions though. The extensions are technically mostly there to configure mulle-env and mulle-monitor.
+
+When you start a new project your choice of extensions determines, which build system is going to be used and which is the main language to develop for. Extensions can also add helpful things like travis-ci support, default LICENSE files etc.pp.
 
 Let's say I need to write something in [go](https://en.wikipedia.org/wiki/Go_(programming_language)). I need to configure mulle-monitor for the `.go` file extension. I would do that by writing a mulle-sde "runtime extension" for go. I might not be able to use `cmake` but might need something else instead, lets say [meson](//mesonbuild.com/). I have to write a mulle-sde "buildtool extension" to create meson Makefiles. 

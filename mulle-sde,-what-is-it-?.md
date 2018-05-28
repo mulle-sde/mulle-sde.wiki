@@ -7,7 +7,7 @@ I have a C executable that links against three C libraries. These libraries are 
 
 ### Make a list of libraries involved
 
-Luckily there are only three, it's `libcoolshit`, `libfrobnicate` and `pthreads`. [Pthreads](https://en.wikipedia.org/wiki/POSIX_Threads) is a system library, `libcoolshit` is some opensource stuff on Github, and `libfrobnicate` is my own. 
+Luckily there are only three, it's `libcoolshit`, `libfrobnicate` and `pthreads`. [Pthreads](https://en.wikipedia.org/wiki/POSIX_Threads) is a system library, `libcoolshit` is some open-source stuff on Github, and `libfrobnicate` is my own. 
 
 So I make a list:
 
@@ -35,7 +35,7 @@ I step into `libcoolshit` and run mulle-make and then into `libfrobnicate` and [
 
 My executable needs to include the headers of `libcoolshit` and `libfrobnicate`. 
 
-Generally I would prefer just one searchpath for both. Like a `/usr/local` just for my project, where both libraries and their headers reside. 
+Generally I would prefer just one search path for both. Like a `/usr/local` just for my project, where both libraries and their headers reside. 
 
 > I call these libraries dependencies. It sounds a bit like a health risk, which is exactly what a third party library is to a project. :)
 
@@ -52,9 +52,9 @@ Everything is now in place so that I can build my project. It's cmake based, so 
 
 If I gave my project source with the mulle-sourcetree list and my tools to a friend, he would still have to be told how to invoke **mulle-make**, **mulle-dispense**, **mulle-sourcetree** in the right order. 
 
-The solution is another abstraction called **mulle-craft**, which can peform all the above steps. So that is just one command to know instead of three. It's starting to look quite convenient for the person just building the project. 
+The solution is another abstraction called **mulle-craft**, which can perform all the above steps. So that is just one command to know instead of three. It's starting to look quite convenient for the person just building the project. 
 
-Me though. I have to know the mulle-sourcetree command set and the mulle-craft command set, so it'd be nicer for me to wrap this up into a single command set similiar how `git` does it. That's where **mulle-sde** comes into play as it's the frontend for all tools. 
+Me though. I have to know the mulle-sourcetree command set and the mulle-craft command set, so it'd be nicer for me to wrap this up into a single command set similar how `git` does it. That's where **mulle-sde** comes into play as it's the frontend for all tools. 
 
 > This text was very specific with regards to the tools used like git or cmake. It's 
 > up to reader to imagine, that **mulle-sde** is more general in principle.

@@ -22,9 +22,9 @@ The way **mulle-sde** fetches and builds dependencies for steps 1-3 has already 
 
 Since **mulle-sde** has the information about the dependency, it is easy to generate the appropriate `#import <MulleObjC/MulleObjC.h>` line, if conventions are followed. This line is written into `_dependencies.h` when you use mulle-sde with the **mulle-sde-c** extension. This header in turn gets included by `dependencies.h`. `dependencies.h` then is included by the source files. 
 
-Since changes to the sourcetree only affect `_dependencies.h`, your sources dont change, when dependencies appear and disappear. 
+Since changes to the sourcetree only affect `_dependencies.h`, your sources don't change, when dependencies appear and disappear. 
 
-> Coincidentally the project skeletons installed by [mulle-sde-c](//github.com/mulle-sde/mulle-sde-developer) 
+> Coincidentally the project skeletons installed by [mulle-sde-developer](//github.com/mulle-sde/mulle-sde-developer) 
 > already `#include "dependencies.h"`. So if you adhere to that scheme, it is for free. 
 
 ### Library
@@ -47,7 +47,7 @@ There are two ways do this. The painstaking way is to either add the missing `fi
 
 ## Getting all the header inclusions and the library links for free
 
-`DependenciesAndLibraries.cmake` includes the aforementioned `_Dependencies.cmake` file. Now if a library publishes both files (they are stored along with the C headers in `include`). The including files can inherit the neccessary `find_library` calls for the dependents.
+`DependenciesAndLibraries.cmake` includes the aforementioned `_Dependencies.cmake` file. Now if a library publishes both files (they are stored along with the C headers in `include`). The including files can inherit the necessary `find_library` calls for the dependents.
 
 #### Example:
 
@@ -88,4 +88,4 @@ Now everything is in place to build.
 
 I re-read the [steps 1-3](mulle-sde,-what-is-it-%3F) pamphlet, and I see how mulle-sde will download MulleObjC. But how does it know to download the dependencies of MulleObjC ?
 
-The dependencies of MulleObjC are luckily also **mulle-sde** projects. They have their own sourcetree, which mulle-sde will use to download and build all necessary sub-projects. In the correct oder by the way.
+The dependencies of MulleObjC are luckily also **mulle-sde** projects. They have their own sourcetree, which mulle-sde will use to download and build all necessary sub-projects in the correct order.

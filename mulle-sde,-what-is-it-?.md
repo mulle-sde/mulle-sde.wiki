@@ -39,7 +39,7 @@ Generally I would prefer just one searchpath for both. Like a `/usr/local` just 
 
 I re-run mulle-make and tell it to install the product files into `dependency`. With autoconf that would be `./configure --prefix "$PWD/dependency" ; make install`.
 
-So now my project just needs to do `-I./dependency/include` and `-L./dependency/lib`. What ? `libcoolshit` actually installed into `dependency/usr/local/include` instead ? Let's write a script **mulle-dispense** to correct that.
+So now my project just needs to do `-I./dependency/include` and `-L./dependency/lib`. Say what? `libcoolshit` actually installed into `dependency/usr/local/include` instead? Let's write a script **mulle-dispense** to correct that.
 
 ### Build the project and done!
 

@@ -2,7 +2,7 @@ So you read [mulle sde, what is it ?](mulle-sde,-what-is-it-%3F) but you see tho
 
 ## Cutting off the umbilical IDE cord
 
-As explained up till now **mulle-sde** is something like meta-build system a layer on top of `autoconf` or `cmake` or what have you and an abstraction over `git`, `svn`, or `tar`. But mulle-sde is also a replacement for an IDE. It has no GUI though. How is that supposed to work ?
+As explained up till now **mulle-sde** is something like a meta-build system. A layer on top of `autoconf` or `cmake` or what have you and an abstraction over `git`, `svn`, or `tar`. But mulle-sde is also a replacement for an IDE. It has no GUI though. How is that supposed to work ?
 
 ### Maintaining source and header files
 

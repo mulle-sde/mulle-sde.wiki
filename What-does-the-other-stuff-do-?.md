@@ -51,15 +51,15 @@ All the mulle-sde tools are fairly configurable by environment variables. If I h
 
 ### mulle-make buildinfo files
 
-Now these environment settings are nice to tweak my own project. But how do I tweak the dependencies ? That's where **mulle-craft** is helpful. It searches for so called "buildinfo" folders for each dependency and feeds that information to mulle-make, the "buildinfo" contains the necessary compile flags like CFLAGS etc. Where do these "buildinfo" folders come from ? An interesting question...
+Now these environment settings are nice to tweak my own project. But how do I tweak the dependencies ? I might need some parameters for `configure` or some custom `CFLAGS`. That's where **mulle-craft** is helpful. It searches for a so-called "buildinfo" folder for each dependency. This folder is then fed to mulle-make, which read the required flags. Where do these "buildinfo" folders come from, the internet maybe ? An interesting question...
 
 ### And finally extensions...
 
-So in a nutshell, **mulle-sde** uses mulle-env, mulle-monitor, mulle-craft, and mulle-sourcetree. mulle-fetch helps mulle-sourcetree and mulle-make supports mulle-craft; mulle-match is called by mulle-monitor. Where do the extensions come in ?
+So in a nutshell, **mulle-sde** uses mulle-env, mulle-monitor, mulle-craft, and mulle-sourcetree. mulle-fetch helps mulle-sourcetree and mulle-make supports mulle-craft; mulle-match is called by mulle-monitor. Where do the extensions fit in?
 
 mulle-sde is written to be language- and tool-agnostic. mulle-make can be extended with plugins to support alternative build systems, mulle-fetch can be extended with plugins to support more SCMs.  
 
-These are not the extensions though. The extensions are technically mostly there to configure mulle-env and mulle-monitor.
+These are plugins not extensions though. 
 
 When you start a new project your choice of extensions determines, which build system is going to be used and which is the main language to develop for. Extensions can also add helpful things like travis-ci support, default LICENSE files etc.pp.
 

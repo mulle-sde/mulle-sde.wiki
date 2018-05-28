@@ -1,4 +1,4 @@
-> In this text I will be very specific with regards to avaiable tools. It's 
+> In this text I will be very specific with regards to available tools. It's 
 > up to reader to imagine, that **mulle-sde** is more general in principle.
 
 Let's design a very bare-bones **mulle-sde** on paper.  

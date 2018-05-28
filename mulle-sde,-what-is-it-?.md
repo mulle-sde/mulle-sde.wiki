@@ -35,7 +35,9 @@ I step into `libcoolshit` and run mulle-make and then into `libfrobnicate` and [
 
 My executable needs to include the headers of `libcoolshit` and `libfrobnicate`. 
 
-Generally I would prefer just one searchpath for both. Like a `/usr/local` just for my project, where both libraries and their headers reside. I call these libraries dependencies BTW. It sounds a bit like a health risk, which is exactly what a third party library is to a project. :)
+Generally I would prefer just one searchpath for both. Like a `/usr/local` just for my project, where both libraries and their headers reside. 
+
+> I call these libraries dependencies. It sounds a bit like a health risk, which is exactly what a third party library is to a project. :)
 
 I re-run mulle-make and tell it to install the product files into `dependency`. With autoconf that would be `./configure --prefix "$PWD/dependency" ; make install`.
 

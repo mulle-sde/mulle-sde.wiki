@@ -11,4 +11,5 @@
 ## Open Questions
 
 Q: Does a subproject need to be a mulle-sde project ?
+
 C: I think it makes things easier and what is the advantage of sticking foreign projects inside it ?

@@ -2,7 +2,7 @@
 |----------|
 |[mulle-sde](//github.com/mulle-sde)|
 
-### Advantages of the mulle-sde
+## Advantages of mulle-sde
 
 * You are not tied to a closed source vendor IDE.
 * A signed vendor IDE executable won't run in a couple of years. mulle-sde will run as long as the bash lives, which is foreseeable forever.
@@ -12,6 +12,7 @@
 * Third party dependencies are automatically downloaded and built for you.
 * Isolation from other projects by a custom environment. 
 * Automatic recompilation and testing of your project, whenever a file changed is observed.
+* Projects are upgradable to newer *extension* versions at any time
 
 ### Advantages of mulle-sde with cmake
 
@@ -21,4 +22,8 @@
 ### Advantages of mulle-sde with cmake and C languages
 
 * use the plug-and-play architecture of **mulle-sde-developer**, to add and remove dependencies transparently. No need to add `#include` statements or linker configurations manually. 
+
+## Disadvantages
+
+**mulle-sde** has little to no benefit for an existing project that has no dependencies and that you are loathe to reorganize to fit the mulle-sde workflow.
 

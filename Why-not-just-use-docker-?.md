@@ -13,7 +13,7 @@ I'd fill up the docker with required tools and third-party libraries using
 `apt-get`. Then mount the source and build directories to and from the docker.
 Run the build shell in the docker.
 
-Problems: 
+#### Problems: 
 
 * It's hard to integrate with an existing IDE. The IDE runs outside of the docker
 or maybe even in its own docker ?

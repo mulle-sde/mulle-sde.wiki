@@ -6,7 +6,8 @@ File            | Required | Description
 ----------------|----------|--------------
 `dependency`    | NO       | Add dependencies to a project, see `mulle-sde dependency help`
 `environment`   | NO       | Add environment variables to a project, see `mulle-sde environment help`. These variables take part in template expansion.
-`inherit`       | NO       | Specify an extension of the same type to inherit from. Specify as `<vendor>/<extensionname>`. E.g. `mulle-sde/c`. In a *meta* extension, you can specify multiple extensions to inherit. You must add the *extension* type, separated by a semicolon to the line. e.g. `mulle-sde/c;runtime`. **It is important to specify the runtime extension ahead of a buildtool extension**
+`inherit`       | NO       | Specify an extension of the same type to inherit from. Specify as `<vendor>/<extensionname>`. E.g. `mulle-sde/c`. In a *meta* extension, you can specify multiple extensions to inherit. You must add the *extension* type, separated by a semicolon to the line. e.g. `mulle-sde/c;runtime`. **It is important to specify the runtime extension ahead of a buildtool extension**`
+`inheritmarks`  | NO       | You can selectively turn off features from the extensions you inherit from with this setting. e.g. `no-sourcetree` will not ignore `library` and `dependency` from inherited extensions.
 `library`       | NO       | Add libraries to a project, see `mulle-sde library help`
 `optionaltool`  | NO       | Add optional tools to a project, see `mulle-sde tool help`
 `tool`          | NO       | Add tools to a project, see `mulle-sde tool help`

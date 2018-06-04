@@ -8,7 +8,7 @@
 
 # Documentation
 
-* [An introduction with commands](https://github.com/mulle-sde/mulle-sde/wiki/An-Introduction)
+* [An introduction with commands](An-introduction-with-commands)
 
 ## Pattern
 

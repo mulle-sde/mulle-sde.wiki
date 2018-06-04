@@ -9,7 +9,6 @@ Let's write a small C application with mulle-sde. It will contain a library and 
 ## The library
 
 ```
-. `mulle-sde bash-completion`
 mulle-sde init -d my-lib -m mulle-sde/c-developer library
 cd my-lib
 mulle-sde craft

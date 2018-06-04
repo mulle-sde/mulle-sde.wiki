@@ -8,6 +8,8 @@
 
 # Documentation
 
+* [An introduction with commands](https://github.com/mulle-sde/mulle-sde/wiki/An-Introduction)
+
 ## Pattern
 
 * [Folder search order of ignore.d and match.d](//github.com/mulle-sde/mulle-monitor/wiki/Folder-search-order-of-ignore.d-and-match.d)

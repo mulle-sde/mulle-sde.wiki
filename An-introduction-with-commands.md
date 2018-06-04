@@ -20,10 +20,10 @@ cd ..
 ```
 mulle-sde init -d my-exe -m mulle-sde/c-developer executable
 cd my-exe
-# TODO simplify this
-mulle-sde dependency add --nodetype symlink --marks no-share --address my-lib ../my-lib
+mulle-sde dependency add https://127.0.0.1/need-not-exist/my-lib.git
 mulle-sde craft
 ```
+
 
 ## Add a source file
 

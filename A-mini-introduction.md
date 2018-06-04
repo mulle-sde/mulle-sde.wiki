@@ -39,6 +39,17 @@ rm src/foo.h
 mulle-sde update
 ```
 
+## Reflecting changes
+
+```
+mulle-sde update
+mulle-sde clean
+mulle-sde clean project
+mulle-sde clean dependency
+mulle-sde clean all
+mulle-sde craft
+```
+
 ## Troubleshooting
 
 ```

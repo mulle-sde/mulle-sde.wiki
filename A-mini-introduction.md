@@ -43,6 +43,8 @@ mulle-sde update
 
 ```
 mulle-sde dependency add https://github.com/mulle-c/mulle-concurrent/archive/latest.tar.gz
+mulle-sde dependency list
+mulle-sde dependency move mulle-concurrent up
 ```
 
 ## Reflecting changes

@@ -29,19 +29,26 @@ mulle-sde craft
 
 ```
 touch src/foo.h
-mulle-sde find
 mulle-sde update
-mulle-sde craft
 ```
 
 ## Removing a source file
 
-
 ```
 rm src/foo.h
 mulle-sde update
-mulle-sde craft
 ```
 
+## Troubleshooting
+
+```
+mulle-sde find
+mulle-sde patternfile list --cat
+mulle-sde environment list
+mulle-sde dependency list
+mulle-sde subproject list
+mulle-sde library list
+mulle-sourcetree -e list
+```
 
 

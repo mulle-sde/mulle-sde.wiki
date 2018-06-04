@@ -39,6 +39,12 @@ rm src/foo.h
 mulle-sde update
 ```
 
+## Adding an external dependency
+
+```
+mulle-sde dependency add https://github.com/mulle-c/mulle-concurrent/archive/latest.tar.gz
+```
+
 ## Reflecting changes
 
 ```

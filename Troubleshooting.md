@@ -1,6 +1,11 @@
 ## Dependencies, Libraries, Subprojects
 
-#### Something is missing
+### Get an overview 
+
+From inside the mulle-sde subshell use `mulle-sourctree status`
+
+
+### Something is missing
 
 Find your sourcetrees:
 

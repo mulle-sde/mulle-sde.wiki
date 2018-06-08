@@ -30,5 +30,5 @@ Your project will still compile though, if the dependencies are available from e
 
 ## Remove transient directories
 
-* `build` is conventionally used to hold build products, you may have configured to reside elsewhere with `BUILD_DIR` though
-* `stash` is conventionally used to hold shared dependencies (which are usually the majority). You can remove this folder.
+* `build` is conventionally used to hold build product. You may have configured to reside elsewhere with `BUILD_DIR` though.
+* `stash` is conventionally used to hold shared dependencies (which are usually the majority). You can remove this folder. You may have configured to reside elsewhere with `MULLE_SOURCETREE_SHARE_DIR` though.

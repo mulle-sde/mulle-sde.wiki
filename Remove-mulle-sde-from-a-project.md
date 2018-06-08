@@ -1,6 +1,5 @@
 
-## Remove downloaded dependency projects
-
+## Remove downloaded dependencies
 You want to provide the dependencies yourself, so get rid of possibly downloaded projects:
 
 ```

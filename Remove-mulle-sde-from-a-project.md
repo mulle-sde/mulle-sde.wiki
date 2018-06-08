@@ -3,7 +3,7 @@
 You want to provide the dependencies yourself, so get rid of possibly downloaded projects:
 
 ```
-mulle-sde clean fetched
+mulle-sde clean fetch
 ```
 
 At this point you can still execute `mulle-sde` commands, but the dependencies would just be fetched again.

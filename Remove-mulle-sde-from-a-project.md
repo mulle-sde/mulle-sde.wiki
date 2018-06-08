@@ -6,7 +6,7 @@ You want to provide the dependencies yourself, so get rid of possibly downloaded
 mulle-sde clean fetched
 ```
 
-At this point you can still execute `mulle-sde` commands, but the dependencies will be fetched again. So nothing would be gained.
+At this point you can still execute `mulle-sde` commands, but the dependencies would just be fetched again.
 
 ## Rescue project build definitions
 

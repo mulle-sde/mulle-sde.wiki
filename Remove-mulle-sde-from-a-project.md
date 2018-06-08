@@ -10,11 +10,11 @@ At this point you can still execute `mulle-sde` commands, but the dependencies w
 
 ## Rescue project build definitions
 
-There may be build settings, that you would need to incorporate back into your make system. This will often be non-existant:
+There may be build settings, that you would need to incorporate back into your make system. 
 
 ```
 mulle-sde definition list
-ls -lR .mulle-make*
+ls -lR .mulle-make* # look for other platforms
 ```
 
 

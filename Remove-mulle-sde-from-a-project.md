@@ -17,6 +17,7 @@ mulle-sde definition list
 ls -lR .mulle-make* # look for other platforms
 ```
 
+> Huge design wart: This is mostly for CC=mulle-clang.
 
 ## Remove information directories.
 

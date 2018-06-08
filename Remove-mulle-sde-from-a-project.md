@@ -18,17 +18,16 @@ ls -lR .mulle-make* # look for other platforms
 ```
 
 
-## Remove "meta" information directories.
-
-After this, you will not be able to run mulle-sde commands anymore. You would have to `mulle-sde init` again.
+## Remove information directories.
 
 ```
 find .  \( -name ".mulle-env" -o -name ".mulle-sde" -o -name ".mulle-sourcetree" \) -type d -exec rm -rf {} \;
 find .  \( -name ".mulle-make*" \) -depth 1 -type d -exec rm -rf {} \;rm -rf .mulle-make*
 ```
+Now you will not be able to run mulle-sde commands anymore. You would have to `mulle-sde init` again.
 Your project will still compile now though, if the dependencies are available elsewhere and the information in .mulle-make is moved into the Makefiles. (
 
-## Remove "ephemeral" directories
+## Remove transient directories
 
 * `build` is conventionally used to hold build products, you may have configured to reside elsewhere with `BUILD_DIR` though
 * `stash` is conventionally used to hold shared dependencies (which are usually the majority). You can remove this folder.

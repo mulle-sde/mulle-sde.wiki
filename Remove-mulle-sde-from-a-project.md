@@ -26,7 +26,7 @@ find .  \( -name ".mulle-env" -o -name ".mulle-sde" -o -name ".mulle-sourcetree"
 find .  \( -name ".mulle-make*" \) -depth 1 -type d -exec rm -rf {} \;rm -rf .mulle-make*
 ```
 Now you will not be able to run mulle-sde commands anymore. You would have to `mulle-sde init` again.
-Your project will still compile now though, if the dependencies are available elsewhere and the information in .mulle-make is moved into the Makefiles. 
+Your project will still compile though, if the dependencies are available from elsewhere and the information in .mulle-make has been moved into the Makefiles. 
 
 ## Remove transient directories
 

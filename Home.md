@@ -8,8 +8,17 @@
 
 # Documentation
 
+## mulle-sde
+
 * [An introduction with commands](An-introduction-with-commands)
 * [Remove mulle-sde from a project](Remove-mulle-sde-from-a-project)
+
+## mulle-sde-developer
+
+* [Tips for private headers](Tips-for-private-headers)
+
+
+# Concepts
 
 ## Pattern
 

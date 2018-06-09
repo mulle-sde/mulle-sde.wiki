@@ -12,6 +12,7 @@
 
 * [An introduction with commands](An-introduction-with-commands)
 * [Remove mulle-sde from a project](Remove-mulle-sde-from-a-project)
+* [Change the project mame](Change-the-project-name)
 
 ## mulle-sde-developer
 

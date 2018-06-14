@@ -57,7 +57,7 @@
 ## Hacking
 
 * [Development setup](Development-setup)
-* [Distributing mulle-sde projects](Distributing-a-mulle-sde-project)
+* [Distributing mulle-sde projects](Distributing-a-mulle-sde-project) (e.g. git)
 * [Understanding the .mulle-sde directory](The-.mulle-sde--folder-explained)
 
 

@@ -13,6 +13,7 @@
 * [An introduction with commands](An-introduction-with-commands)
 * [Remove mulle-sde from a project](Remove-mulle-sde-from-a-project)
 * [Change the project name](Change-the-project-name)
+* [Add a post-init hook](Add-a-post-init-hook)
 
 ## mulle-sde-developer
 

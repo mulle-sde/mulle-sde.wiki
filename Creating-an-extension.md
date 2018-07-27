@@ -16,3 +16,7 @@ An optimal mulle-sde project can be distributed without the '.mulle-env' and '.m
 1. A meta extension installs the runtime extension after the buildtool extension
 2. The runtime extension writes buildtool files or vice versa
 
+> Memo to self: Resist the itch to replace `mulle-craft` with **make** or some other tool.
+> Rather write a *buildtool* extension to create Makefiles and write a
+> **mulle-craft** plugin to let it deal with Makefiles.
+

@@ -3,7 +3,7 @@ Here is a real life example. The project [farmhash-c](https://github.com/mulle-c
 #### Embed into `src` directory
 
 * Use the `--address` option to place the dependency into the `src` source folder, so that the sources will be picked up by `mulle-sde update`.
-* Use the `--embedded` option, so that this dependency will not be part of the **buildorder** for mulle-craft.
+* Use the `--embedded` option, so that this dependency will not be part of the *buildorder* for mulle-craft.
 
 ```
 mulle-sde dependency add --address src/farmhash --embedded https://github.com/mulle-c/farmhash-c/archive/mulle-c.tar.gz

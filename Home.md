@@ -13,7 +13,7 @@
 * [An introduction with commands](An-introduction-with-commands)
 * [Add a post-init hook](Add-a-post-init-hook)
 * [Change the project name](Change-the-project-name)
-* [Embed sources](Add-an-embedded-dependency-(no-linking)]
+* [Embed sources](Add-an-embedded-dependency-(no-linking))
 * [Remove mulle-sde from a project](Remove-mulle-sde-from-a-project)
 
 ## mulle-sde-developer

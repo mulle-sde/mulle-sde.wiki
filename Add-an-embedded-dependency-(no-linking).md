@@ -10,7 +10,7 @@ mulle-sde dependency add --address src/farmhash --embedded https://github.com/mu
 mulle-sde fetch
 ```
 
-Then check that files are found and run update
+#### Check that files are found and run update
 
 ```
 mulle-sde find
@@ -20,5 +20,12 @@ mulle-sde update
 > Memo: You don't really need to do `fetch`, `find`, `update`. `craft` will do it all for you.
 
 
+#### Include header files in your project
 
+As the sources are part of you project include headers with `""` (not `<>`)
+
+```
+#include "farmhash.h"
+```
+ 
 

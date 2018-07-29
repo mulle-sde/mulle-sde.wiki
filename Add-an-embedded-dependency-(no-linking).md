@@ -19,10 +19,10 @@ mulle-sde update
 
 ### Handle uninteresting files 
 
-In this case `farmhash` provides `farmhash-test.c` which should not be part of the library. There are two options: 
+In this case `farmhash` provides `farmhash-test.c` which should not be part of the project. There are two options: 
 
 * ignore file
-* keep track of it , but keep it out of compiled sources
+* keep track of it, but keep it out of compiled sources
 
 ##### Ignore file
 

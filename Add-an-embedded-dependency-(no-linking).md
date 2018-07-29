@@ -29,7 +29,7 @@ In this case `farmhash` provides `farmhash-test.c` which should not be part of t
 Ignore the specific file with an ignore *patternfile*:
 
 ```
-echo "farmhash-test.c" | mulle-sde patternfile -i add -p 30 ignored -
+echo "farmhash-test.c" | mulle-sde patternfile add -p 30 ignored -
 ```
 
 ##### Capture file

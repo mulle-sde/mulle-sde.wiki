@@ -1,9 +1,9 @@
-Here is a real life example. The project [farmhash-c](https://github.com/mulle-c/farmhash-c) just contains a header and a source file. Creating a library for this seems excessive.
+Here is a real life example. The project [farmhash-c](https://github.com/mulle-c/farmhash-c) just contains two headers and two source files. Creating a library for this seems excessive.
 
 ### Embed into `src` directory
 
 * Use the `--address` option to place the dependency into the `src` source folder, so that the sources will be picked up by `mulle-sde update`.
-* Use the `--embedded` option, so that this dependency will not be part of the *buildorder* for mulle-craft.
+* Use the `--embedded` option, so that this isn't a "true" dependency that will be part of the *buildorder* for mulle-craft.
 
 ```
 mulle-sde dependency add --address src/farmhash --embedded https://github.com/mulle-c/farmhash-c/archive/mulle-c.tar.gz
@@ -48,5 +48,26 @@ As the sources are part of you project include headers with `""` (not `<>`)
 ```
 #include "farmhash.h"
 ```
- 
+
+### Make farmhash header files private
+
+You may not want to export the farmhash to public, so lets make them private. The next command will open *vi* or whatever `EDITOR` is configured. Add `src/farmhash/*.h` to the list of patterns.
+
+```
+mulle-sde patternfile edit 80-source--private-headers
+mulle-sde find
+mulle-sde update
+```
+
+## Modifications
+
+### Place farmhash outside of src
+
+If you don't want it plunked into `src` but like to keep it separate in its own folder, then you have to widen the path of `MULLE_MATCH_FIND_LOCATIONS` and add 'farmhash' to it.
+
+```
+mulle-sde environment --global set MULLE_MATCH_FIND_LOCATIONS '${MULLE_MATCH_FIND_LOCATIONS}:farmhash'
+```
+
+
 

@@ -59,14 +59,16 @@ mulle-sde find
 mulle-sde update
 ```
 
-## Modifications
+## Alternative
 
 ### Place farmhash outside of src
 
 If you don't want it plunked into `src` but like to keep it separate in its own folder, then you have to widen the path of `MULLE_MATCH_FIND_LOCATIONS` and add 'farmhash' to it.
 
 ```
+mulle-sde dependency add --embedded https://github.com/mulle-c/farmhash-c/archive/mulle-c.tar.gz
 mulle-sde environment --global set MULLE_MATCH_FIND_LOCATIONS '${MULLE_MATCH_FIND_LOCATIONS}:farmhash'
+mulle-sde environment list --output-eval
 ```
 
 

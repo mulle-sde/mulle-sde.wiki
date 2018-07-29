@@ -22,7 +22,7 @@ mulle-sde update
 In this case `farmhash` provides `farmhash-test.c` which should not be part of the library. There are two options: 
 
 * ignore file
-* create a new *patternfile* to keep track of it for creating a test target later on 
+* keep track of it , but keep it out of compiled sources
 
 ##### Ignore file
 

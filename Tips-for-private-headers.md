@@ -1,4 +1,8 @@
-* Do not `#include` or `#import` any headers in your private headers.
+>In mulle-sde library projects the public headers are placed into `include/<projectname>` 
+> but the private headers end up in `include/<projectname>private/`. Though a clean 
+> separation, it leads to problems when those headers include other headers.
+ 
+## Do not `#include` or `#import` any headers in your private headers.
 
 If you adhere to this convention with respect to publishing header files, your life becomes much easier.
 

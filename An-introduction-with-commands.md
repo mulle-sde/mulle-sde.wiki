@@ -57,6 +57,17 @@ mulle-sde clean dependency
 mulle-sde clean all
 mulle-sde craft
 ```
+## Tweak a dependency
+
+```
+mulle-sde dependency set zlib include zlib.h
+mulle-sde dependency set zlib mark no-os-darwin
+```
+## Tweak a library
+
+```
+mulle-sde libray set z aliases zlib
+``` 
 
 ## Troubleshoot 
 

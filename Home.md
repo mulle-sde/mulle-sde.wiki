@@ -36,6 +36,7 @@
 * [Header-only library or dependency](Header-only-library-or--dependency)
 * [Specify dependency build flags](Specify-dependency-build-flags)
 * [Specify the header to include](Specify-the-dependency-header)
+* [Mix dependency with library](Mix-dependency-with-library)
  
 ## Extension
 

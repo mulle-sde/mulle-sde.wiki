@@ -1,4 +1,4 @@
-You are starting your project with a blank sheet and you intend to use [MulleObjC](//github.com/mulle-objc/MulleObjC). This is what you would have to do:
+You are starting your project with a blank sheet and you intend to use [MulleObjC](//github.com/mulle-objc/MulleObjC). This is what you would have to do without mulle-sde:
 
 1. Download MulleObjC
 2. Download all missing dependencies of MulleObjC and the dependencies of the dependencies...

@@ -8,7 +8,7 @@ As Objective-C is also C, there is sometimes C code in your library you would li
 > and the ObjC .o files will be discarded. Linking with functions inside Objective-C files may 
 > not work though.
 
-The mulle-sde environment ideally would want to remove the "manual editing" of any #include statements, but generate the proper ones out of the mulle-sourcetree information.
+The mulle-sde environment ideally would want to remove the "manual editing" of any `#include` statements, but generate the proper ones out of the [mulle-sourcetree](//github.com/mulle-sde/mulle-sourcetree) information.
 
 ## Files
 
@@ -34,5 +34,20 @@ Header                         | Editable | Description
 The `-private` headers are supposed to be used by the implementation files `.m` or `.c` only. Header include statements for dependencies and libraries that are marked as `no-public` will appear in the generated private files only.
 
 The public headers are for inclusion in header `.h` files.
+
+#### Example
+
+`.h` file:
+
+```
+#include "include.h"
+```
+
+`.c` file:
+
+```
+#include "include-private.h"
+```
+
 
 

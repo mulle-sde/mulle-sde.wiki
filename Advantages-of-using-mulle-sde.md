@@ -26,5 +26,5 @@
 
 ## Disadvantages
 
-**mulle-sde** has little to no benefit for an existing project that has no dependencies and that you are loathe to reorganize to fit the mulle-sde workflow.
-
+* **mulle-sde** has little to no benefit for an existing project that has no dependencies and that you are loathe to reorganize to fit the mulle-sde workflow.
+* **mulle-sde** could be a bit faster. But on MINGW mulle-sde is really slow, due to Windows bad forking speed.

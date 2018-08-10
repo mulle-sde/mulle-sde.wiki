@@ -21,9 +21,9 @@ The way **mulle-sde** fetches and builds dependencies for steps 1-3 has already 
 
 ### Header
 
-Since **mulle-sde** has the information about the dependency, it is easy to generate the appropriate `#include <mulle-objc-runtime/mulle-objc-runtime.h>` line, if conventions are followed. This line is written into `src/_include-<project-name>.h` when you use mulle-sde with the **mulle-sde-c** extension. This header in turn gets included by `src/include.h`. `include.h` then gets included by the source files. 
+Since **mulle-sde** has the information about the dependency, it is easy to generate the appropriate `#include <mulle-objc-runtime/mulle-objc-runtime.h>` line, if conventions are followed. This line is written into `src/_<project>-include.h` when you use mulle-sde with the **mulle-sde-c** extension. This header in turn gets included by `src/include.h`. `include.h` then gets included by the source files. 
 
-Since changes to the dependencies only affect `_include-<project-name>.h`, your sources don't change, when dependencies appear and disappear. 
+Since changes to the dependencies only affect `_<project>-include.h`, your sources don't change, when dependencies appear and disappear. 
 
 > Coincidentally the project skeletons installed by 
 > [mulle-sde-developer](//github.com/mulle-sde/mulle-sde-developer) 

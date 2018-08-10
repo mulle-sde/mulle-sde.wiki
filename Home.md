@@ -12,11 +12,12 @@
 * [An introduction with commands](An-introduction-with-commands)
 * [Add a post-init hook](Add-a-post-init-hook)
 * [Change the project name](Change-the-project-name)
-* [Package management with cmake](Package-management-with-cmake)
+
 * [Remove mulle-sde from a project](Remove-mulle-sde-from-a-project)
 
 ## mulle-sde-developer
 
+* [Package management with cmake](Package-management-with-cmake)
 * [Tips for private headers](Tips-for-private-headers)
 * [include.h, import.h explained](include.h,-import.h-explained)
 

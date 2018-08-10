@@ -12,7 +12,7 @@ But this can be all done for you by **mulle-sde** and here is how:
 
 ```
 mulle-sde dependency add 'https://github.com/mulle-objc/MulleObjC/archive/latest.tar.gz'
-mulle-sde update
+mulle-sde craft
 ```
 
 ## Getting the header inclusion and the library link for free

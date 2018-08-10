@@ -20,7 +20,7 @@ mulle-sde dependency craftinfo --platform linux set zlib -+ CFLAGS -fPIC
 
 ### What technically happens
 
-Craftinfos are little auxiliary dependencies, that come with their own CMakeLists.txt. For each tweaked dependency there will be a new local dependency added to the project. This local dependency is placed into `craftinfo`.  
+Craftinfos are little local dependencies, that come with their own `CMakeLists.txt`. For each tweaked dependency there will be a new dependency added to the project. This dependency resides in the `craftinfo` folder.  
 
 > This is done with the *oneshot* extension mechanism. 
 

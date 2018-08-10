@@ -34,8 +34,8 @@
 
 * [Header-less C library or dependency](Header-less-C-library-or-dependency)
 * [Header-only library or dependency](Header-only-library-or--dependency)
-* [Specify dependency build flags](Specify-dependency-build-flags)
-* [Specify the header to include](Specify-the-dependency-header)
+* [Specify the dependency build flags](Specify-the-dependency-build-flags)
+* [Specify the dependency or library header](Specify-the-dependency-or-library-header)
 * [Mix dependency with library](Mix-dependency-with-library)
  
 ## Extension

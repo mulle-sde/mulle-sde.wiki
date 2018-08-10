@@ -33,21 +33,19 @@ Header                         | Editable | Description
 
 The `-private` headers are supposed to be used by the implementation files `.m` or `.c` only. Header include statements for dependencies and libraries that are marked as `no-public` will appear in the generated private files only.
 
-The public headers are for inclusion in header `.h` files.
+`.c` file:
 
-#### Example
+```
+#include "include-private.h" /* will also include "include.h" */
+```
+
+The public headers are for inclusion in header `.h` files. These are the symbols your library users will 
+be exposed to.
 
 `.h` file:
 
 ```
 #include "include.h"
 ```
-
-`.c` file:
-
-```
-#include "include-private.h"
-```
-
 
 

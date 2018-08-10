@@ -4,11 +4,11 @@ This can be done by supplying a *craftinfo*.
 
 As the canonical example, `zlib` needs to be built with C compiler flag `-fPIC` on linux, so it can be part of a shared library. We could fork `zlib` and patch the Makefile, but we can do it easier with a *craftinfo*.
 
-#### Get list of known craftinfo keys
+### Get list of known craftinfo keys
 
 `mulle-make definition keys` will output a list of known craftinfo keys. Of most interest are usually `CFLAGS`, `LDFLAGS` or `CONFIGUREFLAGS`. You can also specify your own custom keys, that will be passed to the buildsystem when **mulle-make** is invoked by **mulle-craft**.
 
-#### Tweak a key for linux
+### Tweak a key
 
 We want to add `-fPIC` to the `CFLAGS` when building on linux. 
 
@@ -18,7 +18,7 @@ mulle-sde dependency craftinfo --platform linux set zlib -+ CFLAGS -fPIC
 
 > If this tweak was valid on all platforms, you'd remove the `--platform linux` part from the command.
 
-#### What technically happens
+### What technically happens
 
 Craftinfos are little auxiliary dependencies, that come with their own CMakeLists.txt. For each tweaked dependency there will be a new local dependency added to the project. This local dependency is placed into `craftinfo`.  
 

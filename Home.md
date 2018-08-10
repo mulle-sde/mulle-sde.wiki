@@ -2,7 +2,7 @@
 
 * [mulle-sde what is it ?](mulle-sde,-what-is-it-%3F)
 * [What does the other stuff do ?](What-does-the-other-stuff-do-%3F)
-* [Package management with cmake](Package-management-with-cmake)
+
 * [Why not just use docker ?](Why-not-just-use-docker-%3F)
 * [Advantages of using mulle-sde](Advantages-of-using-mulle-sde)
 
@@ -13,7 +13,8 @@
 * [An introduction with commands](An-introduction-with-commands)
 * [Add a post-init hook](Add-a-post-init-hook)
 * [Change the project name](Change-the-project-name)
-* [Embed remote projects](Add-an-embedded-dependency-(no-linking))
+* [Package management with cmake](Package-management-with-cmake)
+* [Embed remote project sources](Add-an-embedded-dependency-(no-linking))
 * [Remove mulle-sde from a project](Remove-mulle-sde-from-a-project)
 
 ## mulle-sde-developer

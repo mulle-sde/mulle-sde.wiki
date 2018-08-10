@@ -13,7 +13,6 @@
 * [Add a post-init hook](Add-a-post-init-hook)
 * [Change the project name](Change-the-project-name)
 * [Package management with cmake](Package-management-with-cmake)
-* [Embed remote project sources](Add-an-embedded-dependency-(no-linking))
 * [Remove mulle-sde from a project](Remove-mulle-sde-from-a-project)
 
 ## mulle-sde-developer
@@ -32,11 +31,13 @@
 
 ## Dependency
 
+* [Embed remote project sources](Add-an-embedded-dependency-(no-linking))
 * [Header-less C library or dependency](Header-less-C-library-or-dependency)
 * [Header-only library or dependency](Header-only-library-or--dependency)
 * [Specify the dependency build flags](Specify-the-dependency-build-flags)
 * [Specify the dependency or library header](Specify-the-dependency-or-library-header)
 * [Mix dependency with library](Mix-dependency-with-library)
+
  
 ## Extension
 

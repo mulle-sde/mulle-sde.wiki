@@ -6,6 +6,7 @@ You are starting your project with a blank sheet and you intend to use [MulleObj
 4. Now you can `#import <MulleObjC/MulleObjC.h>` in your source
 5. Add -lMulleObjC statement for the linker
 6. Add -l statements for all the dependencies
+7. Add platform specific -l statements (e.g. -lpthread on linux, but not on darwin)
 
 But this can be all done for you by **mulle-sde** and here is how:
 

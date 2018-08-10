@@ -1,4 +1,4 @@
-If your dependency is called `zlib`, by default mulle-sde (or mulle-sde-developer for that matter) will expect the header to be included as `#include <zlib/zlib.h>` respectively residing in the filesyste as `${DEPENDENCY_DIR}/include/zlib/zlib.h`. But `zlib.h` is actually a top-level header and is `#include <zlib.h>`.
+If your dependency is called `zlib`, by default **mulle-sde** will expect the header to reside in the filesystem as `${DEPENDENCY_DIR}/include/zlib/zlib.h` and emit `#include <zlib/zlib.h>`. But `zlib.h` is actually a top-level header and the emitted code should be `#include <zlib.h>`.
 
 This can be easily fixed with
 

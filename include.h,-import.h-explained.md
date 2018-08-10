@@ -27,3 +27,12 @@ Header                         | Editable | Description
 `_<project>-include-private.h` | NO       | As above, but included by `include-private.h`
 `_<project>-import.h`          | NO       | As above, but included by `import.h`
 `_<project>-import-private.h`  | NO       | As above, but included by `import-private.h`
+
+
+## Private #include and #import
+
+The `-private` headers are supposed to be used by the implementation files `.m` or `.c` only. Header include statements for dependencies and libraries that are marked as `no-public` will appear in the generated private files only.
+
+The public headers are for inclusion in header `.h` files.
+
+

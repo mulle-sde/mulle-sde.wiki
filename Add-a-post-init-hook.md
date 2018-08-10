@@ -5,6 +5,9 @@ This example sets the `MULLE_FETCH_SEARCH_PATH` for local development on a per h
 ```
 #! /bin/sh
 
-mulle-sde environment --host set MULLE_FETCH_SEARCH_PATH  \
-'/home/src/srcO/mulle-c:/home/src/srcO/mulle-objc:/home/src/srcO/MulleFoundation'
+searchpath="/home/src/srcO/mulle-c"
+searchpath="/home/src/srcO/mulle-objc:${searchpath}"
+searchpath="/home/src/srcO/MulleFoundation:${searchpath}"
+
+mulle-sde environment --host set MULLE_FETCH_SEARCH_PATH "${searchpath}" 
 ```

@@ -6,7 +6,7 @@ As the canonical example, `zlib` needs to be built with C compiler flag `-fPIC` 
 
 ### Get list of known craftinfo keys
 
-`mulle-make definition keys` will output a list of known craftinfo keys. Of most interest are usually `CFLAGS`, `LDFLAGS` or `CONFIGUREFLAGS`. You can also specify your own custom keys, that will be passed to the buildsystem when **mulle-make** is invoked by **mulle-craft**.
+`mulle-make definition keys` will output a list of known craftinfo keys. Of most interest are usually `CFLAGS`, `LDFLAGS` or `CONFIGUREFLAGS`. You can also specify your own custom keys to be passed to *mulle-make**.
 
 ### Tweak a key
 

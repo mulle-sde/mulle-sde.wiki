@@ -2,7 +2,7 @@ You may need to tweak the build process of a dependency for a certain platform o
 
 This can be done by supplying a *craftinfo*.
 
-As the canonical example, `zlib` needs to be built with the -fPIC file on linux, so it can be part of a shared library. We could fork `zlib` and patch the Makefile, but we can do it easier with a *craftinfo*.
+As the canonical example, `zlib` needs to be built with C compiler flag `-fPIC` on linux, so it can be part of a shared library. We could fork `zlib` and patch the Makefile, but we can do it easier with a *craftinfo*.
 
 #### Get list of known craftinfo keys
 

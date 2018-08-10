@@ -18,7 +18,7 @@ mulle-sde dependency craftinfo --platform linux set zlib -+ CFLAGS -fPIC
 
 > If this tweak was valid on all platforms, you'd remove the `--platform linux` part from the command.
 
-### What technically happens
+## What technically happens
 
 Craftinfos are little local dependencies, that come with their own `CMakeLists.txt`. For each tweaked dependency there will be a new dependency added to the project. This dependency resides in the `craftinfo` folder.  
 

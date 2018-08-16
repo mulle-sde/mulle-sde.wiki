@@ -18,7 +18,7 @@
 
 * [Package management with cmake](Package-management-with-cmake)
 * [Tips for private headers](Tips-for-private-headers)
-* [include.h, import.h explained](include.h,-import.h-explained)
+* [include.h, import.h explanation and tweakage](include.h,-import.h-explaination-and-tweakage)
 
 # Concepts
 

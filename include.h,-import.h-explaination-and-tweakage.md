@@ -71,6 +71,24 @@ mulle-sde environment --global set MULLE_SDE_INCLUDE_FILENAME NONE
 mulle-sde environment --global set MULLE_SDE_INCLUDE_PRIVATE_FILENAME NONE
 ```
 
+IMPORTANT: This is not enough. You will now need to edit `cmake/HeadersAndSources.cmake` and remove the generated headers from `PUBLIC_HEADERS` and `PRIVATE_HEADERS`:
+
+```
+# add ignored headers back in
+set( PUBLIC_HEADERS
+"src/_<project>-import.h"
+"src/_<project>-include.h"
+${PUBLIC_HEADERS}
+)
+
+set( PRIVATE_HEADERS
+"src/_<project>-import-private.h"
+"src/_<project>-include-private.h"
+${PRIVATE_HEADERS}
+)
+```
+
+
 > This script is run during the **sourcetree** update phase. Check with 
 > `mulle-sde environment get MULLE_SDE_UPDATE_CALLBACKS`, if the the sourcetree phase is 
 > included in `mulle-sde update`.

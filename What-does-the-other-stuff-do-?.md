@@ -64,3 +64,5 @@ These are plugins not extensions though.
 When you start a new project your choice of extensions determines, which build system is going to be used and which is the main language to develop for. Extensions can also add helpful things like travis-ci support, default LICENSE files etc.pp.
 
 Let's say I need to write something in [go](https://en.wikipedia.org/wiki/Go_(programming_language)). I need to configure mulle-monitor for the `.go` file extension. I would do that by writing a mulle-sde "runtime extension" for go. I might not be able to use `cmake` but might need something else instead, lets say [meson](//mesonbuild.com/). I have to write a mulle-sde "buildtool extension" to create meson Makefiles. 
+
+[Continue](Advantages-of-using-mulle-sde)

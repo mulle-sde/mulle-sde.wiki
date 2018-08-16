@@ -65,10 +65,10 @@ Header                         | Environment
 So to turn off all header generation:
 
 ```
-mulle-sde environment --global MULLE_SDE_IMPORT_FILENAME NONE
-mulle-sde environment --global MULLE_SDE_IMPORT_PRIVATE_FILENAME NONE
-mulle-sde environment --global MULLE_SDE_INCLUDE_FILENAME NONE
-mulle-sde environment --global MULLE_SDE_INCLUDE_PRIVATE_FILENAME NONE
+mulle-sde environment --global set MULLE_SDE_IMPORT_FILENAME NONE
+mulle-sde environment --global set MULLE_SDE_IMPORT_PRIVATE_FILENAME NONE
+mulle-sde environment --global set MULLE_SDE_INCLUDE_FILENAME NONE
+mulle-sde environment --global set MULLE_SDE_INCLUDE_PRIVATE_FILENAME NONE
 ```
 
 > This script is run during the **sourcetree** update phase. Check with 

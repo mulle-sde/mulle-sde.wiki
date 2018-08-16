@@ -53,16 +53,23 @@ be exposed to.
 
 The generation of the header files is done by [c-sourcetree-update](https://github.com/mulle-sde/mulle-sde-developer/blob/release/src/mulle-sde/c-cmake/share/bin/c-sourcetree-update), which is part of `mulle-sde-developer/c-cmake`.
 
-> This script is run during the **sourcetree** update phase. Check to see if 
-> the `MULLE_SDE_UPDATE_CALLBACKS` includes the sourcetree phase.
-
 The header generation can be selectively turned off by setting these environment variables to `NONE`:
 
 Header                         | Environment 
 -------------------------------|-----------------------------
-`_<project>-include.h`         | `MULLE_SDE_INCLUDE_FILENAME`
-`_<project>-include-private.h` | `MULLE_SDE_INCLUDE_PRIVATE_FILENAME`
 `_<project>-import.h`          | `MULLE_SDE_IMPORT_FILENAME` 
 `_<project>-import-private.h`  | `MULLE_SDE_IMPORT_PRIVATE_FILENAME`
+`_<project>-include.h`         | `MULLE_SDE_INCLUDE_FILENAME`
+`_<project>-include-private.h` | `MULLE_SDE_INCLUDE_PRIVATE_FILENAME`
 
+So to turn header generation:
+```
+mulle-sde environment --global MULLE_SDE_IMPORT_FILENAME NONE
+mulle-sde environment --global MULLE_SDE_IMPORT_PRIVATE_FILENAME NONE
+mulle-sde environment --global MULLE_SDE_INCLUDE_FILENAME NONE
+mulle-sde environment --global MULLE_SDE_INCLUDE_PRIVATE_FILENAME NONE
+```
 
+> This script is run during the **sourcetree** update phase. Check with 
+> `mulle-sde environment get MULLE_SDE_UPDATE_CALLBACKS`, if the the sourcetree phase is 
+> included in `mulle-sde update`.

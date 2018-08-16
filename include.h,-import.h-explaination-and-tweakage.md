@@ -73,7 +73,7 @@ mulle-sde environment --global set MULLE_SDE_INCLUDE_FILENAME NONE
 mulle-sde environment --global set MULLE_SDE_INCLUDE_PRIVATE_FILENAME NONE
 ```
 
-#### Remove headers from cmake files
+#### Remove generated headers from cmake
  
 You will need to edit `cmake/HeadersAndSources.cmake` and remove the generated headers from `PUBLIC_HEADERS` and `PRIVATE_HEADERS`:
 

@@ -53,6 +53,8 @@ be exposed to.
 
 The generation of the header files is done by [c-sourcetree-update](https://github.com/mulle-sde/mulle-sde-developer/blob/release/src/mulle-sde/c-cmake/share/bin/c-sourcetree-update), which is part of `mulle-sde-developer/c-cmake`.
 
+#### Disable header generation
+
 The header generation can be selectively turned off by setting these environment variables to `NONE`:
 
 Header                         | Environment 
@@ -71,7 +73,7 @@ mulle-sde environment --global set MULLE_SDE_INCLUDE_FILENAME NONE
 mulle-sde environment --global set MULLE_SDE_INCLUDE_PRIVATE_FILENAME NONE
 ```
 
-#### Edit `cmake/HeadersAndSources.cmake`
+#### Remove headers from cmake files
  
 You will need to edit `cmake/HeadersAndSources.cmake` and remove the generated headers from `PUBLIC_HEADERS` and `PRIVATE_HEADERS`:
 

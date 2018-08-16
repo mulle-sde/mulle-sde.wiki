@@ -7,7 +7,7 @@ As Objective-C is also C, there is sometimes C code in your library you would li
 > If you link an Objective-C library without "all load", then the C .o files will be linked 
 > and the ObjC .o files will be discarded. Linking with functions inside Objective-C files may 
 > not work though.
-d
+
 The mulle-sde environment ideally would want to remove the "manual editing" of any `#include` statements, but generate the proper ones out of the [mulle-sourcetree](//github.com/mulle-sde/mulle-sourcetree) information.
 
 ## Files
@@ -62,7 +62,8 @@ Header                         | Environment
 `_<project>-include.h`         | `MULLE_SDE_INCLUDE_FILENAME`
 `_<project>-include-private.h` | `MULLE_SDE_INCLUDE_PRIVATE_FILENAME`
 
-So to turn header generation:
+So to turn off all header generation:
+
 ```
 mulle-sde environment --global MULLE_SDE_IMPORT_FILENAME NONE
 mulle-sde environment --global MULLE_SDE_IMPORT_PRIVATE_FILENAME NONE

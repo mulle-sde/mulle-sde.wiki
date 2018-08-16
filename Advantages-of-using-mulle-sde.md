@@ -24,7 +24,8 @@
 * use the plug-and-play architecture of **mulle-sde-developer**, to add and remove dependencies transparently. No need to add `#include` statements or linker configurations manually. 
 * allows your source files to become **motile**. Move sources between libraries and projects at will without having to touch them
 
-## Disadvantages
+## Disadvantages of mulle-sde
 
 * **mulle-sde** has little to no benefit for an existing project that has no dependencies and that you are loathe to reorganize to fit the mulle-sde workflow.
 * **mulle-sde** could be a bit faster. But on MINGW mulle-sde is really slow, due to Windows bad forking speed.
+* You need to learn something new and very different

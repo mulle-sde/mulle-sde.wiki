@@ -12,3 +12,11 @@ mulle-sde dependency mark <url> no-link
 ```
 
 > This should be valid for all languages and extensions, that support the `no-link` mark.
+
+## It's just a single file!
+
+OK, OK just get the URL of the raw single file like f.e. `https://raw.githubusercontent.com/mulle-objc/MulleObjC/release/src/ns_objc_type.h`. Place it in your sourcetree, like it was yours:
+
+```
+mulle-sde dependency add --embedded --nodetype file --address src/my-type-now.h https://raw.githubusercontent.com/mulle-objc/MulleObjC/release/src/ns_objc_type.h
+```

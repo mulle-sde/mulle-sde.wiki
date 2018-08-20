@@ -14,5 +14,8 @@ mulle-sde dependency mark <url> no-link
 OK, OK just get the URL of the raw single file like f.e. `https://raw.githubusercontent.com/mulle-objc/MulleObjC/release/src/ns_objc_type.h`. Place it in your `${PROJECT_SOURCE_DIR}` like it was yours:
 
 ```
-mulle-sde dependency add --embedded --nodetype file --address '${PROJECT_SOURCE_DIR}/my-type-now.h' https://raw.githubusercontent.com/mulle-objc/MulleObjC/release/src/ns_objc_type.h
+mulle-sde dependency add --embedded \
+                         --nodetype file \
+                         --address '${PROJECT_SOURCE_DIR}/my-type-now.h' 
+                         https://raw.githubusercontent.com/mulle-objc/MulleObjC/release/src/ns_objc_type.h
 ```

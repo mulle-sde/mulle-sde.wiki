@@ -22,7 +22,7 @@
 ### Advantages of mulle-sde with cmake and C languages
 
 * use the plug-and-play architecture of **mulle-sde-developer**, to add and remove dependencies transparently. No need to add `#include` statements or linker configurations manually. 
-* allows your source files to become **motile**. Move sources between libraries and projects at will without having to touch them
+* allows your source files to become **motile**. Move sources between libraries and projects at will without a need to edit them
 
 ## Disadvantages of mulle-sde
 

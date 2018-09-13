@@ -6,7 +6,7 @@ As explained up till now **mulle-sde** is something like a meta-build system. A 
 
 ### Maintaining source and header files
 
-One important aspect of an IDE like Xcode or Visual Studio is the creation and maintainance of a "Makefile" (to use a general term). Unfortunately there is lot of hidden proprietarty magic involved in this, which actually ties you to your IDE vendor. You will notice how much, when you try to migrate ...
+One important aspect of an IDE like Xcode or Visual Studio is the creation and maintenance of a "Makefile" (to use a general term). Unfortunately there is lot of hidden proprietary magic involved in this, which actually ties you to your IDE vendor. You will notice how much, when you try to migrate ...
 
 So that's where **mulle-match** comes in. A cmake file in my projects looks like this, when it is concerned with source files:
 
@@ -47,7 +47,7 @@ Running "update" in a shell, separate from your editor, could become a bit tedio
 
 ### Maintaining project settings
 
-All the mulle-sde tools are fairly configurable by environment variables. If I had only one project to maintain, I could put these values into `~/.profile`, but that doesn't work well when I decide on starting a second one... But with [env -i](//en.wikipedia.org/wiki/Env) it is possible to wipe the current environment and then I can source in a project related profile file and have a reproducable environment in a shell for each project. And that is what **mulle-env** is for.
+All the mulle-sde tools are fairly configurable by environment variables. If I had only one project to maintain, I could put these values into `~/.profile`, but that doesn't work well when I decide on starting a second one... But with [env -i](//en.wikipedia.org/wiki/Env) it is possible to wipe the current environment and then I can source in a project related profile file and have a reproduceable environment in a shell for each project. And that is what **mulle-env** is for.
 
 ### Tweaking with craftinfo files
 

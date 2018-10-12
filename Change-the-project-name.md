@@ -1,4 +1,5 @@
-Your project is called "foo" but you want to rename it to "bar".
+Your project is called "foo" but you want to rename it to "bar" or you forked off a project and want to 
+rename it.
 
 ## Change `PROJECT_NAME`
 
@@ -40,3 +41,11 @@ mulle-sde update
 
 Check the newly generated files like `_bar-dependencies.h` and remove the old ones.
 
+
+## Reset sourcetree UUIDs
+
+This step is only required if you made a copy of your project and you are renaming it.
+
+```
+mulle-sourcetree -e reuuid
+```

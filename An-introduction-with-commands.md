@@ -57,6 +57,11 @@ mulle-sde clean dependency
 mulle-sde clean all
 mulle-sde craft
 ```
+## Copy a dependency from another mulle-sde project
+
+```
+eval `(cd other ; mulle-sourcetree -e list --output-cmd `
+```
 
 ## Troubleshoot 
 

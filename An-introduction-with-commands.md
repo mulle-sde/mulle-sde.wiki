@@ -59,8 +59,11 @@ mulle-sde craft
 ```
 ## Copy a dependency from another mulle-sde project
 
+Copy/paste the output into your project shell
+
 ```
-eval `(cd other ; mulle-sourcetree -e list --output-cmd `
+cd other
+mulle-sourcetree -e list --output-cmd | grep whatever
 ```
 
 ## Troubleshoot 

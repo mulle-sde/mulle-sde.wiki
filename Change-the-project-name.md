@@ -32,6 +32,10 @@ The next operation is somewhat dangerous, as it will clobber Makefiles.
 mulle-sde -f reinit --allow-project
 ```
 
+> Or hand-edit `cmake/DependenciesAndLibraries.cmake ` `cmake/HeadersAndSources.cmake` 
+> and run `mulle-sde -f upgrade`. Check that `share/cmake` files have been upgraded.
+
+
 ## Run update to reflect name change back to generated files
 
 

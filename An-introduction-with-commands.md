@@ -57,14 +57,6 @@ mulle-sde clean dependency
 mulle-sde clean all
 mulle-sde craft
 ```
-## Copy a dependency from another mulle-sde project
-
-Copy/paste the output into your project shell
-
-```
-cd other
-mulle-sourcetree -e list --output-cmd | grep whatever
-```
 
 ## Troubleshoot 
 

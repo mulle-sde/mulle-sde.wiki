@@ -43,11 +43,13 @@
  
 ## Extension
 
+* [Add an init script](Add-an-init-script)
 * [Anatomy of an extension](Anatomy-of-an-extension)
 * [Creating an extension](Creating-an-extension)
 * [Distributing an extension](Distributing-an-extension)
 * [Extension types](Extension-types)
 * [Location of extensions](Location-of-extensions)
+
 
 ## Subproject
 

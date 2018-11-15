@@ -14,6 +14,8 @@
 * [Change the project name](Change-the-project-name)
 * [Remove mulle-sde from a project](Remove-mulle-sde-from-a-project)
 * [Sublime Text build system](Sublime-Text---Build-system)
+* [Use a script to craft](Use-a-script-to-craft)
+
 
 ## mulle-sde-developer
 

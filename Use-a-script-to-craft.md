@@ -57,3 +57,8 @@ cd craftinfo/my-dependency/bin
 mv my-dependency-build.sh.example my-dependency-build.sh
 ```
 
+## Enable script use
+
+`mulle-sde environment MULLE_SDE_USE_SCRIPT YES`
+
+

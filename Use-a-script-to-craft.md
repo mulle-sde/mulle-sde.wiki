@@ -18,13 +18,13 @@ buildscript --build-dir "'${builddir}'" \
             "'${command}'"
 ```
 
-Parameter           | Description
---------------------|------------------
---build-dir <dir>   | Your build directory where intermediates are stored.
---install-dir <dir> | The root where your build should place the products. Like configures `--prefix`
---configuration <c> | Either "Release" or "Debug". Could be something else in theory like "Profile".
---sdk <sdk>         | SDK to use, a macos specific value ususally used for the compilers `-isysroot` flag.
-`command`           | Will be either "build" or "install". Actually will be "install" in 99% of all cases
+Parameter             | Description
+----------------------|------------------
+`--build-dir <dir>`   | Your build directory where intermediates are stored.
+`--install-dir <dir>` | The root where your build should place the products. Like configures `--prefix`
+`--configuration <c>` | Either "Release" or "Debug". Could be something else in theory like "Profile".
+`--sdk <sdk>`         | SDK to use, a macos specific value ususally used for the compilers `-isysroot` flag.
+`command`             | Will be either "build" or "install". Actually will be "install" in 99% of all cases
 
 
 ## Script build a project

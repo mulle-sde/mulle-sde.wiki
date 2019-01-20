@@ -4,13 +4,12 @@ These are the top level files, `mulle-sde` takes into account during `mulle-sde 
 
 File            | Required | Description
 ----------------|----------|--------------
-`dependency`    | NO       | Add dependencies to a project, see `mulle-sde dependency help`
+`dependencies`  | NO       | Add dependencies to a project, see `mulle-sde dependency help`
 `environment`   | NO       | Add environment variables to a project, see `mulle-sde environment help`. These variables take part in template expansion.
 `inherit`       | NO       | Specify an extension of the same type to inherit from. Specify as `<vendor>/<extensionname>`. E.g. `mulle-sde/c`. In a *meta* extension, you can specify multiple extensions to inherit. You must add the *extension* type, separated by a semicolon to the line. e.g. `mulle-sde/c;runtime`. **It is important to specify the runtime extension ahead of a buildtool extension**`
 `inheritmarks`  | NO       | You can selectively turn off features from the extensions you inherit from with this setting. e.g. `no-sourcetree` will not ignore `library` and `dependency` from inherited extensions.
 `library`       | NO       | Add libraries to a project, see `mulle-sde library help`
-`optionaltool`  | NO       | Add optional tools to a project, see `mulle-sde tool help`
-`tool`          | NO       | Add tools to a project, see `mulle-sde tool help`
+`tool`          | NO       | Add tools to a project, see `mulle-sde tool help`. Each line specifies a tool. Make a a tool with `<toolname>;optional`. Remove a previously specified tool with  `<toolname>;remove`. You can additionally specify per-OS tools by adding a file `tool.<os-name>`. e.g. `tool.darwin`. 
 `type`          | YES      | Every extension must have a `type` file in it's folder root. It will specify one of `buildtool`, `common`, `extra`, `meta`, `runtime`
 `usage`         | NO       | Information for your extension, shown by `mulle-sde extension usage`.
 `version`       | YES      | Version of your extension in major.minor.patch format
@@ -25,17 +24,17 @@ Folder               | Description
 `demo/<type>`        | These folders contain "fluff" demo files for each project type, that a user can live without. The contents are recursively copied to the project directory. During an upgrade demo files will not be re-installed. 
 `demo/all`           | This folder also contains "fluff" demo, that are always installed regardless of project type. 
 `project/<type>`     | These folders are like the demo subfolders. But they contain necessary files. During an upgrade, these files will not be re-installed, except if the user indicates to do so. Files in this folder don't clobber existing files. There can also be a `all` folder  in project.
-`env`                | The contents of this folder are installed into `.mulle-env/share`. These files are always upgradable.
-`share`              | The contents of this folder are installed into `.mulle-sde/share`. These files are always upgradable.
+`etc`                | The contents of this folder are installed into `.mulle/etc`. These files are not upgradable.
+`share`              | The contents of this folder are installed into `.mulle/share`. These files are always upgradable.
 
 There are a few important subdirectories of **share**:
 
-Share subfolder      | Description
----------------------|-------------
-`share/libexec`      | Put tasks here
-`share/bin`          | Put callbacks and other scripts here
-`share/ignore.d`     | Put negative patternfiles here
-`share/match.d`      | Put positive patternfiles here
+Share subfolder         | Description
+------------------------|-------------
+`share/monitor/libexec` | Put tasks here
+`share/monitor/bin`     | Put callbacks and other scripts here
+`share/match/ignore.d`  | Put negative patternfiles here
+`share/match/match.d`   | Put positive patternfiles here
 
 The user may chose to skip installation of demo files with `--no-demo`.
 

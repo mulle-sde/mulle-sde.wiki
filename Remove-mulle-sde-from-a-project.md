@@ -3,7 +3,7 @@
 You want to provide the dependencies yourself, so get rid of possibly downloaded projects:
 
 ```
-mulle-sde clean fetch
+mulle-sde clean tidy
 ```
 
 At this point you can still execute `mulle-sde` commands, but the dependencies would just be fetched again.
@@ -22,11 +22,11 @@ ls -lR .mulle-make* # look for other platforms
 ## Remove information directories.
 
 ```
-find .  \( -name ".mulle-env" -o -name ".mulle-sde" -o -name ".mulle-sourcetree" \) -type d -exec rm -rf {} \;
-find .  \( -name ".mulle-make*" \) -depth 1 -type d -exec rm -rf {} \;rm -rf .mulle-make*
+find .  \( -name ".mulle" \) -type d -exec rm -rf {} \;
+find .  \( -name "craftinfo" \) -depth 1 -type d -exec rm -rf {} \;
 ```
 Now you will not be able to run mulle-sde commands anymore. You would have to `mulle-sde init` again.
-Your project will still compile though, if the dependencies are available from elsewhere and the information in .mulle-make has been moved into the Makefiles. 
+Your project will still compile though, if the dependencies are available from elsewhere and the information in mulle-make definition files has been moved into the Makefiles. 
 
 ## Remove transient directories
 

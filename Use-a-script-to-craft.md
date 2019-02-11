@@ -88,8 +88,6 @@ make
 make install
 ```
 
-```
-
 ## Enable script use
 
 Finally enable this project to use scripts, which are by default turned off.

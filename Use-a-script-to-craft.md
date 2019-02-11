@@ -8,12 +8,12 @@ So you can't walk away from mulle-sde, but there is a way out if all available c
 
 ## Anatomy of a build script
 
-Your script will be called like this:
+Your script will be called like this.
 
 ```
 buildscript --build-dir "'${builddir}'" \
-            --install-dir "'${dstdir}'" \
             --configuration "'${configuration}'" \
+            --install-dir "'${dstdir}'" \
             --sdk "'${sdk}'" \
             "'${command}'"
 ```
@@ -54,7 +54,7 @@ After adding an openssl version with `mulle-sde depedency add https://www.openss
 mulle-sde dependency craftinfo set openssl BUILD_SCRIPT openssl-build.sh
 ```
 
-This will create a craftinfo directory, with a demo buildscript in bin. It is important that the script name
+This will create a craftinfo directory, with a demo build-script in bin. It is important that the script name
 given to `dependency craftinfo set` is correct:
 
 ```
@@ -62,7 +62,7 @@ cd craftinfo/openssl/bin
 mv openssl-build.sh.example openssl-build.sh
 ```
 
-Now we change the prefix to the parameter we get as `--install-dir <directory>`:
+Now we change the openssl prefix to the parameter we get as `--install-dir <directory>`:
 
 ```
 cat <<EOF > openssl-build.sh

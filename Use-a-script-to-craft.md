@@ -27,17 +27,18 @@ Parameter             | Description
 `command`             | Will be either "build" or "install". Actually will be "install" in 99% of all cases
 
 
-## Script build a project
+## Installing a build script
 
-Define your build script with `mulle-sde definition set BUILD_SCRIPT <script>`.
-Ensure that the script is in your path. Preferably use an absolute path. This absolute path will 
-be evaluated at compile time:
+### Enable script use
+
+First enable the use of scripts for this project. Scripts are by default turned off.
 
 ```
-mulle-sde definition set BUILD_SCRIPT '${PROJECT_DIR}/bin/my-buildscript.sh'
+mulle-sde environment --global set MULLE_CRAFT_USE_SCRIPT YES
 ```
 
-## Script build a dependency
+
+### Build script for a dependency
 
 In this example we build `openssl` with the supplied [config](https://github.com/openssl/openssl/blob/master/INSTALL) script and make. Their installation instructions are:
 
@@ -88,12 +89,16 @@ make
 make install
 ```
 
-## Enable script use
+### Build script for a project
 
-Finally enable this project to use scripts, which are by default turned off.
+> A build script for the main project is probably the rarer case.
+
+Define your build script with `mulle-sde definition set BUILD_SCRIPT <script>`.
+Ensure that the script is in your path. Preferably use an absolute path. This absolute path will 
+be evaluated at compile time:
 
 ```
-mulle-sde environment --global set MULLE_CRAFT_USE_SCRIPT YES
+mulle-sde definition set BUILD_SCRIPT '${PROJECT_DIR}/bin/my-buildscript.sh'
 ```
 
 

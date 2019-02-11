@@ -39,23 +39,63 @@ mulle-sde definition set BUILD_SCRIPT '${PROJECT_DIR}/bin/my-buildscript.sh'
 
 ## Script build a dependency
 
-Define your build script like so:
+In this example we build `openssl` with the supplied [config](https://github.com/openssl/openssl/blob/master/INSTALL) script and make. Their installation instructions are:
 
 ```
-mulle-sde dependency craftinfo set my-dependency BUILD_SCRIPT my-dependency-build.sh
+$ ./config --prefix=/opt/openssl --openssldir=/usr/local/ssl
+$ make
+$ make test
+$ make install
 ```
 
-This will create a craftinfo directory, with a demo buildscript.
+After adding an openssl version with `mulle-sde depedency add https://www.openssl.org/source/openssl-1.1.1a.tar.gz`, we define the build script with 
 
 ```
-cd craftinfo/my-dependency/bin
-mv my-dependency-build.sh.example my-dependency-build.sh
+mulle-sde dependency craftinfo set openssl BUILD_SCRIPT openssl-build.sh
+```
+
+This will create a craftinfo directory, with a demo buildscript in bin. It is important that the script name
+given to `dependency craftinfo set` is correct:
+
+```
+cd craftinfo/openssl/bin
+mv openssl-build.sh.example openssl-build.sh
+```
+
+Now we change the prefix to the parameter we get as `--install-dir <directory>`:
+
+```
+cat <<EOF > openssl-build.sh
+#! /bin/sh
+while [ $# -ne 0 ]
+do
+   case "$1" in
+      --install-dir)
+         shift
+
+         INSTALL_DIR="$1"
+      ;;
+   esac
+
+   shift
+done
+
+
+[ -z "${INSTALL_DIR}" ] && echo "install-dir is empty" >&2  && exit 1
+
+./config --prefix="${INSTALL_DIR}" --openssldir="${INSTALL_DIR}"
+make
+make install
+```
+
 ```
 
 ## Enable script use
 
+Finally enable this project to use scripts, which are by default turned off.
+
 ```
-mulle-sde environment MULLE_SDE_USE_SCRIPT YES
+mulle-sde environment --global set MULLE_CRAFT_USE_SCRIPT YES
 ```
 
 

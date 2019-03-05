@@ -35,7 +35,7 @@
 
 ## Dependency
 
-* [Copy dependencies](Copy-dependencies-from-another-project)
+* [Copy dependencies from another project](Copy-dependencies-from-another-project)
 * [Embed remote project sources](Add-an-embedded-dependency-(no-linking))
 * [Header-less C library or dependency](Header-less-C-library-or-dependency)
 * [Header-only library or dependency](Header-only-library-or--dependency)

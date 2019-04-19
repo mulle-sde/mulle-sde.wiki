@@ -22,3 +22,6 @@ If you only have one project:
    "working_dir": "${project_path:${folder}}"
 }
 ```
+
+File Regular Expression editor: [File_regex](https://regex101.com/r/eC8eU4/36)
+

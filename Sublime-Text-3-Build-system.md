@@ -3,7 +3,7 @@ This is a [Sublime Text 3 build system](https://www.sublimetext.com/docs/3/build
 ```
 {
    "shell_cmd": "MULLE_NO_COLOR=YES mulle-sde craft",
-   "file_regex": "[.][.][/][.][.][/](.+[^:]):(\\d+):(\\d+): (?:fatal )?((?:error|warning): .+)$",
+   "file_regex": "(?>^\\.\\.\\/\\.\\.\\/)?(.+[^:]):(\\d+):(\\d+): (?:fatal )?((?:error|warning): .+)$",
    "path": "${project_path}/dependency/Debug/bin:${project_path}/dependency/bin;$PATH"
    "keyfiles": ".mulle/share/sde/extension",
    "working_dir": "${file_path:${folder}}"
@@ -16,7 +16,7 @@ If you only have one project:
 ```
 {
    "shell_cmd": "MULLE_NO_COLOR=YES mulle-sde craft",
-   "file_regex": "[.][.][/][.][.][/](.+[^:]):(\\d+):(\\d+): (?:fatal )?((?:error|warning): .+)$",
+   "file_regex": "(?>^\\.\\.\\/\\.\\.\\/)?(.+[^:]):(\\d+):(\\d+): (?:fatal )?((?:error|warning): .+)$",
    "path": "${project_path}/dependency/Debug/bin:${project_path}/dependency/bin;$PATH"
    "keyfiles": ".mulle/share/sde/extension",
    "working_dir": "${project_path:${folder}}"

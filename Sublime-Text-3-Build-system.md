@@ -23,5 +23,5 @@ If you only have one project:
 }
 ```
 
-File Regular Expression editor: [File_regex](https://regex101.com/r/eC8eU4/36)
+Diagnostics regular expression `file_regex` check with expression editor: [File_regex](https://regex101.com/r/eC8eU4/36).
 

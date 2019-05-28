@@ -1,4 +1,4 @@
-The `.mulle-sde` directory is structured like the unix filesystem. The idea is to make it more transparent, what the purpose of a file is and what you can do with it.
+The `.mulle` directory is structured like the unix filesystem. The idea is to make it more transparent, what the purpose of a file is and what you can do with it.
 
 
 Folder    | Static | .gitignore | Description

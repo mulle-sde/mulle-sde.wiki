@@ -14,7 +14,7 @@ There may be build settings, that you would need to incorporate back into your m
 
 ```
 mulle-sde definition list
-ls -lR .mulle-make* # look for other platforms
+tree .mulle/etc/craft # look for other platforms
 ```
 
 > Huge design wart: This is mostly for CC=mulle-clang.
@@ -30,5 +30,5 @@ Your project will still compile though, if the dependencies are available from e
 
 ## Remove transient directories
 
-* `build` is conventionally used to hold build product. You may have configured to reside elsewhere with `BUILD_DIR` though.
-* `stash` is conventionally used to hold shared dependencies (which are usually the majority). You can remove this folder. You may have configured to reside elsewhere with `MULLE_SOURCETREE_SHARE_DIR` though.
+* `kitchen` is conventionally used to hold build product. You may have configured to reside elsewhere with `KITCHEN_DIR` or `BUILD_DIR` though.
+* `stash` is conventionally used to hold shared dependencies (which are usually the majority). You can remove this folder. You may have configured it to reside elsewhere with `MULLE_SOURCETREE_SHARE_DIR` though.

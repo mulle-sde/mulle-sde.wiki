@@ -14,6 +14,7 @@ Your script will be called like this.
 buildscript --build-dir "'${builddir}'" \
             --configuration "'${configuration}'" \
             --install-dir "'${dstdir}'" \
+            --platform "'${platform}'" \
             --sdk "'${sdk}'" \
             "'${command}'"
 ```
@@ -23,6 +24,7 @@ Parameter             | Description
 `--build-dir <dir>`   | Your build directory where intermediates should be stored.
 `--install-dir <dir>` | The root where your build should place the products. Like *configure*s `--prefix`
 `--configuration <c>` | Either "Release" or "Debug". Could be something else in theory like "Profile".
+`--platform <p>`      | Usually "Default". Could be something like "macos" or "iphoneos".
 `--sdk <sdk>`         | SDK to use, a macos specific value usually used for the compilers `-isysroot` flag.
 `command`             | Will be either "build" or "install". Actually will be "install" in 99% of all cases
 

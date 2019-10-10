@@ -1,29 +1,36 @@
-> The WSL can be any kind of "Linux", but we assume ubuntu 18.04 here.
-
 What this achieves is compiling Windows native executables with a mixture of
-WSL (Linux) native and Windows native development tools. We are mostly only
-using `bash` here on the Linux side.
+WSL (Linux) native and Windows native development tools. 
+
+We are mostly only using `bash` and small unix tools on the Linux side.
 
 
 ## Install Windows Development Environment
 
-* get Visual Studio Community Edition
-* get Cmake (cmake.exe) add to PATH
-* get Ninja (ninja.exe) place it besides cmake.exe or anywhere else in PATH
+* get Visual Studio Community Edition [https://visualstudio.microsoft.com/de/vs/community/]()
+* get Cmake (cmake.exe) add to PATH [https://cmake.org/download/]()
+* get Ninja (ninja.exe) place it besides cmake.exe or anywhere else in PATH [https://github.com/rwols/CMakeBuilder/wiki/Ninja-for-Windows-Installation-Instructions]()
 
-## Setup WSL 
+## Install WSL
 
-Development can not be done on the WSL filesystem, instead create a `src` folder in
-`/mnt/d` or wherever you have a windows filesystem mounted.
+[https://docs.microsoft.com/de-de/windows/wsl/install-win10]()
 
-Install mulle-sde with the installer script (mulle-sde-developer).
-Make sure the scripts are in PATH.
+The WSL can be any kind of "Linux", but we assume ubuntu 18.04 here.
+
+## Setup mulle-sde in WSL 
+
+Install mulle-sde with the **install script** method [https://github.com/mulle-sde/mulle-sde-developer]().
+Make sure the scripts are in PATH and you can access `mulle-sde` and `mulle-make`.
 
 ## Open WSL via Windows Development Environment
 
 To marry both together start the Windows environment first. Look in Start Menu for "Visual Studio 2017" and inside for "Native x64 Console" or some such. Inside the console, now type `wsl.exe`. 
 
 Now check that you can access `cl.exe`, `cmake.exe`, `ninja.exe` and `mulle-make`.
+
+## Create a Hello World Windows Executable
+
+Development can not be done on the WSL filesystem! Instead create a `src` folder in
+`/mnt/d` or wherever you have a windows filesystem mounted.
 
 ``
 mkdir -p /mnt/d/src

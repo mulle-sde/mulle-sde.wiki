@@ -1,8 +1,5 @@
-What this achieves is compiling Windows native executables with a mixture of
-WSL (Linux) native and Windows native development tools. 
-
+Compile Windows native executables with a mixture of WSL (Linux) and Windows native development tools. 
 We are mostly only using `bash` and small unix tools on the Linux side.
-
 
 ## Install Windows Development Environment
 

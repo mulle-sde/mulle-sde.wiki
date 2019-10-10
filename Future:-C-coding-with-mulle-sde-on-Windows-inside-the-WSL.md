@@ -32,7 +32,7 @@ Now check that you can access `cl.exe`, `cmake.exe`, `ninja.exe` and `mulle-make
 Development can not be done on the WSL filesystem! Instead create a `src` folder in
 `/mnt/d` or wherever you have a windows filesystem mounted.
 
-``
+``` bash
 mkdir -p /mnt/d/src
 cd /mnt/d/src
 mulle-sde init -d hello-world -m c-developer executable

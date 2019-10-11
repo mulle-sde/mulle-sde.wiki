@@ -45,3 +45,4 @@ Yowza!
 
 * disable bell in wsl [https://github.com/zeit/hyper/issues/1613]()
 * get better terminal [https://cmder.net/](). Execute from "Native console" and then hit wsl.exe 
+* get Sublime Text and put it in PATH. alias subl=subl.exe. Ensure that Sublime does not write CR/LF

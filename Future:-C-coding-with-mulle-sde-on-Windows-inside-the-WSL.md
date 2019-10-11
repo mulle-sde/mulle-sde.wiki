@@ -41,3 +41,7 @@ An executable should appear in `build`.
 
 Yowza!
 
+## Tips
+
+* disable bell in wsl [https://github.com/zeit/hyper/issues/1613]()
+* get better terminal [https://cmder.net/](). Execute from "Native console" and then hit wsl.exe 

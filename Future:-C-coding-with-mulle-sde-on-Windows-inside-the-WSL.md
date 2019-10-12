@@ -46,3 +46,4 @@ Yowza!
 * disable bell in wsl [https://github.com/zeit/hyper/issues/1613]()
 * get better terminal [https://cmder.net/](). Execute from "Native console" and then hit wsl.exe. But beware cmder has problems with some PATH values [https://github.com/cmderdev/cmder/issues/1678](). Workaround: reorder those to bottom of PATH
 * get Sublime Text and put it in PATH. alias subl=subl.exe. Ensure that Sublime does not write CR/LF
+* Fix problems with filemode in git [https://www.scivision.dev/cygwin-git-and-file-permissions/]()

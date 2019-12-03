@@ -56,7 +56,12 @@ After adding an openssl version with `mulle-sde depedency add https://www.openss
 ```
 mulle-sde dependency craftinfo set openssl BUILD_SCRIPT openssl-build.sh
 ```
+Also set the dependency to *singlephase*, if not already, since a script build will not support multi-phase crafting:
 
+```
+mulle-sde dependency mark openssl singlephase
+```
+ 
 This will create a craftinfo directory, with a demo build-script in bin. It is important that the script name
 given to `dependency craftinfo set` is correct:
 

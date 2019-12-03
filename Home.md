@@ -14,7 +14,6 @@
 * [Change the project name](Change-the-project-name)
 * [Remove mulle-sde from a project](Remove-mulle-sde-from-a-project)
 * [Sublime Text build system](Sublime-Text-3-Build-system)
-* [Use a script to craft](Use-a-script-to-craft)
 
 
 ## mulle-sde-developer
@@ -42,7 +41,7 @@
 * [Specify the dependency build flags](Specify-the-dependency-build-flags)
 * [Specify the dependency or library header](Specify-the-dependency-or-library-header)
 * [Mix dependency with library](Mix-dependency-with-library)
-
+* [Use a script to build a dependency](Use-a-script-to-craft)
  
 ## Extension
 

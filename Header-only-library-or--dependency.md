@@ -16,6 +16,6 @@ OK, OK just get the URL of the raw single file like f.e. `https://raw.githubuser
 ```
 mulle-sde dependency add --embedded \
                          --nodetype file \
-                         --address '${PROJECT_SOURCE_DIR}/my-type-now.h' \
+                         --address "${PROJECT_SOURCE_DIR:-src}/my-type-now.h" \
                          https://raw.githubusercontent.com/mulle-objc/MulleObjC/release/src/ns_objc_type.h
 ```

@@ -51,8 +51,9 @@ $ make install
 After adding an openssl version with `mulle-sde depedency add https://www.openssl.org/source/openssl-1.1.1a.tar.gz`, we define the build script with 
 
 ```
-mulle-sde dependency craftinfo set openssl BUILD_SCRIPT openssl-build.sh
+mulle-sde dependency craftinfo set openssl BUILD_SCRIPT openssl-build
 ```
+
 Also set the dependency to *singlephase*, if not already, since a script build will not support multi-phase crafting:
 
 ```
@@ -64,7 +65,7 @@ given to `dependency craftinfo set` is correct:
 
 ```
 cd craftinfo/openssl/bin
-mv openssl-build.sh.example openssl-build.sh
+mv openssl-build.example openssl-build
 ```
 
 Now we change the openssl prefix to the parameter we get as `--install-dir <directory>`:
@@ -102,7 +103,7 @@ Ensure that the script is in your path. Preferably use an absolute path. This ab
 be evaluated at compile time:
 
 ```
-mulle-sde definition set BUILD_SCRIPT '${PROJECT_DIR}/bin/my-buildscript.sh'
+mulle-sde definition set BUILD_SCRIPT '${PROJECT_DIR}/bin/my-buildscript'
 ```
 
 

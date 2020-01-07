@@ -1,10 +1,7 @@
 
-> _"I've had enough and I WANT OUT!"_
->
-> "You can't walk away now."
+> _"I've had enough and I WANT OUT!"_ -  "You can't walk away now."
 
-
-So you can't walk away from mulle-sde, but there is a way out if all available craft plugins fail to build a dependency: "build scripts".
+But there is a way out if all available craft plugins fail to build a dependency and that is a "build script".
 
 ## Anatomy of a build script
 

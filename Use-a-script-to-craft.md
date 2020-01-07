@@ -71,7 +71,7 @@ mv openssl-build.example openssl-build
 Now we change the openssl prefix to the parameter we get as `--install-dir <directory>`:
 
 ```
-cat <<EOF > openssl-build.sh
+cat <<EOF > openssl-build
 #! /bin/sh
 while [ $# -ne 0 ]
 do

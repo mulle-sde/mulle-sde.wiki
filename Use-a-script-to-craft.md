@@ -48,19 +48,27 @@ $ make test
 $ make install
 ```
 
-After adding an openssl version with `mulle-sde depedency add https://www.openssl.org/source/openssl-1.1.1a.tar.gz`, we define the build script with 
+#### Steps
+ 
+Add the dependency to openssl version with:
+
+```
+mulle-sde depedency add https://www.openssl.org/source/openssl-1.1.1a.tar.gz
+```
+
+Set the dependency to *singlephase* since a script build will not support multi-phase crafting:
+
+```
+mulle-sde dependency mark openssl singlephase
+```
+
+Now we define the build script, which does not need to exist yet, with: 
 
 ```
 mulle-sde dependency craftinfo set openssl BUILD_SCRIPT openssl-build
 ```
 
-Also set the dependency to *singlephase*, if not already, since a script build will not support multi-phase crafting:
-
-```
-mulle-sde dependency mark openssl singlephase
-```
- 
-This will create a craftinfo directory, with a demo build-script in bin. It is important that the script name
+This will create a craftinfo directory, with a demo build-script in `bin`. It is important that the script name
 given to `dependency craftinfo set` is correct:
 
 ```

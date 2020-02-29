@@ -134,7 +134,7 @@ $ make install
 
 #### Steps
  
-Add the openssl dependency with the desired version with:
+Add **openssl** using the desired version as a dependency to your project with:
 
 ```
 mulle-sde dependency add https://www.openssl.org/source/openssl-1.1.1a.tar.gz

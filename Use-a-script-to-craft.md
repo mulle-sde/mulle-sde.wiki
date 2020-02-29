@@ -69,11 +69,12 @@ mulle-sde dependency craftinfo set openssl BUILD_SCRIPT openssl-build
 ```
 
 This will create a craftinfo directory, with a demo build-script in `bin`. It is important that the script name
-given to `dependency craftinfo set` is correct:
+given to `dependency craftinfo set` is correct and execute permissions are given:
 
 ```
 cd craftinfo/openssl/bin
 mv openssl-build.example openssl-build
+chmod 755 openssl-build  # should be superflous
 ```
 
 Now we change the openssl prefix to the parameter we get as `--install-dir <directory>`:

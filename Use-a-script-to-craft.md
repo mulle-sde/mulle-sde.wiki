@@ -116,6 +116,7 @@ install_main()
    mkdir -p "${PREFIX}/include/swrast" &&
    cp -Ra main/include/*.h "${PREFIX}/include/swrast/"
 }
+```
 
 Now we are ready to craft with `mulle-sde craft`.
  

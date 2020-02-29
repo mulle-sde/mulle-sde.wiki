@@ -54,19 +54,19 @@ mkdir -p "/usr/local/include/swrast/"
 cp -Ra include/*.h "/usr/local//include/swrast/"
 ```
 
-Add the dependency to swrast, which has no releases, with:
+Add **swrast** as a  dependency to your project. Sinc it has no releases we use git instead of a tar archive:
 
 ```
 mulle-sde dependency add https://github.com/AgentD/swrast.git
 ```
 
-Set the dependency to *singlephase* since a script build will not support multi-phase crafting:
+Set the swrast dependency to *singlephase* since a script build will not support multi-phase crafting:
 
 ```
 mulle-sde dependency mark swrast singlephase
 ```
 
-Because `libraster.a` doesn't match the dependency name `swrast` (for whatever reasons) we need to make this known to mulle-sde by providing an alias:
+Because `libraster.a` doesn't match the dependency name `swrast`, we need to make this known to mulle-sde by providing an alias:
 
 ```
 mulle-sde dependency set swrast aliases raster
@@ -134,7 +134,7 @@ $ make install
 
 #### Steps
  
-Add the dependency to openssl version with:
+Add the openssl dependency with the desired version with:
 
 ```
 mulle-sde dependency add https://www.openssl.org/source/openssl-1.1.1a.tar.gz

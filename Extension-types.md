@@ -19,23 +19,24 @@ oneshot   | NO       | Use this for creating source files or other project files
 
 #### buildtool
 
-A buildtool extension interfaces mulle-sde with a tool such as `cmake`, `meson` or maybe even just `make`. You can inherit from other builtool extensions, but each project can only have one "buildtool" type extension installed. 
+A buildtool extension interfaces mulle-sde with a tool such as `cmake`, `meson` or maybe even just `make`. You can inherit from other builtool extensions, but each project can only have one "buildtool" type extension installed.  You specify the buildtool extension during init only, and typically a meta extension will do this for you.
 
 #### extra
 
-Extra extensions are special, as multiple extensions of type "extra" can be specified. An extra extension might be used to setup a git repository for the project for example. 
+Extra extensions are special, as multiple extensions of type "extra" can be specified. An extra extension might be used to setup a git repository for the project for example. Extra extensions can be added after init.
 
 #### meta
 
-A meta extension exists to save typework and combines several extensions under one name.
+A meta extension exists to save typework and combines several extensions under one name. You specify the meta extension during init only.
 
 #### runtime
 
-A runtime extension, provides template files for the library and language combination. It also provides files to categorize files into headers and sources. Each project can only have one "runtime" type extension installed. 
+A runtime extension, provides template files for the library and language combination. It also provides files to categorize files into headers and sources. Each project can only have one "runtime" type extension installed.  You specify the runtime extension during init only, and typically a meta extension will do this for you.
 
 #### oneshot
 
-A oneshot extension typically installs a templated file in the project filesystem. It could be a C source file or header for example.
+A oneshot extension typically installs a templated file in the project filesystem. It could be a C source file or header for example. Oneshot extensions can be added after init and repeatedly.
+
 
 
  

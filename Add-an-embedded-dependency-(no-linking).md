@@ -2,7 +2,7 @@ Here is a real life example. The project [farmhash-c](https://github.com/mulle-c
 
 ### Embed into `src` directory
 
-* Use the `--address` option to place the dependency into the `src` source folder, so that the sources will be picked up by `mulle-sde update`.
+* Use the `--address` option to place the dependency into the `src` source folder, so that the sources will be picked up by `mulle-sde reflect`.
 * Use the `--embedded` option, so that this isn't a "true" dependency that will be part of the *buildorder* for mulle-craft.
 
 ```
@@ -14,12 +14,12 @@ mulle-sde fetch
 
 ```
 mulle-sde find
-mulle-sde update
+mulle-sde reflect
 ```
 
-### Handle uninteresting files 
+### Handle uninteresting files
 
-In this case `farmhash` provides `farmhash-test.c` which should not be part of the project. There are two options: 
+In this case `farmhash` provides `farmhash-test.c` which should not be part of the project. There are two options:
 
 * ignore file
 * keep track of it, but keep it out of compiled sources
@@ -56,7 +56,7 @@ You may not want to export the farmhash to public, so lets make them private. Th
 ```
 mulle-sde patternfile edit 80-source--private-headers
 mulle-sde find
-mulle-sde update
+mulle-sde reflect
 ```
 
 ## Alternative

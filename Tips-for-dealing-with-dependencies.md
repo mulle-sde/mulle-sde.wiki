@@ -1,4 +1,4 @@
-## Problems with cmake `-LIBRARY_NOT_FOUND` and 
+## Problems with cmake `-LIBRARY_NOT_FOUND` and
 
 If you use a library, like libexpat, it is important, that the name of the dependency or library as known to *mulle-sde* does not contain the `lib` prefix. Otherwise cmake will be searching for `liblibexpat` and will not find it.
 
@@ -20,21 +20,21 @@ Check that a header exists at all with `find dependency/include -name "foo.h" -p
 
 ```
 mulle-sde dependency mark foo no-include # replace "dependency" with "library" if needed
-mulle-sde update
+mulle-sde reflect
 ```
 
 #### The header should be <foo.h> but the #include is <foo/foo.h>
 
 ```
 mulle-sde dependency foo set include foo.h  # replace "dependency" with "library" if needed
-mulle-sde update
+mulle-sde reflect
 ```
 
 #### The header should be <foo/foo.h> but the #include is <foo.h>
 
 ```
 mulle-sde library foo set include foo.h  # replace "library" with "dependency" if needed
-mulle-sde update
+mulle-sde reflect
 ```
 
 

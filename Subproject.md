@@ -5,7 +5,7 @@
 3. It is assumed that the subproject is not shared with other projects.
 4. A subproject can be moved outside of its project and built standalone but you need to `mulle-sourcetree reset` the database.
 5. Since the subproject builds it own static library, the sources of the static library must be ignored in the main project. `mulle-sde` should maintain an ignore patternfile for subprojects.
-6. Therefore `mulle-sde update` must start a subprojects `mulle-sde update` if it is under mulle-sde control.
+6. Therefore `mulle-sde reflect` must start a subprojects `mulle-sde reflect` if it is under mulle-sde control.
 7. Since the mulle-sourcetree database in the subproject is from the main project (**explain why this is neccesary**) it must only be updated by the main project. Otherwise: 😢
 
 ## Open Questions

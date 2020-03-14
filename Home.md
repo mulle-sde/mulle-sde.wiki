@@ -10,6 +10,7 @@
 ## mulle-sde
 
 * [An introduction with commands](An-introduction-with-commands)
+* [Various Tips and Tricks](Various-Tips-and-Tricks)
 * [Add a post-init hook](Add-a-post-init-hook)
 * [Change the project name](Change-the-project-name)
 * [Remove mulle-sde from a project](Remove-mulle-sde-from-a-project)

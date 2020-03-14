@@ -23,7 +23,7 @@ sublime-text
 
 ## Extension files
 
-These are the top level files, `mulle-sde` takes into account during `mulle-sde init`:
+These are the top level files, `mulle-sde` takes into account during extension installation:
 
 File            | Required | Description
 ----------------|----------|--------------

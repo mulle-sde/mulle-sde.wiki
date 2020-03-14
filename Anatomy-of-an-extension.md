@@ -1,12 +1,25 @@
- A project, setup with a hypothetically "spellcheck" 
-mulle-sde extension, might look like this:
+An extension is a directory with a predefined structure and filenames which control various aspects of the
+install process. 
 
-![](//github/mulle-sde/mulle-sde/dox/mulle-sde-extension-fs.png)
+The [sublime-text extension](//github.com/mulle-sde/mulle-sde-developer/tree/release/src/mulle-sde/sublime-text) for example generates a nicely pre-configured project file for [Sublime Text](https://www.sublimetext.com/):
 
-There is a *patternfile* `00-text-all` to classify interesting files to
-spellcheck. There is a *callback* `text-callback` that gets activated via this
-*patternfile* that will schedule the *task* `aspell-task.sh`. The
-extension also installs a template file `demo.txt` to get things going quickly.
+```
+sublime-text
+├── project
+│   └── all
+│       └── PROJECT_NAME.sublime-project
+├── tool
+├── type
+├── usage
+└── version
+```
+
+1. The `PROJECT_NAME.sublime-project` is the template file to install. PROJECT_NAME will be replaced with the name of the current project.
+2. The `tool` contains the string `subl`. This will add the [subl](https://stackoverflow.com/questions/16199581/open-sublime-text-from-terminal-in-macos) command to the mulle-sde environment.
+3. The `type` file contains the string `extra` and makes this an "extra" extension.
+4. The `usage` file contains some text to explain to a user what this extension does.
+5. Finally the `version` file contains the version of this extension in a major.minor.patch format.
+
 
 ## Extension files
 
@@ -146,3 +159,12 @@ Keyword                       | Description
 
 Your project is called "V-f-L". Then `Foo-PROJECT_UPCASE_IDENTIFIER.h` becomes `Foo-V_F_L.h`.
 
+ A project, setup with a hypothetically "spellcheck" 
+mulle-sde extension, might look like this:
+
+![](//github/mulle-sde/mulle-sde/dox/mulle-sde-extension-fs.png)
+
+There is a *patternfile* `00-text-all` to classify interesting files to
+spellcheck. There is a *callback* `text-callback` that gets activated via this
+*patternfile* that will schedule the *task* `aspell-task.sh`. The
+extension also installs a template file `demo.txt` to get things going quickly.

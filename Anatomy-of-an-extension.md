@@ -1,6 +1,6 @@
 An extension is a directory with a predefined structure and files whose names and contents control various aspects of the extension installation process. 
 
-The [sublime-text extension](//github.com/mulle-sde/mulle-sde-developer/tree/release/src/mulle-sde/sublime-text) for example generates a nicely pre-configured project file for [Sublime Text](https://www.sublimetext.com/):
+The [sublime-text extension](//github.com/mulle-sde/mulle-sde-developer/tree/release/src/mulle-sde/sublime-text) for example generates a nicely pre-configured project file for [Sublime Text](https://www.sublimetext.com/). Its structure in the filesystem looks like this:
 
 ```
 sublime-text

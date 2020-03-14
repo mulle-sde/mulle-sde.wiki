@@ -11,6 +11,7 @@
 
 * [An introduction with commands](An-introduction-with-commands)
 
+#### Tips
 
 * [Add a post-init hook](Add-a-post-init-hook)
 * [Change the project name](Change-the-project-name)
@@ -33,6 +34,7 @@
 * [Pattern](//github.com/mulle-sde/mulle-monitor/wiki/Pattern)
 * [Patternfile](//github.com/mulle-sde/mulle-monitor/wiki/Patternfile)
 
+#### Tips
 
 * [Folder search order of ignore.d and match.d](//github.com/mulle-sde/mulle-monitor/wiki/Folder-search-order-of-ignore.d-and-match.d)
 * [Patternfile naming scheme](//github.com/mulle-sde/mulle-monitor/wiki/Patternfile---naming-scheme)
@@ -44,6 +46,7 @@
 * [Specify the dependency build flags](Specify-the-dependency-build-flags)
 * [Embed remote project sources](Add-an-embedded-dependency-(no-linking))
 
+#### Tips
 
 * [Copy dependencies from another project](Copy-dependencies-from-another-project)
 * [Mix dependency with library](Mix-dependency-with-library)
@@ -54,13 +57,12 @@
 
 * [Anatomy of an extension](Anatomy-of-an-extension)
 
+#### Tips
 
 * [Add an init script](Add-an-init-script)
 * [Creating an extension](Creating-an-extension)
 * [Extension types](Extension-types)
 * [Placement-and-sharing-of-an-extension](Placement-and-sharing-of-an-extension)
-
-
 
 ## Subproject
 

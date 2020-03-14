@@ -1,7 +1,18 @@
 Your project is called "Foo" but you want to rename it to "Bar" or you forked off a project and want to 
 rename it.
 
-## Change `PROJECT_NAME`, `PROJECT_IDENTIFIER`, `PROJECT_UPCASE_IDENTIFIER`, `PROJECT_DOWNCASE_IDENTIFIER`
+## Conveniently
+
+It's a little bit dangerous as a lot of search and replace is taking place. If you named your project 'if', you will end up with a lot of broken `if` statements in your code. (but you can suppress this with options)
+
+```
+mulle-sde project rename "Bar"
+```
+
+
+## Manually
+
+### Change `PROJECT_NAME`, `PROJECT_IDENTIFIER`, `PROJECT_UPCASE_IDENTIFIER`, `PROJECT_DOWNCASE_IDENTIFIER`
 
 The project name is defined by the environment variable `PROJECT_NAME`. There are also a few variables
 derived from `PROJECT_NAME`. They are `PROJECT_IDENTIFIER`, `PROJECT_UPCASE_IDENTIFIER`, `PROJECT_DOWNCASE_IDENTIFIER`.
@@ -38,7 +49,7 @@ If you check again with `mulle-sde environment list`, you should see the changes
 
 This is not enough though.
 
-## Update `CMakeLists.txt` for the new name
+#### Update `CMakeLists.txt` for the new name
 
 The next operation is somewhat dangerous, as it will clobber Makefiles.
 
@@ -53,11 +64,11 @@ mulle-sde -f reinit --allow-project
 > and run `mulle-sde -f upgrade`. Check that `share/cmake` files have been upgraded.
 
 
-## Run update to reflect name change back to generated files
+#### Run reflect to reflect file name changes back to generated files
 
 
 ```
-mulle-sde update
+mulle-sde reflect
 ```
 
 Check the newly generated files like `_Bar-dependencies.h` and remove the old ones.

@@ -9,7 +9,7 @@ Verb          | Description
 `remove`      |
 `list`        | Emit user information (like existing files, added dependencies)
 `show`        | Emit availability information, like available extensions, searchpath
-`update`      | Update source files or dependencies
+`reflect`     | Incorporate changes in the filesystem back into the project data
 `upgrade`     | Upgrade a mulle-sde project
 
 
@@ -19,4 +19,4 @@ Verb          | Description
 Verb          | Description
 --------------|-------------------------
 `find`        | Clashes with unix find and is bad to alias
-`print`       | Use `list` or `show`  or something more specific like `buildorder`
+`print`       | Use `list` or `show`  or something more specific like `craftorder`

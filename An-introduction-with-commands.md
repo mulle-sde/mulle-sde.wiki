@@ -50,10 +50,10 @@ mulle-sde dependency move mulle-concurrent up
 
 ```
 mulle-sde reflect
-mulle-sde clean
-mulle-sde clean project
-mulle-sde clean dependency
-mulle-sde clean all
+# mulle-sde clean
+# mulle-sde clean project
+# mulle-sde clean dependency
+# mulle-sde clean all
 mulle-sde craft
 ```
 

@@ -13,11 +13,11 @@ sublime-text
 └── version
 ```
 
-1. The `PROJECT_NAME.sublime-project` is the template file to install. `PROJECT_NAME` will be replaced with the name of the current project.
-2. The `tool` contains the string `subl`. This will add the [subl](https://stackoverflow.com/questions/16199581/open-sublime-text-from-terminal-in-macos) command to the mulle-sde environment.
-3. The `type` file contains the string `extra` and makes this an "extra" extension.
-4. The `usage` file contains some text to explain to a user what this extension does.
-5. Finally the `version` file contains the version of this extension in a major.minor.patch format.
+1. The file `PROJECT_NAME.sublime-project` is the template file to install. `PROJECT_NAME` will be replaced with the name of the current project.
+2. The file named `tool` contains the string `subl`. This will add the [subl](https://stackoverflow.com/questions/16199581/open-sublime-text-from-terminal-in-macos) command to the mulle-sde environment.
+3. The file named `type` contains the string `extra` and makes this an "extra" extension.
+4. The file named `usage` contains some text to explain to a user what this extension does.
+5. Finally the  file named `version` contains the version of this extension in a major.minor.patch format.
 
 
 ## Extension files

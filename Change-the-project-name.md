@@ -53,18 +53,18 @@ This is not enough though.
 
 The next operation is somewhat dangerous, as it will clobber Makefiles.
 
-> Backup your `CMakeLists.txt` `cmake/DependenciesAndLibraries.cmake ` `cmake/HeadersAndSources.cmake` 
+> Backup your `CMakeLists.txt` and `cmake/` folder 
 > before doing this, preferably as a git commit, so you can easily diff the changes.
 
 ```
 mulle-sde -f reinit --allow-project
 ```
 
-> Or hand-edit `cmake/DependenciesAndLibraries.cmake ` `cmake/HeadersAndSources.cmake` 
+> Or hand-edit `cmake/` files 
 > and run `mulle-sde -f upgrade`. Check that `share/cmake` files have been upgraded.
 
 
-#### Run reflect to reflect file name changes back to generated files
+#### Run reflect to reflect filename changes back to regeneratable project files
 
 
 ```

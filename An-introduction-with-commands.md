@@ -25,18 +25,17 @@ mulle-sde craft
 ```
 
 
-## Add a source file
+## Add a source file (with header)
 
 ```
-touch src/foo.h
-mulle-sde update
+mulle-sde add src/foo.c
 ```
 
-## Remove a source file
+## Remove source files
 
 ```
-rm src/foo.h
-mulle-sde update
+rm src/foo.c src/foo.h
+mulle-sde reflect
 ```
 
 ## Add an external dependency
@@ -50,7 +49,7 @@ mulle-sde dependency move mulle-concurrent up
 ## Reflect changes
 
 ```
-mulle-sde update
+mulle-sde reflect
 mulle-sde clean
 mulle-sde clean project
 mulle-sde clean dependency
@@ -61,7 +60,8 @@ mulle-sde craft
 ## Troubleshoot 
 
 ```
-mulle-sde find
+mulle-sde doctor
+mulle-sde clean tidy
 mulle-sde patternfile list --cat
 mulle-sde environment list
 mulle-sde dependency list

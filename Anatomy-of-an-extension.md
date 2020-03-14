@@ -31,7 +31,7 @@ File            | Required | Description
 `environment`   | NO       | Add environment variables to a project, see `mulle-sde environment help`. These variables take part in template expansion.
 `inherit`       | NO       | Specify an extension of the same type to inherit from. Specify as `<vendor>/<extensionname>`. E.g. `mulle-sde/c`. In a *meta* extension, you can specify multiple extensions to inherit. You must add the *extension* type, separated by a semicolon to the line. e.g. `mulle-sde/c;runtime`. **It is important to specify the runtime extension ahead of a buildtool extension**
 `inheritmarks`  | NO       | You can selectively turn off features from the extensions you inherit from with this setting. e.g. `no-sourcetree` will ignore `sourcetree` from inherited extensions.
-`init`          | NO       | A shell script to run when installing the extension. You can qualify this per project type. F.e. init-library for library projects. 
+`init`          | NO       | A shell script to run when installing the extension. You can qualify this per project type. F.e. init-library for library projects. See [Add an init script](Add-an-init-script) for more info.
 `library`       | NO       | Add libraries to a project, see `mulle-sde library help`
 `tool`          | NO       | Add tools to a project, see `mulle-sde tool help`. Each line specifies a tool. Make a a tool with `<toolname>;optional`. Remove a previously specified tool with  `<toolname>;remove`. You can additionally specify per-OS tools by adding a file `tool.<os-name>`. e.g. `tool.darwin`. 
 `type`          | YES      | Every extension must have a `type` file in it's folder root. It will specify one of `buildtool`, `extra`, `meta`, `runtime`, `oneshot`

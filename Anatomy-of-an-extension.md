@@ -1,4 +1,14 @@
-## Files
+ A project, setup with a hypothetically "spellcheck" 
+mulle-sde extension, might look like this:
+
+![](//github/mulle-sde/mulle-sde/dox/mulle-sde-extension.png)
+
+There is a *patternfile* `00-text-all` to classify interesting files to
+spellcheck. There is a *callback* `text-callback` that gets activated via this
+*patternfile* that will schedule the *task* `aspell-task.sh`. The
+extension also installs a template file `demo.txt` to get things going quickly.
+
+## Extension files
 
 These are the top level files, `mulle-sde` takes into account during `mulle-sde init`:
 

@@ -37,6 +37,27 @@ Variable                    | Description
 `PARENT_PROJECT_TYPE`       | Parent project type
 `PARENT_DIR`                | The parent project directory
 
+## Example
+
+Lets create a simple extension that initializes a git repository.
+
+```
+mkdir -p my-vendor/git
+cd my-vendor/git
+echo "extra" > type
+echo "0.0.0" > version
+echo "Adds git" > usage
+cat <<EOF > init
+#! /bin/sh
+git init
+EOF
+chmod 755 init
+```
+
+And test it 
+
+```
+mulle-sde init -d test-project -e my-vendor/git executable
 
 
 

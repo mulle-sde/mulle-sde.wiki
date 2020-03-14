@@ -7,7 +7,7 @@ Type      | Required | Description
 buildtool | YES      | The buildtool with which to build the project
 extra     | NO       | Any other extension, of which multiple can be specified.
 runtime   | YES      | The combination of language and expected libraries
-oneshot   | NO       |
+meta      | NO       | Combines a buildtool with a runtime extension and optionally adds several extra extensions
 
 ### Oneshot
 
@@ -25,9 +25,17 @@ A buildtool extension interfaces mulle-sde with a tool such as `cmake`, `meson` 
 
 Extra extensions are special, as multiple extensions of type "extra" can be specified. An extra extension might be used to setup a git repository for the project for example. 
 
+#### meta
+
+A meta extension exists to save typework and combines several extensions under one name.
+
 #### runtime
 
 A runtime extension, provides template files for the library and language combination. It also provides files to categorize files into headers and sources. Each project can only have one "runtime" type extension installed. 
+
+#### oneshot
+
+A oneshot extension typically installs a templated file in the project filesystem. It could be a C source file or header for example.
 
 
  

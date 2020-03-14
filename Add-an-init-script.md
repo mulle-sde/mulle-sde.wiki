@@ -39,7 +39,7 @@ Variable                    | Description
 
 ## Example
 
-Lets create a simple extension that initializes a git repository.
+Lets create an "extra" extension that initializes a git repository.
 
 ```
 mkdir -p my-vendor/git

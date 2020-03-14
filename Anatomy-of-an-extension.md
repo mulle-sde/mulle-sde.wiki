@@ -14,7 +14,7 @@ sublime-text
 └── version
 ```
 
-1. The `PROJECT_NAME.sublime-project` is the template file to install. PROJECT_NAME will be replaced with the name of the current project.
+1. The `PROJECT_NAME.sublime-project` is the template file to install. `PROJECT_NAME` will be replaced with the name of the current project.
 2. The `tool` contains the string `subl`. This will add the [subl](https://stackoverflow.com/questions/16199581/open-sublime-text-from-terminal-in-macos) command to the mulle-sde environment.
 3. The `type` file contains the string `extra` and makes this an "extra" extension.
 4. The `usage` file contains some text to explain to a user what this extension does.
@@ -45,7 +45,7 @@ File            | Required | Description
 Folder               | Description
 ---------------------|-------------
 `clobber/<type>`     | These folders are like the demo subfolders. But they contain necessary files. During an upgrade, these files will be re-installed. Files in this folder clobber existing files. So be very careful with this. . There can also be a `all` folder  in project.
-`demo/<type>`        | These folders contain "fluff" demo files for each project type, that a user can live without. The contents are recursively copied to the project directory. During an upgrade demo files will not be re-installed. Typical contents would be "hello world" source coe to get started.
+`demo/<type>`        | These folders contain "fluff" demo files for each project type, that a user can live without. The contents are recursively copied to the project directory. During an upgrade demo files will not be re-installed. Typical contents would be "hello world" source code to get started.
 `demo/all`           | This folder also contains "fluff" demo, that are always installed regardless of project type. 
 `project/<type>`     | These folders are like the demo subfolders. But they contain necessary files. During an upgrade, these files will not be re-installed, except if the user indicates to do so. Files in this folder don't clobber existing files. There can also be a `all` folder  in project.
 `etc`                | The contents of this folder are installed into `.mulle/etc`. These files are not upgradable, therefore will only be installed once.

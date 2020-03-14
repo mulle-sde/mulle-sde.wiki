@@ -33,7 +33,7 @@ File            | Required | Description
 `init`          | NO       | A shell script to run when installing the extension. You can qualify this per project type. F.e. init-library for library projects. See [Add an init script](Add-an-init-script) for more info.
 `library`       | NO       | Add libraries to a project, see `mulle-sde library help`
 `tool`          | NO       | Add tools to a project, see `mulle-sde tool help`. Each line specifies a tool. Make a a tool with `<toolname>;optional`. Remove a previously specified tool with  `<toolname>;remove`. You can additionally specify per-OS tools by adding a file `tool.<os-name>`. e.g. `tool.darwin`. 
-`type`          | YES      | Every extension must have a `type` file in it's folder root. It will specify one of `buildtool`, `extra`, `meta`, `runtime`, `oneshot`. See [Extension types] for more info.
+`type`          | YES      | Every extension must have a `type` file in it's folder root. It will specify one of `buildtool`, `extra`, `meta`, `runtime`, `oneshot`. See [Extension types](Extension-types) for more info.
 `usage`         | NO       | Information for your extension, shown by `mulle-sde extension usage`.
 `version`       | YES      | Version of your extension in major.minor.patch format
 

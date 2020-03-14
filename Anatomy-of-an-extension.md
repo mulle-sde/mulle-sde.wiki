@@ -159,12 +159,3 @@ Keyword                       | Description
 
 Your project is called "V-f-L". Then `Foo-PROJECT_UPCASE_IDENTIFIER.h` becomes `Foo-V_F_L.h`.
 
- A project, setup with a hypothetically "spellcheck" 
-mulle-sde extension, might look like this:
-
-![](//github/mulle-sde/mulle-sde/dox/mulle-sde-extension-fs.png)
-
-There is a *patternfile* `00-text-all` to classify interesting files to
-spellcheck. There is a *callback* `text-callback` that gets activated via this
-*patternfile* that will schedule the *task* `aspell-task.sh`. The
-extension also installs a template file `demo.txt` to get things going quickly.

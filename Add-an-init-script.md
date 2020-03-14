@@ -52,12 +52,75 @@ cat <<EOF > init
 git init
 EOF
 chmod 755 init
+cd ../..
 ```
 
-And test it 
+And test it on a new project:
 
 ```
-mulle-sde init -d test-project -e my-vendor/git executable
+MULLE_SDE_EXTENSION_PATH= \
+   mulle-sde -DMULLE_SDE_EXTENSION_BASE_PATH="${PWD}" init --no-post-init -d test-project -e my-vendor/git executable
+tree -a test-project
+```
 
+Et voila, there is a `.git` repository now in the otherwise empty mulle-sde project.
+
+```
+test-project/
+├── .git
+│   ├── branches
+│   ├── config
+│   ├── description
+│   ├── HEAD
+│   ├── hooks
+│   │   ├── applypatch-msg.sample
+│   │   ├── commit-msg.sample
+│   │   ├── fsmonitor-watchman.sample
+│   │   ├── post-update.sample
+│   │   ├── pre-applypatch.sample
+│   │   ├── pre-commit.sample
+│   │   ├── prepare-commit-msg.sample
+│   │   ├── pre-push.sample
+│   │   ├── pre-rebase.sample
+│   │   ├── pre-receive.sample
+│   │   └── update.sample
+│   ├── info
+│   │   └── exclude
+│   ├── objects
+│   │   ├── info
+│   │   └── pack
+│   └── refs
+│       ├── heads
+│       └── tags
+└── .mulle
+    ├── share
+    │   ├── env
+    │   │   ├── auxscope
+    │   │   ├── environment-plugin-os-darwin.sh
+    │   │   ├── environment-plugin.sh
+    │   │   ├── environment-project.sh
+    │   │   ├── environment.sh
+    │   │   ├── include-environment.sh
+    │   │   ├── libexec
+    │   │   │   └── mulle-env-bash-completion.sh
+    │   │   ├── style
+    │   │   ├── tool-plugin
+    │   │   └── version
+    │   └── sde
+    │       ├── extension
+    │       └── version
+    │           └── my-vendor
+    │               └── git
+    └── var
+        └── terodde
+            └── match
+```
+
+> #### Notes
+>
+> `--no-post-init` is used to suppress user defined customizations defined in `~/bin/`, that run on any init.
+> `MULLE_SDE_EXTENSION_PATH=` is used to suppress an environment variable possibly already defined by `~/.bashrc` 
+> or some such, that defeats `MULLE_SDE_EXTENSION_BASE_PATH`.
+>
 
 

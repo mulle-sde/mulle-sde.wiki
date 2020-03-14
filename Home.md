@@ -10,11 +10,12 @@
 ## mulle-sde
 
 * [An introduction with commands](An-introduction-with-commands)
-* [Various Tips and Tricks](Various-Tips-and-Tricks)
+
 * [Add a post-init hook](Add-a-post-init-hook)
 * [Change the project name](Change-the-project-name)
 * [Remove mulle-sde from a project](Remove-mulle-sde-from-a-project)
 * [Sublime Text build system](Sublime-Text-3-Build-system)
+* [Various Tips and Tricks](Various-Tips-and-Tricks)
 
 
 ## mulle-sde-developer
@@ -28,30 +29,33 @@
 
 ## Pattern
 
-* [Folder search order of ignore.d and match.d](//github.com/mulle-sde/mulle-monitor/wiki/Folder-search-order-of-ignore.d-and-match.d)
 * [Pattern](//github.com/mulle-sde/mulle-monitor/wiki/Pattern)
 * [Patternfile](//github.com/mulle-sde/mulle-monitor/wiki/Patternfile)
+
+* [Folder search order of ignore.d and match.d](//github.com/mulle-sde/mulle-monitor/wiki/Folder-search-order-of-ignore.d-and-match.d)
 * [Patternfile naming scheme](//github.com/mulle-sde/mulle-monitor/wiki/Patternfile---naming-scheme)
 
 ## Dependency
 
-* [Copy dependencies from another project](Copy-dependencies-from-another-project)
-* [Embed remote project sources](Add-an-embedded-dependency-(no-linking))
 * [Header-less C library or dependency](Header-less-C-library-or-dependency)
 * [Header-only library or dependency](Header-only-library-or--dependency)
 * [Specify the dependency build flags](Specify-the-dependency-build-flags)
-* [Specify the dependency or library header](Specify-the-dependency-or-library-header)
+* [Embed remote project sources](Add-an-embedded-dependency-(no-linking))
+
+* [Copy dependencies from another project](Copy-dependencies-from-another-project)
 * [Mix dependency with library](Mix-dependency-with-library)
+* [Specify the dependency or library header](Specify-the-dependency-or-library-header)
 * [Use a script to build a dependency](Use-a-script-to-craft)
  
 ## Extension
 
-* [Add an init script](Add-an-init-script)
 * [Anatomy of an extension](Anatomy-of-an-extension)
+
+* [Add an init script](Add-an-init-script)
 * [Creating an extension](Creating-an-extension)
-* [Distributing an extension](Distributing-an-extension)
 * [Extension types](Extension-types)
-* [Location of extensions](Location-of-extensions)
+* [Placement-and-sharing-of-an-extension](Placement-and-sharing-of-an-extension)
+
 
 
 ## Subproject

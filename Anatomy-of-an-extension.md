@@ -1,7 +1,7 @@
  A project, setup with a hypothetically "spellcheck" 
 mulle-sde extension, might look like this:
 
-![](//github/mulle-sde/mulle-sde/dox/mulle-sde-extension.png)
+![](//github/mulle-sde/mulle-sde/dox/mulle-sde-extension-fs.png)
 
 There is a *patternfile* `00-text-all` to classify interesting files to
 spellcheck. There is a *callback* `text-callback` that gets activated via this

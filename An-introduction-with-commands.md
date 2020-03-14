@@ -6,7 +6,7 @@ Let's write a small C application with mulle-sde. It will contain a library and 
 . `mulle-sde bash-completion`
 ```
 
-## Create a library project
+## Create the library project
 
 ```
 mulle-sde init -d my-lib -m mulle-sde/c-developer library
@@ -15,7 +15,7 @@ mulle-sde craft
 cd ..
 ```
 
-## Create an executable project
+## Create the executable project
 
 ```
 mulle-sde init -d my-exe -m mulle-sde/c-developer executable

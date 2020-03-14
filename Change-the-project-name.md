@@ -3,7 +3,7 @@ rename it.
 
 ## Conveniently
 
-It's a little bit dangerous as a lot of search and replace is taking place. If you named your project 'if', you will end up with a lot of broken `if` statements in your code. (but you can suppress this with options)
+This can be a little bit dangerous, if you allow that search and replace is performed on file contents. But you can suppress content replacement with options (see \`mulle-sde project rename help\`)
 
 ```
 mulle-sde project rename "Bar"

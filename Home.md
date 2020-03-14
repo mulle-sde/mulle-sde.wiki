@@ -31,13 +31,13 @@
 
 ## Pattern
 
-* [Pattern](//github.com/mulle-sde/mulle-monitor/wiki/Pattern)
-* [Patternfile](//github.com/mulle-sde/mulle-monitor/wiki/Patternfile)
+* [Pattern](//github.com/mulle-sde/mulle-match/wiki/Pattern)
+* [Patternfile](//github.com/mulle-sde/mulle-match/wiki/Patternfile)
 
 #### Tips
 
-* [Folder search order of ignore.d and match.d](//github.com/mulle-sde/mulle-monitor/wiki/Folder-search-order-of-ignore.d-and-match.d)
-* [Patternfile naming scheme](//github.com/mulle-sde/mulle-monitor/wiki/Patternfile---naming-scheme)
+* [Folder search order of ignore.d and match.d](//github.com/mulle-sde/mulle-match/wiki/Folder-search-order-of-ignore.d-and-match.d)
+* [Patternfile naming scheme](//github.com/mulle-sde/mulle-match/wiki/Patternfile---naming-scheme)
 
 ## Dependency
 

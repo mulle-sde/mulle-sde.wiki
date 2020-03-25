@@ -30,10 +30,11 @@
 
 # Concepts
 
-## Pattern
+## Patternfile
 
-* [Pattern](//github.com/mulle-sde/mulle-match/wiki/Pattern)
 * [Patternfile](//github.com/mulle-sde/mulle-match/wiki/Patternfile)
+* [Pattern](//github.com/mulle-sde/mulle-match/wiki/Pattern)
+
 
 #### Tips
 

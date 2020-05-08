@@ -1,3 +1,7 @@
+This build system is slightly different. It figures out from the current file, what project needs 
+to be build. This is useful if you have multiple projects in on window.
+The regex is also different and known to work.
+
 Add this to you Sublime installation with "Tools/Build System/New Build System..." and name it
 `mulle-sde.sublime-build`:
 

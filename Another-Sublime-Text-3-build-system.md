@@ -18,3 +18,5 @@ Add this to you Sublime installation with "Tools/Build System/New Build System..
 When you create a syntax error it should then show up in the open file looking like this:
 
 ![](https://www.mulle-kybernetik.com/weblog/images/wiki/sublime-screenshot.png)
+
+On the mac use **⌘-F4** to move to the next error.

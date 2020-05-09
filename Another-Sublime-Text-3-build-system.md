@@ -11,7 +11,7 @@ Add this to you Sublime installation with "Tools/Build System/New Build System..
    "working_dir": "$file_path/..",
    "selector": "source.objc",
    "file_regex": "^../../(..[^:]*):([0-9]+):?([0-9]+)?:? (.*)$",
-   "cancel": {"kill": true},
+   "cancel": {"kill": true}
 }
 ```
 

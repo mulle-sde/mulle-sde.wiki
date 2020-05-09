@@ -2,11 +2,12 @@ This is a [Sublime Text 3 build system](https://www.sublimetext.com/docs/3/build
 
 ```
 {
-   "shell_cmd": "MULLE_NO_COLOR=YES mulle-sde craft",
-   "file_regex": "(?>^\\.\\.\\/\\.\\.\\/)?(.+[^:]):(\\d+):(\\d+): (?:fatal )?((?:error|warning): .+)$",
-   "path": "${project_path}/dependency/Debug/bin:${project_path}/dependency/bin;$PATH"
-   "keyfiles": ".mulle/share/sde/extension",
-   "working_dir": "${project_path:${folder}}"
+   "shell_cmd": "PATH=\"$project_path/.mulle/var/.env/bin:\\$PATH\" NO_COLOR=YES mulle-sde -f craft",
+   "working_dir": "$project_path",
+   "selector": "source.objc",
+   "keyfiles": [ ".mulle", ".mulle/share/sde/extensions" ],
+   "file_regex": "^[./]*(..[^:]*):([0-9]+):?([0-9]+)?:? (.*)$",
+   "cancel": {"kill": true}
 }
 ```
 

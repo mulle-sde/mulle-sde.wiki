@@ -26,7 +26,7 @@ Minimally these are the commands you need for building dependencies only:
 In addition to the above commands you need:
 
 * `mulle-sde init executable` to initialize a new project
-* `mulle-sde add src/filename.c` to add templated source files,
+* `mulle-sde add src/filename.c` to add templated source files
 * `mulle-sde reflect` to pick up filesystem changes (renames, moves, deletes)
 
 
@@ -72,7 +72,11 @@ You can see how dependencies are fetched from the internet, deposited into
 
 # Concepts
 
+
 ## Patternfile
+
+Patternfiles are used during `reflect` to determine the source files that
+should be built and header that that should be installed.
 
 * [Patternfile](//github.com/mulle-sde/mulle-match/wiki/Patternfile)
 * [Pattern](//github.com/mulle-sde/mulle-match/wiki/Pattern)
@@ -84,6 +88,10 @@ You can see how dependencies are fetched from the internet, deposited into
 * [Patternfile naming scheme](//github.com/mulle-sde/mulle-match/wiki/Patternfile---naming-scheme)
 
 ## Dependency
+
+Dependencies are usually libraries that you or a third party has written and
+that is part of your project. They may reside locally or may be hosted on the
+internet.
 
 * [Header-less C library or dependency](Header-less-C-library-or-dependency)
 * [Header-only library or dependency](Header-only-library-or--dependency)
@@ -99,6 +107,9 @@ You can see how dependencies are fetched from the internet, deposited into
 
 ## Extension
 
+An extension is a collection of files and scripts that is used to provide
+some functionality to your mulle-sde project.
+
 * [Anatomy of an extension](Anatomy-of-an-extension)
 
 #### Tips
@@ -110,13 +121,27 @@ You can see how dependencies are fetched from the internet, deposited into
 
 ## Subproject
 
+A subproject is a mulle-sde project, contained in another mulle-sde projezt,
+but... it's not a dependency. Complicated and not recommended.
+
 * [Thoughts on subproject](Subproject)
+
 
 ## Task
 
+Tasks are run during reflection.
+Tasks are setup by an [Extension](#Extension) for you. You rarely interact
+with them directly
+
+
 * [Task](Task)
 
+
 ## Callback
+
+Callbacks are used during reflection to selec the [Tasks](#Task) to run.
+Callbacks are setup by an [Extension](#Extension) for you. You rarely interact
+with them directly
 
 * [Callback](Callback)
 

@@ -1,4 +1,4 @@
-An extension is a directory with a predefined structure and files whose names and contents control various aspects of the extension installation process. 
+An extension is a directory with a predefined structure and files whose names and contents control various aspects of the extension installation process.
 
 The [sublime-text extension](//github.com/mulle-sde/mulle-sde-developer/tree/release/src/mulle-sde/sublime-text) for example generates a nicely pre-configured project file for [Sublime Text](https://www.sublimetext.com/). Its structure in the filesystem looks like this:
 
@@ -32,7 +32,7 @@ File            | Required | Description
 `inheritmarks`  | NO       | You can selectively turn off features from the extensions you inherit from with this setting. e.g. `no-sourcetree` will ignore `sourcetree` from inherited extensions.
 `init`          | NO       | A shell script to run when installing the extension. You can qualify this per project type. F.e. init-library for library projects. See [Add an init script](Add-an-init-script) for more info.
 `library`       | NO       | Add libraries to a project, see `mulle-sde library help`
-`tool`          | NO       | Add tools to a project, see `mulle-sde tool help`. Each line specifies a tool. Make a a tool with `<toolname>;optional`. Remove a previously specified tool with  `<toolname>;remove`. You can additionally specify per-OS tools by adding a file `tool.<os-name>`. e.g. `tool.darwin`. 
+`tool`          | NO       | Add tools to a project, see `mulle-sde tool help`. Each line specifies a tool. Make a a tool with `<toolname>;optional`. Remove a previously specified tool with  `<toolname>;remove`. You can additionally specify per-OS tools by adding a file `tool.<os-name>`. e.g. `tool.darwin`.
 `type`          | YES      | Every extension must have a `type` file in it's folder root. It will specify one of `buildtool`, `extra`, `meta`, `runtime`, `oneshot`. See [Extension types](Extension-types) for more info.
 `usage`         | NO       | Information for your extension, shown by `mulle-sde extension usage`.
 `version`       | YES      | Version of your extension in major.minor.patch format
@@ -45,7 +45,7 @@ Folder               | Description
 ---------------------|-------------
 `clobber/<type>`     | These folders are like the demo subfolders. But they contain necessary files. During an upgrade, these files will be re-installed. Files in this folder clobber existing files. So be very careful with this. . There can also be a `all` folder  in project.
 `demo/<type>`        | These folders contain "fluff" demo files for each project type, that a user can live without. The contents are recursively copied to the project directory. During an upgrade demo files will not be re-installed. Typical contents would be "hello world" source code to get started.
-`demo/all`           | This folder also contains "fluff" demo, that are always installed regardless of project type. 
+`demo/all`           | This folder also contains "fluff" demo, that are always installed regardless of project type.
 `project/<type>`     | These folders are like the demo subfolders. But they contain necessary files. During an upgrade, these files will not be re-installed, except if the user indicates to do so. Files in this folder don't clobber existing files. There can also be a `all` folder  in project.
 `etc`                | The contents of this folder are installed into `.mulle/etc`. These files are not upgradable, therefore will only be installed once.
 `share`              | The contents of this folder are installed into `.mulle/share`. These files are always upgradable.
@@ -65,7 +65,7 @@ The user may chose to skip installation of demo files with `--no-demo`.
 
 ## Template Expansion
 
-Files in `clobber`, `project`, and `demo` are subject to template treatment. 
+Files in `clobber`, `project`, and `demo` are subject to template treatment.
 
 ### Contents expansion
 
@@ -83,8 +83,8 @@ Keyword                       | Description
 `PROJECT_DOWNCASE_DIALECT`    | The all lowercase variant of `PROJECT_DIALECT`
 `PROJECT_NAME`                | The name of the project. It may contain '-' (minus)
 `PROJECT_IDENTIFIER`          | The name of the project, with '-' replaced with '_' (underscore)
-`PROJECT_UPCASE_IDENTIFIER`   | An all uppercase version of `PROJECT_IDENTIFIER`   
-`PROJECT_DOWNCASE_IDENTIFIER` | An all lowercase version of `PROJECT_IDENTIFIER`   
+`PROJECT_UPCASE_IDENTIFIER`   | An all uppercase version of `PROJECT_IDENTIFIER`
+`PROJECT_DOWNCASE_IDENTIFIER` | An all lowercase version of `PROJECT_IDENTIFIER`
 `PROJECT_SOURCE_DIR`          | Relative directory of where sources reside (src)
 
 ### Group B
@@ -101,13 +101,13 @@ Keyword                       | Description
 
 #### Example
 
-The contents of a file `COPYRIGHT.md` 
+The contents of a file `COPYRIGHT.md`
 
 ```
 (c) <|YEAR|>
 ```
 
-would be expanded (at the time of writing) to 
+would be expanded (at the time of writing) to
 
 ```
 (c) 2020
@@ -117,7 +117,7 @@ would be expanded (at the time of writing) to
 
 In addition to the variables defined for regular expansion:
 
-### Group C 
+### Group C
 
 Keyword                       | Description
 ------------------------------|--------------
@@ -127,18 +127,8 @@ Keyword                       | Description
 `ONESHOT_FILENAME`            | Filename to create (e.g. src/foo.h)
 `ONESHOT_FILENAME_NO_EXT`     | Filename without extension to create (e.g. src/foo.h -> src/foo)
 `ONESHOT_IDENTIFIER`          | Identifier base on filename (e.g. Foo-Bar.h -> Foo_Bar)
-`ONESHOT_UPCASE_IDENTIFIER`   | An all uppercase version of `ONESHOT_IDENTIFIER` 
-`ONESHOT_DOWNCASE_IDENTIFIER` | An all lowercase version of `ONESHOT_IDENTIFIER`   
-`ONESHOT_NAME`                | Basename without extension (e.g. src/foo.h -> foo)
-
-### Group D
-
-Keyword                       | Description
-------------------------------|--------------
-`ONESHOT_CATEGORY`            | Assumed category parsed from filename (e.g. Foo+Bar.h -> Bar)
-`ONESHOT_CLASS`               | Assumed class parse from filename (e.g. Foo+Bar.h -> Foo)
-`ONESHOT_FILENAME`            | Filename to create (e.g. src/foo.h)
-`ONESHOT_FILENAME_NO_EXT`     | Filename without extension to create (e.g. src/foo.h -> src/foo)
+`ONESHOT_UPCASE_IDENTIFIER`   | An all uppercase version of `ONESHOT_IDENTIFIER`
+`ONESHOT_DOWNCASE_IDENTIFIER` | An all lowercase version of `ONESHOT_IDENTIFIER`
 `ONESHOT_NAME`                | Basename without extension (e.g. src/foo.h -> foo)
 
 

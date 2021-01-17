@@ -23,7 +23,7 @@ digraph y {
    "mulle-dispense" -> "dependency/"  [ label=" writes" ]
 
    "mulle-sde" -> "mulle-sourcetree" [ label=" executes" ]
-   "mulle-sde" -> ".mulle/var/<hostname>/sde/cache/craftorder" [ label=" writes" ]
+   "mulle-sourcetree" -> ".mulle/var/<hostname>/sde/cache/craftorder" [ label=" writes" ]
    "mulle-sde" -> "mulle-craft"      [ label=" executes" ]
 
    "mulle-sde"         [ penwidth=3, color="blue", fontcolor="blue" ]

@@ -12,7 +12,7 @@ mulle-sde dependency set libexpat address expat
 
 ## The header of the dependency is not found
 
-The `_<name>-dependencies` file includes a <foo.h> or <foo/foo.h>, but it is not found.
+The `_<name>-dependencies` file includes a `<foo.h>` or `<foo/foo.h>`, but it is not found.
 
 Check that a header exists at all with `find dependency/include -name "foo.h" -print`
 

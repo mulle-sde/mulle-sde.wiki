@@ -7,9 +7,19 @@
 
 # Documentation
 
+## Reflect
+
+![pix/reflect.png](pix/reflect.png)
+
+## Craft
+
+![pix/craft.png](pix/craft.png)
+
+
 ## mulle-sde
 
 * [An introduction with commands](An-introduction-with-commands)
+
 
 #### Tips
 
@@ -54,7 +64,7 @@
 * [Mix dependency with library](Mix-dependency-with-library)
 * [Specify the dependency or library header](Specify-the-dependency-or-library-header)
 * [Use a script to build a dependency](Use-a-script-to-craft)
- 
+
 ## Extension
 
 * [Anatomy of an extension](Anatomy-of-an-extension)

@@ -1,9 +1,9 @@
-Your project is called "Foo" but you want to rename it to "Bar" or you forked off a project and want to 
+Your project is called "Foo" but you want to rename it to "Bar" or you forked off a project and want to
 rename it.
 
 ## Conveniently
 
-This can be a little bit dangerous, if you allow that search and replace is performed on file contents. But you can suppress content replacement with options (see \`mulle-sde project rename help\`)
+This can be a little bit dangerous, if you allow that search and replace is performed on file contents. But you can suppress content replacement with options (see `mulle-sde project rename help`)
 
 ```
 mulle-sde project rename "Bar"
@@ -36,7 +36,7 @@ PROJECT_UPCASE_IDENTIFIER="FOO"
 
 > The identifier replaces everything that is notin the characterset [A-Za-z0-9_] with an underscore
 
-Change the name and the identifiers in the `project` scope with 
+Change the name and the identifiers in the `project` scope with
 
 ```
 mulle-sde environment --scope project set PROJECT_NAME "Bar"
@@ -53,14 +53,14 @@ This is not enough though.
 
 The next operation is somewhat dangerous, as it will clobber Makefiles.
 
-> Backup your `CMakeLists.txt` and `cmake/` folder 
+> Backup your `CMakeLists.txt` and `cmake/` folder
 > before doing this, preferably as a git commit, so you can easily diff the changes.
 
 ```
 mulle-sde -f reinit --allow-project
 ```
 
-> Or hand-edit `cmake/` files 
+> Or hand-edit `cmake/` files
 > and run `mulle-sde -f upgrade`. Check that `share/cmake` files have been upgraded.
 
 

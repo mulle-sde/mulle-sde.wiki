@@ -5,15 +5,43 @@
 * [Advantages of using mulle-sde](Advantages-of-using-mulle-sde)
 * [Why not just use docker ?](Why-not-just-use-docker-%3F)
 
-# Documentation
 
-## Reflect
+## Cheatsheet
+
+
+### Dependencies only
+
+Minimally these are the commands you need for building dependencies only:
+
+* `mulle-sde init` to prepare an existing project (like `git init`).
+* `mulle-sde dependency add <url>` to add dependencies (`remove`, `list`)
+* `mulle-sde craft` to build everything
+* `mulle-sde clean all` to remove all build products
+* `mulle-sde clean tidy` to remove all build products and downloads
+* `mulle-sde clean cache` to remove all centrally cached archives and git repos
+
+
+### Project and dependencies
+
+In addition to the above commands you need:
+
+* `mulle-sde init executable` to initialize a new project
+* `mulle-sde add src/filename.c` to add templated source files,
+* `mulle-sde reflect` to pick up filesystem changes (renames, moves, deletes)
+
+
+### What reflect does
+
+`mulle-sde reflect`
 
 ![pix/reflect.png](pix/reflect.png)
 
-## Craft
+###  What craft does
 
 ![pix/craft.png](pix/craft.png)
+
+
+# Documentation
 
 
 ## mulle-sde

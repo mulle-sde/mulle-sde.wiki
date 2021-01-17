@@ -71,7 +71,7 @@ Files in `clobber`, `project`, and `demo` are subject to template treatment.
 
 Keywords to substitute must be enclosed with '<|' and '|>'-. You can substitute any *environment variable* defined via **mulle-sde**. Also these additional keywords are provided by **mulle-sde**:
 
-#### Group A
+### Group A
 
 Keyword                       | Description
 ------------------------------|--------------
@@ -87,7 +87,7 @@ Keyword                       | Description
 `PROJECT_DOWNCASE_IDENTIFIER` | An all lowercase version of `PROJECT_IDENTIFIER`   
 `PROJECT_SOURCE_DIR`          | Relative directory of where sources reside (src)
 
-#### Group B
+### Group B
 
 Keyword                       | Description
 ------------------------------|--------------
@@ -113,11 +113,11 @@ would be expanded (at the time of writing) to
 (c) 2020
 ```
 
-### Oneshot contents expansion
+## Oneshot contents expansion
 
 In addition to the variables defined for regular expansion:
 
-# Group C 
+### Group C 
 
 Keyword                       | Description
 ------------------------------|--------------
@@ -127,11 +127,11 @@ Keyword                       | Description
 `ONESHOT_FILENAME`            | Filename to create (e.g. src/foo.h)
 `ONESHOT_FILENAME_NO_EXT`     | Filename without extension to create (e.g. src/foo.h -> src/foo)
 `ONESHOT_IDENTIFIER`          | Identifier base on filename (e.g. Foo-Bar.h -> Foo_Bar)
-`ONESHOT_UPCASE_IDENTIFIER`   | An all uppercase version of `PROJECT_IDENTIFIER` 
-`ONESHOT_DOWNCASE_IDENTIFIER` | An all lowercase version of `PROJECT_IDENTIFIER`   
+`ONESHOT_UPCASE_IDENTIFIER`   | An all uppercase version of `ONESHOT_IDENTIFIER` 
+`ONESHOT_DOWNCASE_IDENTIFIER` | An all lowercase version of `ONESHOT_IDENTIFIER`   
 `ONESHOT_NAME`                | Basename without extension (e.g. src/foo.h -> foo)
 
-# Group D
+### Group D
 
 Keyword                       | Description
 ------------------------------|--------------
@@ -142,12 +142,12 @@ Keyword                       | Description
 `ONESHOT_NAME`                | Basename without extension (e.g. src/foo.h -> foo)
 
 
-### Filename expansion
+## Filename expansion
 
 Filenames in the `clobber`, `project` and `demo` folder are string-replaced with keywords
 from Group A (above) and Group C (above) and Group E (below). In filename expansion there are no enlclosing `<|` and `|>`:
 
-#### Group E
+### Group E
 
 Keyword                       | Description
 ------------------------------|--------------

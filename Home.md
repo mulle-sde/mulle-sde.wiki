@@ -11,7 +11,7 @@
 * [An introduction with commands](An-introduction-with-commands)
 * [Cheatsheet](Cheatsheet) is a quick reference for often used commands
 * [Development setup](Development-setup)
-* [Distributing mulle-sde projects](Distributing-a-mulle-sde-project) (e.g. git)
+* [Distributing mulle-sde projects](Distributing-a-mulle-sde-project), what to add to git and what not
 * [Concepts](Concepts) explains some mulle-sde lingo
 * [Internals](Internals) shows what mulle-sde does for certain commands
 

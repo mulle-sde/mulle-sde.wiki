@@ -25,6 +25,7 @@ In addition to the above commands you need:
 
 * `mulle-sde init executable` to initialize a new project
 * `mulle-sde add src/filename.c` to add templated source files
+* `mulle-sde list` to show files covered by reflection
 * `mulle-sde reflect` to pick up filesystem changes (renames, moves, deletes)
 
 

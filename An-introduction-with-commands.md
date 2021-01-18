@@ -1,11 +1,5 @@
 Let's write a small C application with mulle-sde. It will contain a library and an executable.
 
-## Preparation
-
-```
-. `mulle-sde bash-completion`
-```
-
 ## Create the library project
 
 ```

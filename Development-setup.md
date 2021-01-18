@@ -1,17 +1,22 @@
 I check all the projects out flat into one directory. In my case `${HOME}/srcS`. Then add all these directories to my `PATH` in my `.bash_profile` or `.bashrc`. Now the development versions take preference over any installed versions.
 
 ```
-PATH="${HOME}/srcS/mulle-bashfunctions:$PATH"
-PATH="${HOME}/srcS/mulle-dispense:$PATH"
-PATH="${HOME}/srcS/mulle-craft:$PATH"
-PATH="${HOME}/srcS/mulle-env:$PATH"
-PATH="${HOME}/srcS/mulle-fetch:$PATH"
-PATH="${HOME}/srcS/mulle-make:$PATH"
-PATH="${HOME}/srcS/mulle-match:$PATH"
-PATH="${HOME}/srcS/mulle-monitor:$PATH"
-PATH="${HOME}/srcS/mulle-project:$PATH"
-PATH="${HOME}/srcS/mulle-sourcetree:$PATH"
-PATH="${HOME}/srcS/mulle-sde:$PATH"
+PATH="${HOME}/mulle-bashfunctions:$PATH"
+PATH="${HOME}/mulle-craft:$PATH"
+PATH="${HOME}/mulle-dispense:$PATH"
+PATH="${HOME}/mulle-env:$PATH"
+PATH="${HOME}/mulle-fetch:$PATH"
+PATH="${HOME}/mulle-make:$PATH"
+PATH="${HOME}/mulle-match:$PATH"
+PATH="${HOME}/mulle-monitor:$PATH"
+PATH="${HOME}/mulle-platform:$PATH"
+PATH="${HOME}/mulle-project:$PATH"
+PATH="${HOME}/mulle-sourcetree:$PATH"
+PATH="${HOME}/mulle-sde:$PATH"
+PATH="${HOME}/mulle-sde-developer:$PATH"
+PATH="${HOME}/mulle-semver:$PATH"
+PATH="${HOME}/mulle-template:$PATH"
+PATH="${HOME}/mulle-test:$PATH"
 export PATH
 ```
 
@@ -19,8 +24,18 @@ It's quite the same for developing the mulle-sde extensions. Here I set the `MUL
 
 ```
 export MULLE_SDE_EXTENSION_PATH="\
-${HOME}/srcS/mulle-sde-c/src:\
-${HOME}/srcS/mulle-sde-cmake/src:\
-${HOME}/srcS/mulle-sde-c-cmake/src:\
-"
+${HOME}/mulle-sde-developer/src:\
+${HOME}/mulle-test/src:\
+${HOME}/mulle-c/mulle-c-developer/src:\
+${HOME}/mulle-concurrent/mulle-concurrent-developer/src:\
+${HOME}/mulle-core/mulle-core-developer/src:\
+${HOME}/mulle-objc/mulle-objc-developer/src:\
+${HOME}/MulleFoundation/mulle-foundation-developer/src:\
+${HOME}/MulleFoundation/foundation-developer/src"
+export MULLE_SDE_EXTENSION_PATH
 ```
+
+I also set the mulle-env plugin path up:
+
+MULLE_ENV_PLUGIN_PATH="${HOME}/mulle-sde/src/mulle-env/plugins"
+export MULLE_ENV_PLUGIN_PATH

@@ -10,10 +10,10 @@
 
 * [An introduction with commands](An-introduction-with-commands)
 * [Cheatsheet](Cheatsheet) is a quick reference for often used commands
-* [Development setup](Development-setup)
-* [Distributing mulle-sde projects](Distributing-a-mulle-sde-project), what to add to git and what not
-* [Concepts](Concepts) explains some mulle-sde lingo
+* [Dependencies](Dependencies) how to manage external dependencies
+* [Concepts](Concepts) explains some important mulle-sde terms
 * [Internals](Internals) shows what mulle-sde does for certain commands
+* [Distributing mulle-sde projects](Distributing-a-mulle-sde-project), what to add to git and what not
 
 ### Customize mulle-sde 
 
@@ -35,6 +35,7 @@
 
 ## Hacking mulle-sde
 
+* [Development setup](Development-setup)
 * [Understanding the .mulle directory](The-.mulle-folder-explained)
 * [Command verbs](Command-Verbs)
 

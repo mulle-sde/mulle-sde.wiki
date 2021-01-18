@@ -15,3 +15,5 @@ You can not include sibling project headers with \"\" anymore, since they are no
 * No rule without exception
 
 It is OK to include another sibling private header with \"\".
+
+Memo: This may be outdated soon

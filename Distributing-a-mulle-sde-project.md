@@ -1,24 +1,10 @@
+## Distributing a mulle-sde project
 
+### Minimum
 
-### Distributing a mulle-sde project
-
-#### Minimum
-
-For the bare minimum do not distribute any .mulle-* folder (put them into `.gitignore`). The receiver will have to fetch the dependencies himself and will have to build himself using cmake or some other tool.
-
-#### Spartanic
-
-If the user has **mulle-sde** installed he can use `mulle-sde reinit` to repopulate the .mulle-* folders.
-For that you need to distribute enough information to reconstitute your mulle-sde project: 
-
-| Files                        |
-|------------------------------|
-| `.mulle-*/etc/`              |
-| `.mulle-env/share/style`     |
-| `.mulle-sde/share/extension` |
-
+For the bare minimum do not distribute the `.mulle` folder (put it into `.gitignore`). The receiver will have to fetch the dependencies himself and will have to build them himself.
 
 ### Normal
 
-Normally and most comfortably you distribute the contents of the .mulle-sde folders, except for the `var`
-subdirectories.
+Normally and most comfortably you distribute the contents of the `.mulle` except for the `.mulle/var`
+folder.

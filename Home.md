@@ -26,7 +26,6 @@
 
 ### Together with mulle-sde-developer
 
-* [Package management with cmake](Package-management-with-cmake)
 * [Tips for private headers](Tips-for-private-headers)
 * [include.h, import.h explanation and tweakage](include.h,-import.h-explaination-and-tweakage)
 * [Update CMakeLists.txt (or some other project file) to a newer version](Update-CMakeLists.txt-(or-some-other-project-file)-to-a-newer-version)

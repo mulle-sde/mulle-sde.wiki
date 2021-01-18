@@ -60,6 +60,7 @@ mulle-sde craft
 ## Troubleshoot 
 
 ```
+mulle-sde list
 mulle-sde doctor
 mulle-sde clean tidy
 mulle-sde patternfile list --cat

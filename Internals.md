@@ -1,7 +1,7 @@
 ## What cmake does
 
 In [package management with cmake](Package-management-with-cmake) it is 
-explaineds, how dependencies are transparently added and removed from a
+explained, how dependencies are transparently added and removed from a
 project. No need for the user to touch any cmake files. This segues
 in neatly with the next topic "What reflect does..." 
 

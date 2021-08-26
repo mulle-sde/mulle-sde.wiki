@@ -18,10 +18,15 @@ that use your project as a dependency.
 
 If you want a single project to build with a special CC, but not it's dependencies, you use `mulle-sde definition set CC mulle-clang`. Again you can scope this with `mulle-sde definition --os-darwin set CC ""`.
 
-This setting will not affect dependencies, but it _will_ be inhertied by other projects. 
+This setting will not affect dependencies, but it _will_ be bequeathed to other projects. 
 
-#### Set CC for a depenedency
+#### Set CC for a dependency
 
+For a dependency that you want to build with a special compiler, you use a craftinfo. Let's assume the dependency is called "foo".
+
+If you want a single project to build with a special CC, but not it's dependencies, you use `mulle-sde craftinfo set foo CC mulle-clang`. Again you can scope this with `mulle-sde craftinfo --os-darwin set foo CC ""`.
+
+This setting will be bequeathed to other projects. 
 
 
 

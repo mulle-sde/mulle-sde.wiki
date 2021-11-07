@@ -11,7 +11,7 @@ Check out all the projects:
 
 There is a script [mulle-objc-clone-all](//gist.github.com/mulle-nat/4859038254afbd24b03fb99959ce520d) which can do this for you.
 
-In this case everything has been cloned to `${HOME}`. Then add all these directories to my `PATH` in ``.bash_profile` or `.bashrc`. Now the development versions can take preference over any installed versions.
+In this case everything has been cloned to `${HOME}`. Then add all these directories to my `PATH` in `.bash_profile` or `.bashrc`. Now the development versions can take preference over any installed versions.
 
 ```
 PATH="${HOME}/mulle-bashfunctions:$PATH"

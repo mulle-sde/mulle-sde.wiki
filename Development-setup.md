@@ -13,7 +13,7 @@ There is a script [mulle-objc-clone-all](//gist.github.com/mulle-nat/4859038254a
 
 In this case everything has been cloned to `${HOME}`. Then add all these directories to my `PATH` in `.bash_profile` or `.bashrc`. Now the development versions can take preference over any installed versions.
 
-```
+```sh
 PATH="${HOME}/mulle-bashfunctions:$PATH"
 PATH="${HOME}/mulle-craft:$PATH"
 PATH="${HOME}/mulle-dispense:$PATH"
@@ -36,7 +36,7 @@ export PATH
 
 It's quite the same for developing the mulle-sde extensions. Set the `MULLE_SDE_EXTENSION_PATH` to give precedence to the development versions of some extensions:
 
-```
+```sh
 MULLE_SDE_EXTENSION_PATH="\
 ${HOME}/mulle-bashfumction/src:\
 ${HOME}/mulle-sde-developer/src:\
@@ -52,5 +52,7 @@ export MULLE_SDE_EXTENSION_PATH
 
 Also set the mulle-env plugin path up:
 
+```sh
 MULLE_ENV_PLUGIN_PATH="${HOME}/mulle-sde/src/mulle-env/plugins"
 export MULLE_ENV_PLUGIN_PATH
+```

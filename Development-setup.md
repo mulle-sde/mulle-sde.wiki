@@ -1,4 +1,15 @@
-I check all the projects out flat into one directory. There is a script [mulle-objc-clone-all](//gist.github.com/mulle-nat/4859038254afbd24b03fb99959ce520d) which can do this for you.
+Check out all the projects:
+
+* [mulle-bashfunctions](//github.com/mulle-nat/mulle-bashfunctions)
+* Everything in [mulle-sde](//github.com/mulle-sde)
+* Everything in [mulle-c](//github.com/mulle-c) 
+* Everything in [mulle-concurrent](//github.com/mulle-concurrent)
+* Everything in [mulle-core](//github.com/mulle-core)
+* Everything in [mulle-objc](//github.com/mulle-objc)
+* Everything in [MulleFoundation](//github.com/MulleFoundation)
+* Everything in [MulleWeb](//github.com/MulleWeb)
+
+There is a script [mulle-objc-clone-all](//gist.github.com/mulle-nat/4859038254afbd24b03fb99959ce520d) which can do this for you.
 
 In this case everything has been cloned to `${HOME}`. Then add all these directories to my `PATH` in ``.bash_profile` or `.bashrc`. Now the development versions can take preference over any installed versions.
 

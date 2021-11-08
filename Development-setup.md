@@ -65,4 +65,7 @@ export MULLE_ENV_PLUGIN_PATH
 ```
 ### Use local repositories
 
-Finally, to use your downloaded repositories in preference to the remote versions see [Add a post-init hook](//github.com/mulle-sde/mulle-sde/wiki/Add-a-post-init-hook). Execute this script in the mulle-sde project you are going to build.
+The environment variable `MULLE_FETCH_SEARCH_PATH` contains the search path for local repositories. Setting it in
+your `.bashrc` will have no effect. It must be set individually for each mulle-sde project you want to craft. (Not in all downloaded repositories though).
+ 
+To use your downloaded repositories in preference to the remote versions see [Add a post-init hook](//github.com/mulle-sde/mulle-sde/wiki/Add-a-post-init-hook). Execute this script in the mulle-sde project you are going to build.

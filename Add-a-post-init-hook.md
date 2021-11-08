@@ -6,11 +6,11 @@ This example sets the `MULLE_FETCH_SEARCH_PATH` for local development on a per h
 #! /bin/sh
 
 searchpath="${HOME}/mulle-c"
-searchpath="${HOME}/mulle-concurrent:${searchpath}"
-searchpath="${HOME}/mulle-core:${searchpath}"
-searchpath="${HOME}/mulle-objc:${searchpath}"
-searchpath="${HOME}/MulleFoundation:${searchpath}"
-searchpath="${HOME}/MulleWeb:${searchpath}"
+searchpath="${searchpath}:${HOME}/mulle-concurrent"
+searchpath="${searchpath}:${HOME}/mulle-core"
+searchpath="${searchpath}:${HOME}/mulle-objc"
+searchpath="${searchpath}:${HOME}/MulleFoundation"
+searchpath="${searchpath}:${HOME}/MulleWeb"
 
 # use --host instead of --this-host for older mulle-sde versions
 mulle-sde environment --this-host set MULLE_FETCH_SEARCH_PATH "${searchpath}" 

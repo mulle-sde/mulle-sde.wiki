@@ -2,12 +2,15 @@ Sometimes its convenient to add some user/host specific environment variables to
 
 This example sets the `MULLE_FETCH_SEARCH_PATH` for local development on a per host basis. 
  
-```
+``` sh
 #! /bin/sh
 
-searchpath="/home/src/srcO/mulle-c"
-searchpath="/home/src/srcO/mulle-objc:${searchpath}"
-searchpath="/home/src/srcO/MulleFoundation:${searchpath}"
+searchpath="${HOME}/mulle-c"
+searchpath="${HOME}/mulle-concurrent:${searchpath}"
+searchpath="${HOME}/mulle-core:${searchpath}"
+searchpath="${HOME}/mulle-objc:${searchpath}"
+searchpath="${HOME}/MulleFoundation:${searchpath}"
+searchpath="${HOME}/MulleWeb:${searchpath}"
 
-mulle-sde environment --host set MULLE_FETCH_SEARCH_PATH "${searchpath}" 
+mulle-sde environment --this-host set MULLE_FETCH_SEARCH_PATH "${searchpath}" 
 ```

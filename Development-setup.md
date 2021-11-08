@@ -11,7 +11,10 @@ Check out all the projects:
 
 There is a script [mulle-objc-clone-all](//gist.github.com/mulle-nat/4859038254afbd24b03fb99959ce520d) which can do this for you.
 
-In this case everything has been cloned to `${HOME}`. Then add all these directories to my `PATH` in `.bash_profile` or `.bashrc`. Now the development versions can take preference over any installed versions.
+In this case everything has been cloned to `${HOME}`. You'll have to correct the paths for the actual locations
+on your filesystem.
+
+Then add all these directories to `PATH` in `.bash_profile` or `.bashrc`. Now the development versions can take preference over any installed versions.
 
 ```sh
 PATH="${HOME}/mulle-bashfunctions:$PATH"
@@ -56,3 +59,5 @@ Also set the mulle-env plugin path up:
 MULLE_ENV_PLUGIN_PATH="${HOME}/mulle-sde/src/mulle-env/plugins"
 export MULLE_ENV_PLUGIN_PATH
 ```
+
+Finally, to use your downloaded repositories in preference to the remote versions see [Add a post-init hook](//github.com/mulle-sde/mulle-sde/wiki/Add-a-post-init-hook). Execute this script in the mulle-sde project you are going to build.

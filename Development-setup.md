@@ -1,3 +1,5 @@
+## Download repositories
+
 Check out all the projects:
 
 * [mulle-bashfunctions](//github.com/mulle-nat/mulle-bashfunctions)
@@ -11,10 +13,12 @@ Check out all the projects:
 
 There is a script [mulle-objc-clone-all](//gist.github.com/mulle-nat/4859038254afbd24b03fb99959ce520d) which can do this for you.
 
-In this case everything has been cloned to `${HOME}`. You'll have to correct the paths for the actual locations
+## Set environment variables 
+ 
+It's assumed everything has been cloned to `${HOME}`. You'll have to correct the shown paths for the actual locations
 on your filesystem.
 
-Then add all these directories to `PATH` in `.bash_profile` or `.bashrc`. Now the development versions can take preference over any installed versions.
+Add all mulle-sde directories to `PATH` in `.bash_profile` or `.bashrc`. Now the development versions can take preference over any installed versions.
 
 ```sh
 PATH="${HOME}/mulle-bashfunctions:$PATH"
@@ -37,7 +41,7 @@ PATH="${HOME}/mulle-test:$PATH"
 export PATH
 ```
 
-It's quite the same for developing the mulle-sde extensions. Set the `MULLE_SDE_EXTENSION_PATH` to give precedence to the development versions of some extensions:
+It's quite the same for mulle-sde extensions. Set the `MULLE_SDE_EXTENSION_PATH` to give precedence to the development versions of some extensions. Again check that the paths are actually correct on your setup:
 
 ```sh
 MULLE_SDE_EXTENSION_PATH="\
@@ -59,5 +63,6 @@ Also set the mulle-env plugin path up:
 MULLE_ENV_PLUGIN_PATH="${HOME}/mulle-sde/src/mulle-env/plugins"
 export MULLE_ENV_PLUGIN_PATH
 ```
+### Use local repositories
 
 Finally, to use your downloaded repositories in preference to the remote versions see [Add a post-init hook](//github.com/mulle-sde/mulle-sde/wiki/Add-a-post-init-hook). Execute this script in the mulle-sde project you are going to build.

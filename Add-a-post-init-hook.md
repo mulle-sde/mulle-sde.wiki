@@ -12,6 +12,6 @@ searchpath="${HOME}/mulle-objc:${searchpath}"
 searchpath="${HOME}/MulleFoundation:${searchpath}"
 searchpath="${HOME}/MulleWeb:${searchpath}"
 
-# use --host instead of --this-host for mulle-sde versions
+# use --host instead of --this-host for older mulle-sde versions
 mulle-sde environment --this-host set MULLE_FETCH_SEARCH_PATH "${searchpath}" 
 ```

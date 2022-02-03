@@ -51,7 +51,7 @@ could install to `/usr/local/` like this:
 ```
 cp -a libraster.a "/usr/local/lib/"
 mkdir -p "/usr/local/include/swrast/"
-cp -Ra include/*.h "/usr/local//include/swrast/"
+cp -Ra include/*.h "/usr/local/include/swrast/"
 ```
 
 Add **swrast** as a  dependency to your project. Sinc it has no releases we use git instead of a tar archive:

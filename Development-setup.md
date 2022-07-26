@@ -46,6 +46,7 @@ It's quite the same for mulle-sde extensions. Set the `MULLE_SDE_EXTENSION_PATH`
 ```sh
 MULLE_SDE_EXTENSION_PATH="\
 ${HOME}/mulle-bashfunctions/src:\
+${HOME}/mulle-sde/src:\
 ${HOME}/mulle-sde-developer/src:\
 ${HOME}/mulle-test/src:\
 ${HOME}/mulle-c/mulle-c-developer/src:\

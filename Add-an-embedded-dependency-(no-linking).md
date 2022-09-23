@@ -26,10 +26,17 @@ In this case `farmhash` provides `farmhash-test.c` which should not be part of t
 
 ##### Ignore file
 
-Ignore the specific file with an ignore *patternfile*:
+Ignore a specific file with the *ignore* command. You can also use wildcards here, if you want. 
 
 ``` sh
 mulle-sde ignore 'src/farmtest/farmhash-test.c'
+```
+
+This command will add the specific file to the ignore *patternfile* `00-user--none`. You can check its contents
+with:
+
+``` sh
+mulle-sde patternfiles -i cat 00-user--none
 ```
 
 ##### Capture file

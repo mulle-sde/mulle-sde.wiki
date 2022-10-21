@@ -115,7 +115,8 @@ would be expanded (at the time of writing) to
 
 ## Oneshot contents expansion
 
-In addition to the variables defined for regular expansion:
+Oneshot extensions are used for example with the `mulle-sde add` command to add source files to a project. 
+In addition to the variables defined for regular expansion, one shot extensions have these additional variables.
 
 ### Group C
 

@@ -26,7 +26,7 @@ with them directly
 
 Callbacks are used during reflection to select the [Tasks](#Task) to run.
 Callbacks are setup by an [Extension](#Extension) for you. You rarely interact
-with them directly
+with them directly. 
 
 * [Callback](Callback)
 

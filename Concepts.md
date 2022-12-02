@@ -30,6 +30,8 @@ with them directly.
 
 * [Callback](Callback)
 
+The callbacks executed during a `mulle-sde reflect` are stored in `MULLE_SDE_REFLECT_CALLBACKS`.
+
 
 ## Extension
 

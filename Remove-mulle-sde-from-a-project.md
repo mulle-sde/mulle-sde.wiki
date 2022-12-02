@@ -30,5 +30,5 @@ Your project will still compile though, if the dependencies are available from e
 
 ## Remove transient directories
 
-* `kitchen` is conventionally used to hold build product. You may have configured to reside elsewhere with `KITCHEN_DIR` or `BUILD_DIR` though.
+* `kitchen` is conventionally used to hold build product. You may have configured it to reside elsewhere though with `KITCHEN_DIR` or `BUILD_DIR`.
 * `stash` is conventionally used to hold shared dependencies (which are usually the majority). You can remove this folder. You may have configured it to reside elsewhere with `MULLE_SOURCETREE_SHARE_DIR` though.

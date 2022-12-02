@@ -26,7 +26,7 @@ For a dependency that you want to build with a special compiler, you use a craft
 
 If you want a single project to build with a special CC, but not it's dependencies, you use `mulle-sde craftinfo set foo CC mulle-clang`. Again you can scope this with `mulle-sde craftinfo --os-darwin set foo CC "mulle-clang"`.
 
-This setting will be bequeathed to other projects. Currently there is no way to override such a inherited setting from one of your dependencies.
+This setting will be bequeathed to other projects. 
 
 
 

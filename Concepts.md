@@ -24,7 +24,7 @@ with them directly
 
 ## Callback
 
-Callbacks are used during reflection to selec the [Tasks](#Task) to run.
+Callbacks are used during reflection to select the [Tasks](#Task) to run.
 Callbacks are setup by an [Extension](#Extension) for you. You rarely interact
 with them directly
 

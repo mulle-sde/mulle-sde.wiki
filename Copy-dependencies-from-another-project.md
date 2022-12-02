@@ -5,5 +5,5 @@ cd other
 mulle-sde dependency list --output-format cmd
 ```
 
-> Note: If you copy the `.mulle-sourcetree/etc/config` file, do not forget to run
-> `mulle-sourcetree reuuid`!
+> Note: If you copy the `.mulle/etc/sourcetree/config` file, do not forget to run
+> `mulle-sourcetree reuuid` afterwards on the copy!

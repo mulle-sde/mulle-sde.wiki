@@ -76,8 +76,7 @@ lljail \
 
 
 You can use `mulle-sde unveil` to get a CSV list of needed directory
-permissions. This list is not sufficient for a working `lljail` call though.
-
+permissions to supplement above definitions
 
 ## Apparmor sandbox
 

@@ -21,7 +21,8 @@
 * [Change the project name](Change-the-project-name)
 * [Remove mulle-sde from a project](Remove-mulle-sde-from-a-project)
 * [Sublime Text build system](Sublime-Text-3-Build-system) and [Another Sublime Text 3 build system](Another-Sublime-Text-3-Build-system)
-* [Setting the C compiler](https://github.com/mulle-sde/mulle-sde/wiki/Setting-the-C-compiler)
+* [Setting the C compiler](Setting-the-C-compiler)
+* [Sandbox Support](Sandbox-support)
 * [Various Tips and Tricks](Various-Tips-and-Tricks)
 
 
@@ -32,7 +33,7 @@
 * [Update CMakeLists.txt (or some other project file) to a newer version](Update-CMakeLists.txt-(or-some-other-project-file)-to-a-newer-version)
 * [Multiple executable targets in one CMakeLists.txt](Multiple-executable-targets-in-one-CMakeLists.txt)
 * [Use a script to craft](Use-a-script-to-craft)
-* [ReduceCMakeLists.txt for executable projects](https://github.com/mulle-sde/mulle-sde/wiki/Reduce-CMakeLists.txt-for-your-executable-project
+* [ReduceCMakeLists.txt for executable projects](Reduce-CMakeLists.txt-for-your-executable-project
 
 ## Hacking mulle-sde
 

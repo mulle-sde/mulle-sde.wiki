@@ -84,7 +84,7 @@ You can confine mulle-sde with `apparmor`, which is likely more prevalent
 in linux. I find apparmor a little more clumsy, as you need to install the
 rules file for the absolute path of the executable. But the outcome should
 be pretty much the same as with "Landlock". There is a
-`mulle-sde.apparmor`](https://raw.githubusercontent.com/mulle-sde/mulle-sde/release/mulle-sde.apparmor)
+[`mulle-sde.apparmor`](https://raw.githubusercontent.com/mulle-sde/mulle-sde/release/mulle-sde.apparmor)
 template you can use:
 
 

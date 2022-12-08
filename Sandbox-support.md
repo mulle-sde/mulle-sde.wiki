@@ -120,8 +120,7 @@ template you can use:
 }
 ```
 
-The `ix` mode will bequeath the current rule set unto forked executables. That
-sounded sensible at the time of writing. After customization place the file
+The `ix` mode will bequeath the current rule set unto forked executables. After customization place the file
 into `/etc/apparmor.d` and run
 
 ```bash

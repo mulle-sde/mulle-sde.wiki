@@ -42,6 +42,7 @@ home="${HOME:-/home/${USERNAME}}"
 
 MULLE_SDE_SANDBOX_SRC_DIR="${MULLE_SDE_SANDBOX_SRC_DIR:-${home}/src}"
 MULLE_SDE_SANDBOX_VAR_DIR="${MULLE_SDE_SANDBOX_VAR_DIR:-${home}/.mulle}"
+MULLE_SDE_SANDBOX_CACHE_DIR="${MULLE_SDE_SANDBOX_CACHE_DIR:-${home}/.cache/mulle-fetch}"
 
 if [ "${MULLE_SDE_SANDBOX_RUNNING}" = 'YES' ]
 then
@@ -59,7 +60,7 @@ fi
 #
 # for linux we need to write to /dev/null and also to /proc apparently
 #
-# c : create 
+# c : create
 # r : read
 # w : write
 # x : execute (also needed for shared libraries)
@@ -69,6 +70,7 @@ lljail \
    -rx / \
    -crwx "${MULLE_SDE_SANDBOX_SRC_DIR}" \
    -crwx "${MULLE_SDE_SANDBOX_VAR_DIR}" \
+   -crw "${MULLE_SDE_SANDBOX_CACHE_DIR}" \
    -rw /dev \
    -rw /proc \
    -crwx /tmp \
@@ -108,6 +110,7 @@ template you can use:
   network tcp,
 
   owner @{HOME}/.mulle/** mrlwix,
+  owner @{HOME}/.cache/** rw,
   owner /home/src/** mrlwix,
   owner /tmp/** mrlwix,
 

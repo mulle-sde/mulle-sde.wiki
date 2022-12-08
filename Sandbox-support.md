@@ -14,10 +14,12 @@ then
    MULLE_SDE_SANDBOX="mulle-sde-sandbox.linux"
    MULLE_SDE_SANDBOX_SRC_DIR="/home/src"
    MULLE_SDE_SANDBOX_VAR_DIR="${HOME}/.mulle"
+   MULLE_SDE_SANDBOX_CACHE_DIR="${HOME}/.cache/mulle-fetch"
 
    export MULLE_SDE_SANDBOX
    export MULLE_SDE_SANDBOX_SRC_DIR
    export MULLE_SDE_SANDBOX_VAR_DIR
+   export MULLE_SDE_SANDBOX_CACHE_DIR
 fi
 ```
 

@@ -1,4 +1,4 @@
-Again we use the canonical [zlib](https://github.com/madler/zlib) example. zlib is an OS supplied library on [darwin](https://en.wikipedia.org/wiki/Darwin_(operating_system)} but will be downloaded and compiled on other platforms. So in **mulle-sde** terms its both a *dependency* and a *library*.
+Again we use the canonical [zlib](https://github.com/madler/zlib) example. zlib is an OS supplied library on [darwin](https://en.wikipedia.org/wiki/Darwin_(operating_system)) but will be downloaded and compiled on other platforms. So in **mulle-sde** terms its both a *dependency* and a *library*.
 
 First up, mulle-sde needs two different names for the *dependency* and the *library*.
 

@@ -2,11 +2,12 @@
 
 ### Normal
 
-Normally and most comfortably you distribute the contents of the `.mulle` except for the `.mulle/var`
-folder. The receiver can use **mulle-sde** to build the project.
+Normally and most comfortably you distribute your project with the contents of the `.mulle` intact, except for the `.mulle/var`
+folder. This way the receiver can use **mulle-sde** to build the project.
 
 
 ### Minimum
 
-For the bare minimum do not distribute the `.mulle` folder (put it into `.gitignore`). The receiver will have to fetch the dependencies himself and will have to build them himself.
+For the bare minimum do not distribute the `.mulle` folder (put it into `.gitignore`). The project will still be
+buildable even without mulle-sde, but the receiver will have to provide the dependencies himself. 
 

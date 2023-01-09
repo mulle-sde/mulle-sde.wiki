@@ -31,7 +31,7 @@
 
 ## Extensions
 
-* [Create an extension](Creating-an-extension)
+* [Golden rules and pitfalls](Golden-rules-and-pitfalls)
 * [Extension types](Extension-types)
 * [Anatomy of an extension](Anatomy-of-an-extension)
 * [Placement and sharing of an extension](Placement-and-sharing-of-an-extension)

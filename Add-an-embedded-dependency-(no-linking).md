@@ -52,7 +52,7 @@ echo "*-test.c" | mulle-sde patternfile -i add -p 50 source -c test-sources -
 
 ### Include header files in your project
 
-As the sources are part of you project include headers with `""` (not `<>`)
+As the sources are part of you project, include headers with `""` (not `<>`)
 
 ``` c
 #include "farmhash.h"
@@ -60,7 +60,7 @@ As the sources are part of you project include headers with `""` (not `<>`)
 
 ### Make farmhash header files private
 
-You may not want to export the farmhash to public, so lets make them private. The next command will open *vi* or whatever `EDITOR` is configured. Add `src/farmhash/*.h` to the list of patterns.
+You may not want to export the farmhash headers as public, so lets make them private. The next command will open *vi* or whatever `EDITOR` is configured. Add `src/farmhash/*.h` to the list of patterns.
 
 ``` sh
 mulle-sde patternfile edit 80-source--private-headers

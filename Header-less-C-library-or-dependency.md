@@ -7,14 +7,14 @@ For **mulle-sde** with **mulle-c-developer** this would be a problem, since **mu
 The library or dependency therefore needs the special *mark* `no-header` to suppress this.
 
 
-```
-mulle-sde dependency mark <url> no-header
+``` bash
+mulle-sde dependency mark <url|name> no-header
 ```
 
 or
 
 
-```
-mulle-sde library mark <url> no-header
+``` bash
+mulle-sde library mark <url|name> no-header
 ```
 

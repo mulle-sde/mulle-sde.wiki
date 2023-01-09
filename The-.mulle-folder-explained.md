@@ -13,6 +13,6 @@ Folder    | Static | .gitignore | Description
 
 A clean will wipe the `var`, as they contain content that can (and will) be recrated.
 
-### Can an extension place a file in `/etc` ?
+### May an extension place a file in `etc` ?
 
 The answer is no. 

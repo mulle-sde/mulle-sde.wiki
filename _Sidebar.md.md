@@ -20,10 +20,7 @@
 
 ## Files
 
-* [Pattern](//github.com/mulle-sde/mulle-match/wiki/Pattern) 
-* [Patternfile](//github.com/mulle-sde/mulle-match/wiki/Patternfile)
-* [Patternfile naming scheme](//github.com/mulle-sde/mulle-match/wiki/Patternfile---naming-scheme)
-* [Folder search order of ignore.d and match.d](//github.com/mulle-sde/mulle-match/wiki/Folder-search-order-of-ignore.d-and-match.d)
+* [File categorization](//github.com/mulle-sde/mulle-match/wiki) 
 * [Task](Task)
 * [Callback](Callback)
 

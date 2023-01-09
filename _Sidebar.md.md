@@ -31,12 +31,11 @@
 
 ## Extensions
 
-* [Golden rules and pitfalls](Golden-rules-and-pitfalls)
-* [Extension types](Extension-types)
 * [Anatomy of an extension](Anatomy-of-an-extension)
+* [Extension types](Extension-types)
 * [Placement and sharing of an extension](Placement-and-sharing-of-an-extension)
 * [Sublime Text build system](Sublime-Text-3-Build-system) and [Another Sublime Text 3 build system](Another-Sublime-Text-3-Build-system)
-
+* [Golden rules and pitfalls](Golden-rules-and-pitfalls)
 
 ## Customization
 

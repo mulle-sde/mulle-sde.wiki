@@ -51,7 +51,7 @@ mulle-sde reflect
 mulle-sde craft
 ```
 
-## Troubleshoot 
+## Examine 
 
 ```
 mulle-sde list

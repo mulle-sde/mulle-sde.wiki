@@ -33,7 +33,7 @@
 * [Update CMakeLists.txt (or some other project file) to a newer version](Update-CMakeLists.txt-(or-some-other-project-file)-to-a-newer-version)
 * [Multiple executable targets in one CMakeLists.txt](Multiple-executable-targets-in-one-CMakeLists.txt)
 * [Use a script to craft](Use-a-script-to-craft)
-* [ReduceCMakeLists.txt for executable projects](Reduce-CMakeLists.txt-for-your-executable-project
+* [ReduceCMakeLists.txt for executable projects](Reduce-CMakeLists.txt-for-your-executable-project)
 
 ## Hacking mulle-sde
 

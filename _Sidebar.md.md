@@ -10,7 +10,7 @@
 
 * [Header-less C library or dependency](Header-less-C-library-or-dependency)
 * [Header-only library or dependency](Header-only-library-or--dependency)
-* [Embed remote project sources](Add-an-embedded-dependency-(no-linking))
+* [Embed remote project sources](Embed-remote-project-sources)
 * [Specify the dependency or library header](Specify-the-dependency-or-library-header)
 * [Specify the dependency build flags](Specify-the-dependency-build-flags)
 * [Enable dependencies for a platform depending on version](Enable-dependencies-for-a-platform-depending-on-version)

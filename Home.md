@@ -1,5 +1,10 @@
 # About
 
+For an overview about what mulle-sde consists of, 
+check out the intro guide [De Re mulle-sde](//www.mulle-kybernetik.com/de-re-mulle-sde/):
+
+[![De Re mulle-sde](/weblog/images/dox-preview2.png)](//www.mulle-kybernetik.com/de-re-mulle-sde/)
+
 * [mulle-sde what is it ?](mulle-sde,-what-is-it-%3F)
 * [Advantages of using mulle-sde](Advantages-of-using-mulle-sde)
 

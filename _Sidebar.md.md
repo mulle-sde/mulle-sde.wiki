@@ -27,7 +27,6 @@
 * [Copy dependencies from another project](Copy-dependencies-from-another-project)
 * [Mix dependency with library](Mix-dependency-with-library)
 * [Use a script to craft a dependency](Use-a-script-to-craft)
-* [Tips for private headers](Tips-for-private-headers)
 
 ## Tips and Tricks
 

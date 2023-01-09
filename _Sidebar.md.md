@@ -60,5 +60,4 @@
 * [Development setup](Development-setup)
 * [The .mulle directory](The-.mulle-folder-explained)
 * [Internals](Internals)
-* [Concepts](Concepts)
 * [Command verbs](Command-Verbs)

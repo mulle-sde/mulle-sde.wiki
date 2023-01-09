@@ -6,6 +6,16 @@
 * [An introduction with commands](An-introduction-with-commands)
 * [Distributing mulle-sde projects](Distributing-a-mulle-sde-project)
 
+## Files
+
+* [Patternfile](//github.com/mulle-sde/mulle-match/wiki/Patternfile)
+* [Pattern](//github.com/mulle-sde/mulle-match/wiki/Pattern)
+* [Folder search order of ignore.d and match.d](//github.com/mulle-sde/mulle-match/wiki/Folder-search-order-of-ignore.d-and-match.d)
+* [Patternfile naming scheme](//github.com/mulle-sde/mulle-match/wiki/Patternfile---naming-scheme)
+* [Task](Task)
+* [Callback](Callback)
+
+
 ## Dependencies
 
 * [Header-less C library or dependency](Header-less-C-library-or-dependency)

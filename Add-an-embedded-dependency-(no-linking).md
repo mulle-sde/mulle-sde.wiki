@@ -6,7 +6,9 @@ Here is a real life example. The project [farmhash-c](https://github.com/mulle-c
 * Use the `--embedded` option, so that this isn't a "true" dependency that will be part of the *buildorder* for mulle-craft.
 
 ``` sh
-mulle-sde dependency add --address src/farmhash --embedded https://github.com/mulle-c/farmhash-c/archive/mulle-c.tar.gz
+mulle-sde dependency add --address src/farmhash \
+                         --embedded \
+                         https://github.com/mulle-c/farmhash-c/archive/mulle-c.tar.gz
 mulle-sde fetch
 ```
 

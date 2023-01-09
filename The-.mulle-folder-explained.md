@@ -7,7 +7,7 @@ Folder    | Static | .gitignore | Description
 `bin`     |  NO    | NO         | Location of callbacks.  
 `libexec` |  NO    | NO         | Like `bin` but for tasks. 
 `var`     |  NO    | YES        | Generally unsafe and ephemeral. Caches and logs live here.
-`share`   |  YES   | NO        | Various files installed by extensions. Do not edit these files. 
+`share`   |  YES   | NO         | Various files installed by extensions. Do not edit these files. 
 
 ### Cleaning
 

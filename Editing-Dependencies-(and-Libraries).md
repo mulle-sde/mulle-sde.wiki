@@ -70,6 +70,8 @@ The `"address"` gives the default name of the library and the `"nodetype"` and `
 
 "mulle-objc-list" is a dependency that builds a tool for use in building the project "MulleObjCMathFoundation". As no attempt should be made to link against "libmulle-objc-list.a" `no-link` is given in the "marks" and `no-header` prevents the inclusion of "<mulle-objc-list/mulle-objc-list.h>". As "mulle-objc-list" is just used for the local build process "no-bequeath" is given. This instructs users of "MulleObjCMathFoundation" as a dependency itself, to ignore this entry.
 
+See [mulle-sourcetree](//github.com/mulle-sde/mulle-sourcetree) for more detailed information about marks and nodetype.
+
 
 
 

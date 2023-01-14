@@ -64,7 +64,7 @@ The `"address"` gives the default name of the library and the `"nodetype"` and `
 
 ### "MulleObjCValueFoundation"
 
-"MulleObjCValueFoundation" is a dependency that builds a library. It needs to fetched from "`url`" and placed into "`address`". "`branch`" and "`tag`" can be used for git repositories. There is a way though that archives can also use "`tag`" and this is what is done in the "`url`". The value can be replaced by a environment variable (which is usually unset). `MULLE_TAG` is the value from "`branch`" or "`tag`", whichever is set. The "`marks`" can be empty for a Objective-C dependency. If it uses `mulle-sde`, you can specify `no-singlephase` for improved parallelism during builds. The `"nodetype"` `tar` is for fetching compressed or uncompressed tar archives.
+"MulleObjCValueFoundation" is a dependency that builds a library. It needs to fetched from "`url`" and placed into "`address`". "`branch`" and "`tag`" can be used for git repositories. There is a way though that archives can also use "`tag`" and this is what is done in the "`url`". The value can be replaced by a environment variable (which is usually unset). `MULLE_TAG` is the value from "`branch`" or "`tag`", whichever is set. The "`marks`" can be empty for an Objective-C dependency. If it uses `mulle-sde`, you can specify `no-singlephase` for improved parallelism during builds. The `"nodetype"` `tar` is for fetching compressed or uncompressed tar archives.
 
 ### "mulle-objc-list"
 

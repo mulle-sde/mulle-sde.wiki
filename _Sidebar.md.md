@@ -8,6 +8,7 @@
 
 ## Dependencies
 
+* [Editing dependencies (and libraries)](Editing-Dependencies-(and-Libraries))
 * [Header-less C library or dependency](Header-less-C-library-or-dependency)
 * [Header-only library or dependency](Header-only-library-or--dependency)
 * [Embed remote project sources](Embed-remote-project-sources)

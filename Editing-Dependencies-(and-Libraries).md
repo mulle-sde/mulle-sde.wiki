@@ -62,6 +62,7 @@ Here is an example from [MulleObjCMathFoundation](//github.com/MulleFoundation/M
 
 The `"address"` gives the default name of the library and the `"nodetype"` and `"marks"` discern this as library and not a dependency. The `"nodetype"` `none` is required for a library, as it is outside of the sourcetree management. It will not be fetched, compiled or deleted, which also spelled out with the marks `no-build,no-cmake-inherit,no-delete,no-dependency,no-fs,no-share,no-update` marks. The `no-all-load,no-import` marks distinguish is a C library and not an Objective-C library . The `no-platform-windows` mark avoids header inclusion and linkage on the windows platform, where it is not needed. `"userinfo"` is a dictionary (hashtable) that contains the entry "`aliases`". Aliases are synonyms used for searching the library. The math library is actually to be found as `libm.a` and not `libmath.a`. 
 
+
 ### "MulleObjCValueFoundation"
 
 "MulleObjCValueFoundation" is a dependency that builds a library. It needs to fetched from "`url`" and placed into "`address`". "`branch`" and "`tag`" can be used for git repositories. There is a way though that archives can also use "`tag`" and this is what is done in the "`url`". The value can be replaced by a environment variable (which is usually unset). `MULLE_TAG` is the variable expanded value of "`tag`". The "`marks`" can be empty for an Objective-C dependency. If it uses `mulle-sde`, you can specify `no-singlephase` for improved parallelism during builds. The `"nodetype"` `tar` is for fetching compressed or uncompressed tar archives.
@@ -70,7 +71,13 @@ The `"address"` gives the default name of the library and the `"nodetype"` and `
 
 "mulle-objc-list" is a dependency that builds a tool for use in building the project "MulleObjCMathFoundation". As no attempt should be made to link against "libmulle-objc-list.a" `no-link` is given in the "marks" and `no-header` prevents the inclusion of "<mulle-objc-list/mulle-objc-list.h>". As "mulle-objc-list" is just used for the local build process "no-bequeath" is given. This instructs users of "MulleObjCMathFoundation" as a dependency itself, to ignore this entry.
 
-See [mulle-sourcetree](//github.com/mulle-sde/mulle-sourcetree) for more detailed information about marks and nodetype.
+This graphic shows hot the marks of "math" various components of the mulle-sde
+system.
+
+!["math" marks](pix/marks.png)
+
+See [mulle-sourcetree](//github.com/mulle-sde/mulle-sourcetree) for more
+detailed information about marks and nodetype.
 
 
 

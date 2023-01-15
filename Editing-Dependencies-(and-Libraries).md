@@ -74,7 +74,7 @@ The `"address"` gives the default name of the library and the `"nodetype"` and `
 This graphic shows hot the marks of "math" various components of the mulle-sde
 system.
 
-!["math" marks](pix/marks.png)
+!["math" marks](pix/marks.svg)
 
 See [mulle-sourcetree](//github.com/mulle-sde/mulle-sourcetree) for more
 detailed information about marks and nodetype.

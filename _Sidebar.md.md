@@ -50,6 +50,9 @@
 * [Remove mulle-sde from a project](Remove-mulle-sde-from-a-project)
 * [Various Tips and Tricks](Various-Tips-and-Tricks)
 
+## Troubleshooting
+
+* [Compiler not found](Compiler-not-found)
 
 ## Hacking
 

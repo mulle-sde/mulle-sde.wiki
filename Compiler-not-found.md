@@ -35,11 +35,17 @@ You may need to do this again for other development tools, like the linker, libr
 
 ### Tell cmake about the compiler
 
-Your build is often shielded from the environment, so you need to use the `-D` option to set the
-`CC` environment variable:
+In case above fix is not enough, consider that your build is running in a virtual environment.
+Environment variables are shielded. So you need to use the `-D` option to set an environment variable like `CC`.
 
 ``` bash
 mulle-sde -DCC=gcc craft
+```
+
+To make it permanent use:
+
+``` bash
+mulle-sde environment set CC gcc
 ```
 
 

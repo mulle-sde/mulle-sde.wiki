@@ -48,6 +48,7 @@
 * [Update CMakeLists.txt (or some other project file) to a newer version](Update-CMakeLists.txt-(or-some-other-project-file)-to-a-newer-version)
 * [Multiple executable targets in one CMakeLists.txt](Multiple-executable-targets-in-one-CMakeLists.txt)
 * [Remove mulle-sde from a project](Remove-mulle-sde-from-a-project)
+* [Use mulle-sde on WSL or MINGW](Use-mulle-sde-on-WSL-or-MINGW)
 * [Various Tips and Tricks](Various-Tips-and-Tricks)
 
 ## Troubleshooting

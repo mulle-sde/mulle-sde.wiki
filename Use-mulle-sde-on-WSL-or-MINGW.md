@@ -1,3 +1,4 @@
+# *WORK IN PROGRESS* 
 WSL and MINGW can be superslow or acceptably fast. WSL comes in two version, 1 and 2. Version 2, the default is super-slow when accessing NTFS volumes, where as Version 1 is reasonably performant. You can switch between versions with the `wsl.exe --set-version` command. At the time of
 writing it is still unclear, how to set this up the best way:
 

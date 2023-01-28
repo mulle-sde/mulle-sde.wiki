@@ -2,25 +2,15 @@
 WSL and MINGW can be superslow or acceptably fast. WSL comes in two version, 1 and 2. Version 2, the default is super-slow when accessing NTFS volumes, where as Version 1 is reasonably performant. You can switch between versions with the `wsl.exe --set-version` command. At the time of
 writing it is still unclear, how to set this up the best way:
 
-| Environment | Sources | Stash  | Dependency  | mulle-sde craft speed                 |
-|-------------|---------|--------|-------------|---------------------------------------|
-|   MINGW     |  NTFS   |  NTFS  |  NTFS       | slow, script speed is bothersome slow |    
-|   WSL v1    |  ext4   |  ext4  |  ext4       | Unknown     |
-|   WSL v1    |  ext4   |  ext4  |  NTFS       | Unknown     |
-|   WSL v1    |  ext4   |  NTFS  |  ext4       | Unknown     |
-|   WSL v1    |  ext4   |  NTFS  |  NTFS       | Unknown     |
-|   WSL v1    |  NTFS   |  ext4  |  ext4       | Unknown     |
-|   WSL v1    |  NTFS   |  ext4  |  NTFS       | Unknown     |
-|   WSL v1    |  NTFS   |  NTFS  |  ext4       | Unknown     |
-|   WSL v1    |  NTFS   |  NTFS  |  NTFS       | mediocre    |
-|   WSL v2    |  ext4   |  ext4  |  ext4       | Unknown     |
-|   WSL v2    |  ext4   |  ext4  |  NTFS       | Unknown     |
-|   WSL v2    |  ext4   |  NTFS  |  ext4       | Unknown     |
-|   WSL v2    |  ext4   |  NTFS  |  NTFS       | Unknown     |
-|   WSL v2    |  NTFS   |  ext4  |  ext4       | Unknown     |
-|   WSL v2    |  NTFS   |  ext4  |  NTFS       | Unknown     |
-|   WSL v2    |  NTFS   |  NTFS  |  ext4       | Unknown     |
-|   WSL v2    |  NTFS   |  NTFS  |  NTFS       | super slow  |
+| Environment | Sources | Kitchen / Stash / Dependency  | mulle-sde craft speed                 |
+|-------------|---------|-------------------------------|---------------------------------------|
+|   MINGW     |  NTFS   |  NTFS                         | slow, script speed is bothersome slow |    
+|   WSL v1    |  ext4   |  *                            | Does not work. cmake creates paths, msbuild can't resolve  |
+|   WSL v1    |  NTFS   |  ext4                         | Unknown, guess: doesn't work          |
+|   WSL v1    |  NTFS   |  NTFS                         | mediocre                              |
+|   WSL v2    |  ext4   |    *                          | Does not work. s.a.                   |
+|   WSL v2    |  NTFS   |  ext4                         | Unknown, guess: doesn't work          |
+|   WSL v2    |  NTFS   |  NTFS                         | Unusably slow (make clean gravetidy, takes minutes). |
 
 
 

@@ -1,5 +1,5 @@
 # *WORK IN PROGRESS* 
-WSL and MINGW can be superslow or acceptably fast. WSL comes in two version, 1 and 2. Version 2, the default is super-slow when accessing NTFS volumes, where as Version 1 is reasonably performant. You can switch between versions with the `wsl.exe --set-version` command. At the time of
+WSL and MINGW can be superslow or just slow. WSL comes in two version, 1 and 2. Version 2, the default is super-slow when accessing NTFS volumes, where as Version 1 is somewhat OK. You can switch between versions with the `wsl.exe --set-version` command. At the time of
 writing it is still unclear, how to set this up the best way:
 
 | Environment | Sources | Kitchen / Stash / Dependency  | mulle-sde craft speed                 |
@@ -10,9 +10,12 @@ writing it is still unclear, how to set this up the best way:
 |   WSL v1    |  NTFS   |  NTFS                         | mediocre                              |
 |   WSL v2    |  ext4   |    *                          | Does not work. s.a.                   |
 |   WSL v2    |  NTFS   |  ext4                         | Unknown, guess: doesn't work          |
-|   WSL v2    |  NTFS   |  NTFS                         | Unusably slow (make clean gravetidy, takes minutes). |
-
+|   WSL v2    |  NTFS   |  NTFS                         | Unusably slow.                        |
+ 
 If you for some reason _have_ to use WSL 2, ensure that at least the scripts reside on ext4, for a small increase of responsiveness.
+This setup can not be recommended for day to day development. Get your dependencies compiled for Visual Studio and then call it
+a day, I guess.
+
 
 
 

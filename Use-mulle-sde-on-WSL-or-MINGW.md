@@ -12,6 +12,8 @@ writing it is still unclear, how to set this up the best way:
 |   WSL v2    |  NTFS   |  ext4                         | Unknown, guess: doesn't work          |
 |   WSL v2    |  NTFS   |  NTFS                         | Unusably slow (make clean gravetidy, takes minutes). |
 
+If you for some reason _have_ to use WSL 2, ensure that at least the scripts reside on ext4, for a small increase of responsiveness.
+
 
 
 ## Get Visual Studio VC Environment variables

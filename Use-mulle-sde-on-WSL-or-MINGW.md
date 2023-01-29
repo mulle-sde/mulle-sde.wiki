@@ -16,7 +16,7 @@ If you for some reason _have_ to use WSL 2, ensure that at least the scripts res
 This setup can not be recommended for day to day development. Get your dependencies compiled for Visual Studio and then call it
 a day, I guess.
 
-> **TIP**
+> **TIPS**
 >
 > For some reason the terminal output sometimes seems to freeze forever (terminal energy saving ?).
 > In this case hit return and the show can go on.

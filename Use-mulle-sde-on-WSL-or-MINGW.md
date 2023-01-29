@@ -1,6 +1,5 @@
 # *WORK IN PROGRESS* 
-WSL and MINGW can be superslow or just slow. WSL comes in two version, 1 and 2. Version 2, the default is super-slow when accessing NTFS volumes, where as Version 1 is somewhat OK. You can switch between versions with the `wsl.exe --set-version` command. At the time of
-writing it is still unclear, how to set this up the best way:
+WSL and MINGW can be superslow or just slow. WSL comes in two version, 1 and 2. WSL Version 2 is the Windows default. It is super-slow when accessing NTFS volumes. WSL Version 1 though, is somewhat OK. You can switch between versions with the `wsl.exe --set-version` command. At the time of writing it is still unclear, how to set this up the best way:
 
 | Environment | Sources | Kitchen / Stash / Dependency  | mulle-sde craft speed                                      |
 |-------------|---------|-------------------------------|------------------------------------------------------------|

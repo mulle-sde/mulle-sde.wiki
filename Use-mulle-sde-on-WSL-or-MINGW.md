@@ -22,6 +22,10 @@ a day, I guess.
 > In this case hit return and the show can go on.
 >
 > Use the -v option on mulle-sde commands for minimal entertainment value, while nothing is seemingly happening.
+>
+> Install the `zsh` and change the first line of the installed `mulle-bash` to `!# /usr/bin/zsh` (or stay
+> with bash and change it to `#! /usr/bin/bash`) for slightly more responsive shell scripts.
+
 
 
 

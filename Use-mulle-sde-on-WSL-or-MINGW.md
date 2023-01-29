@@ -1,15 +1,15 @@
 # *WORK IN PROGRESS* 
 WSL and MINGW can be superslow or just slow. WSL comes in two version, 1 and 2. WSL Version 2 is the Windows default. It is super-slow when accessing NTFS volumes. WSL Version 1 though, is somewhat OK. You can switch between versions with the `wsl.exe --set-version` command. At the time of writing it is still unclear, how to set this up the best way:
 
-| Environment | Sources | Kitchen / Stash / Dependency  | mulle-sde craft speed                                      |
-|-------------|---------|-------------------------------|------------------------------------------------------------|
-|   MINGW     |  NTFS   |  NTFS                         | Slow. mulle-objc-runtime craft takes ca. 7m                |    
-|   WSL v1    |  ext4   |  *                            | Does not work. cmake creates paths, msbuild can't resolve  |
-|   WSL v1    |  NTFS   |  ext4                         | Unknown, guess: doesn't work                               |
-|   WSL v1    |  NTFS   |  NTFS                         | mediocre                                                   |
-|   WSL v2    |  ext4   |    *                          | Does not work. s.a.                                        |
-|   WSL v2    |  NTFS   |  ext4                         | Unknown, guess: doesn't work                               |
-|   WSL v2    |  NTFS   |  NTFS                         | Unusably slow.                                             |
+| Environment | Sources | Kitchen / Stash / Dependency  | mulle-sde craft speed                                       |
+|-------------|---------|-------------------------------|-------------------------------------------------------------|
+|   MINGW     |  NTFS   |  NTFS                         | Slow. mulle-objc-runtime craft takes ca. 7m                 |            
+|   WSL v1    |  ext4   |  *                            | Does not work. cmake creates paths, msbuild can't resolve   |
+|   WSL v1    |  NTFS   |  ext4                         | Unknown, guess: doesn't work                                |
+|   WSL v1    |  NTFS   |  NTFS                         | Quite slow. mulle-objc-runtime craft takes ca. 5m           |
+|   WSL v2    |  ext4   |    *                          | Does not work. s.a.                                         |
+|   WSL v2    |  NTFS   |  ext4                         | Unknown, guess: doesn't work                                |
+|   WSL v2    |  NTFS   |  NTFS                         | Really, really slow. mulle-objc-runtime craft takes ca. 15m |
  
 If you for some reason _have_ to use WSL 2, ensure that at least the scripts reside on ext4, for a small increase of responsiveness.
 This setup can not be recommended for day to day development. Get your dependencies compiled for Visual Studio and then call it

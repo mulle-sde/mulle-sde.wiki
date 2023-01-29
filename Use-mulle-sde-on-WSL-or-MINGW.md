@@ -17,8 +17,12 @@ This setup can not be recommended for day to day development. Get your dependenc
 a day, I guess.
 
 > **TIP**
+>
 > For some reason the terminal output sometimes seems to freeze forever (terminal energy saving ?).
 > In this case hit return and the show can go on.
+>
+> Use the -v option on mulle-sde commands for minimal entertainment value, while nothing is seemingly happening.
+
 
 
 ## Get Visual Studio VC Environment variables

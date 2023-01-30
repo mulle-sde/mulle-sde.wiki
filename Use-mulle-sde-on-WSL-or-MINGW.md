@@ -11,7 +11,7 @@ WSL and MINGW can be superslow or just slow. WSL comes in two version, 1 and 2. 
 |   WSL v2    |  NTFS   |  ext4                         | Unknown, guess: doesn't work                                |
 |   WSL v2    |  NTFS   |  NTFS                         | Really, really slow. mulle-objc-runtime craft takes ca. 15m |
 
-For comparison, the build finishes on linux native in 10s.
+Times are for WSL running with 2 cores at 3.7GHz.
 
 If you for some reason _have_ to use WSL 2, ensure that at least the scripts reside on ext4, for a small increase of responsiveness.
 This setup can not be recommended for day to day development. Get your dependencies compiled for Visual Studio and then call it

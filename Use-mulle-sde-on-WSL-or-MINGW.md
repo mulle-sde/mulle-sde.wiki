@@ -29,6 +29,11 @@ a day, I guess.
 >
 > If you are running in a VM, check with `mulle-bashfunctions cores` that the number is, what you would
 > expect. Play with the CPU topology of the VM.
+>
+> Interestingly, running `mulle-sde craft` with the `--serial` option is somewhat faster than
+> the default which does parallel fetches and compiles. (WSL1)
+>
+
 
 
 

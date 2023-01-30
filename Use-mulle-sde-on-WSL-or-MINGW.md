@@ -26,7 +26,9 @@ a day, I guess.
 >
 > Install the `zsh` and change the first line of the installed `mulle-bash` to `!# /usr/bin/zsh` (or stay
 > with bash and change it to `#! /usr/bin/bash`) for slightly more responsive shell scripts.
-
+>
+> If you are running in a VM, check with `mulle-bashfunctions cores` that the number is, what you would
+> expect. Play with the CPU topology of the VM.
 
 
 

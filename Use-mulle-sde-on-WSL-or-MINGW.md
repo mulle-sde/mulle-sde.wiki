@@ -23,22 +23,19 @@ If you use WSL, ensure that the scripts reside on ext4, for a considerable incre
 >
 > Use the -v option on mulle-sde commands for minimal entertainment value, while nothing is seemingly happening.
 >
-> Install the `zsh` and change the first line of the installed `mulle-bash` to `!# /usr/bin/zsh` (or stay
-> with bash and change it to `#! /usr/bin/bash`) for slightly more responsive shell scripts.
+> Install the `zsh` before installing the mulle-sde shell scripts (with the script installer). This will
+> add a shortcut to `mulle-bash` which saves quite a few reexecs.
 >
 > If you are running in a VM, check with `mulle-bashfunctions cores` that the number is, what you would
 > expect. Play with the CPU topology of the VM.
 >
-> Interestingly, running `mulle-sde craft` with the `--serial` option is somewhat faster than
+> Interestingly, running `mulle-sde craft` with the `--serial` option though, is somewhat faster than
 > the default which does parallel fetches and compiles. (WSL1)
 >
-> Enable [symlinks](https://www.joshkel.com/2018/01/18/symlinks-in-windows/). Depending on the setup
-> this can cut down initial build times by minutes. So enable "Developer mode" in 
+> Enable [symlinks](https://www.joshkel.com/2018/01/18/symlinks-in-windows/). If you have local
+> checked out sources, this can cut down initial build times by minutes. So enable "Developer mode" in 
 > "Einstellungen/Datenschutz und Sicherheit/Für Entwickler". 
 > Put `MSYS=winsymlinks:nativestrict` into your `.profile` for MINGW.
-
-
-
 
 
 ## Get Visual Studio VC Environment variables

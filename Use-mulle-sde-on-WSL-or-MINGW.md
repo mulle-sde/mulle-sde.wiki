@@ -33,6 +33,11 @@ a day, I guess.
 > Interestingly, running `mulle-sde craft` with the `--serial` option is somewhat faster than
 > the default which does parallel fetches and compiles. (WSL1)
 >
+> Enable [symlinks](https://www.joshkel.com/2018/01/18/symlinks-in-windows/). Depending on the setup
+> this can cut down initial build times by minutes. So enable "Developer mode" in 
+> "Einstellungen/Datenschutz und Sicherheit/Für Entwickler". 
+> Put `MSYS=winsymlinks:nativestrict` into your `.profile` for MINGW.
+
 
 
 
@@ -62,11 +67,6 @@ WindowsSDK_ExecutablePath_x86="/mnt/c/Program Files (x86)/Microsoft SDKs/Windows
 ```
 
 The `PATH` variable should be part of your `.profile`. The other values should become part of the mulle-sde environment of your project.
-
-## MINGW
-
-Consider enabling [symlinks](https://www.joshkel.com/2018/01/18/symlinks-in-windows/) for MINGW. That can make your
-life probably a little easier. So enable "Developer mode" in "Einstellungen/Datenschutz und Sicherheit/Für Entwickler". Put `MSYS=winsymlinks:nativestrict` into your `.profile`.
 
 
 

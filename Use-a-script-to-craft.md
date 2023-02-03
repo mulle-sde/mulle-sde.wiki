@@ -39,15 +39,15 @@ Since mulle-sde 2.1 you can use the `mulle-sde definition script` command to get
 For a simple script, that just has its `Makefile` in an unusual place, you could use:
 
 ``` bash
-mulle-sde craftinfo script 'cd foo/deep/wherever && make -f Makefile.special'
+mulle-sde craftinfo script 'cd .hidden && make -f Makefile.special'
 ```
 
 You can also separate the build and install steps with:
 
 
 ``` bash
-mulle-sde craftinfo script --install-cmd 'cd foo/deep/wherever && make -f Makefile.special install' \
-                           --build-cmd 'cd foo/deep/wherever && make -f Makefile.special' 
+mulle-sde craftinfo script --install-cmd 'cd .hidden && make -f Makefile.special install' \
+                           --build-cmd 'cd .hidden && make -f Makefile.special' 
 ```
 
 Notice that each step is run in a subshell, so state like the changed working directory is lost.

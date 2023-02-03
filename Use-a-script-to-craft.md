@@ -35,7 +35,7 @@ buildscript --build-dir "`mulle-sde kitchen-dir`/your-project" \
 
 ## Create a convenience build script
 
-Since mulle-sde 2.1 you can use the `mulle-sde definition script` command to get a build script defined quickly without needing an editor. Even in more complicated settings, it's recommended to start with `mulle-sde definition script` and then to modify the created script.
+Since mulle-sde 2.1 you can use the `mulle-sde definition script` command to get a build script defined quickly without the need for an editor. Even in more complicated settings, it's recommended to start with `mulle-sde definition script` and then to edit the created script.
 For a simple script, that just has its `Makefile` in an unusual place, you could use:
 
 ``` bash
@@ -54,6 +54,7 @@ Notice that each step is run in a subshell, so state like a changed working dire
 
 
 ## Installing a build script manually
+
 
 ### Enable script use
 

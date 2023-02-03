@@ -50,7 +50,7 @@ mulle-sde craftinfo script --install-cmd 'cd .hidden && make -f Makefile.special
                            --build-cmd 'cd .hidden && make -f Makefile.special' 
 ```
 
-Notice that each step is run in a subshell, so state like the changed working directory is lost.
+Notice that each step is run in a subshell, so state like a changed working directory does not affect another step.
 
 
 ## Installing a build script manually

@@ -46,8 +46,8 @@ You can also separate the build and install steps with:
 
 
 ``` bash
-mulle-sde craftinfo script --install-cmd 'make install' \
-                           --build-cmd 'make -DWHATEVER=1' 
+mulle-sde craftinfo script --install-cmd 'cd foo/deep/wherever && make -f Makefile.special install' \
+                           --build-cmd 'cd foo/deep/wherever && make -f Makefile.special' 
 ```
 
 Notice that each step is run in a subshell, so state like the changed working directory is lost.

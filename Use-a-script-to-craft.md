@@ -59,7 +59,7 @@ Notice that each step is run in a subshell, so state like the changed working di
 
 First enable the use of scripts for this project. Scripts are by default turned off.
 
-```
+``` bash
 mulle-sde environment --global set MULLE_CRAFT_USE_SCRIPT YES
 ```
 
@@ -68,14 +68,14 @@ mulle-sde environment --global set MULLE_CRAFT_USE_SCRIPT YES
 In this example we build [swrast](https://github.com/AgentD/swrast) with the supplied Makefile. We just
 want to build the library and not the tests. We notice that there is a Makefile in `main`.
 
-```
+``` bash
 ( cd main; make )
 ```
 
 This produces a `libraster.a`. There is an `include` folder with all the necessary include files. We
 could install to `/usr/local/` like this:
 
-```
+``` bash
 cp -a libraster.a "/usr/local/lib/"
 mkdir -p "/usr/local/include/swrast/"
 cp -Ra include/*.h "/usr/local/include/swrast/"
@@ -83,13 +83,13 @@ cp -Ra include/*.h "/usr/local/include/swrast/"
 
 Add **swrast** as a  dependency to your project. Sinc it has no releases we use git instead of a tar archive:
 
-```
+``` bash
 mulle-sde dependency add https://github.com/AgentD/swrast.git
 ```
 
 Set the swrast dependency to *singlephase* since a script build will not support multi-phase crafting:
 
-```
+``` bash
 mulle-sde dependency mark swrast singlephase
 ```
 
@@ -152,7 +152,7 @@ Now we are ready to craft with `mulle-sde craft`.
 
 In this example we build [openssl](https://github.com/openssl/openssl) with the supplied [config](https://github.com/openssl/openssl/blob/master/INSTALL) script and make. Their installation instructions are:
 
-```
+``` bash
 $ ./config --prefix=/opt/openssl --openssldir=/usr/local/ssl
 $ make
 $ make test

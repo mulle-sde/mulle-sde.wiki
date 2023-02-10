@@ -45,9 +45,8 @@ Folder               | Description
 ---------------------|-------------
 `clobber/<type>`     | These folders are like the demo subfolders. But they contain necessary files. During an upgrade, these files will be re-installed. Files in this folder clobber existing files. So be very careful with this. . There can also be a `all` folder  in project.
 `demo/<type>`        | These folders contain "fluff" demo files for each project type, that a user can live without. The contents are recursively copied to the project directory. During an upgrade demo files will not be re-installed. Typical contents would be "hello world" source code to get started.
-`demo/all`           | This folder also contains "fluff" demo, that are always installed regardless of project type.
+`demo/all`           | This folder also contains "fluff" demo, that are always installed regardless of project type (except "none")
 `project/<type>`     | These folders are like the demo subfolders. But they contain necessary files. During an upgrade, these files will not be re-installed, except if the user indicates to do so. Files in this folder don't clobber existing files. There can also be a `all` folder  in project.
-`etc`                | The contents of this folder are installed into `.mulle/etc`. These files are not upgradable, therefore will only be installed once. Try to avoid installing into `etc`.
 `share`              | The contents of this folder are installed into `.mulle/share`. These files are always upgradable.
 
 There are a few important subdirectories of **share**:

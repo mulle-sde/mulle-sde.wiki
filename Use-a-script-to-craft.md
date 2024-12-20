@@ -36,18 +36,19 @@ buildscript --build-dir "`mulle-sde kitchen-dir`/your-project" \
 ## Create a convenience build script
 
 Since mulle-sde 2.1 you can use the `mulle-sde craftinfo script` command to get a build script defined quickly without the need for an editor. Even in more complicated settings, it's recommended to start with `mulle-sde craftinfo script` and then to edit the created script.
-For a simple script, that just has its `Makefile` in an unusual place, you could use:
+For a simple script, to build a dependency `swrast`, that has its `Makefile` in an unusual place, you could use:
 
 ``` bash
-mulle-sde craftinfo script 'cd .hidden && make -f Makefile.special'
+mulle-sde craftinfo script "swrast" 'cd .hidden && make -f Makefile.special'
 ```
 
 You can also separate the build and install steps with:
 
 
 ``` bash
-mulle-sde craftinfo script --install-cmd 'cd .hidden && make -f Makefile.special install' \
-                           --build-cmd 'cd .hidden && make -f Makefile.special' 
+mulle-sde craftinfo script "swrast" \
+                     --install-cmd 'cd .hidden && make -f Makefile.special install' \
+                     --build-cmd 'cd .hidden && make -f Makefile.special' 
 ```
 
 Notice that each step is run in a subshell, so state like a changed working directory does not affect another step.
